@@ -1,0 +1,41 @@
+{
+  "ok": true,
+  "healthy": true,
+  "reward": 0.0,
+  "reason": "no_net_progress_over_baseline",
+  "metrics": {
+    "final_game_state": "Gaming",
+    "final_game_time_sec": 46.579,
+    "target_cube_size": 3,
+    "actual_cube_size": 3,
+    "piece_count": 26,
+    "has_entered_gaming": true,
+    "valid_move_count": 2,
+    "restart_count": 0,
+    "native_test_win": false,
+    "native_solved_faces": 0,
+    "native_faces_detail": {
+      "forward": false,
+      "back": false,
+      "left": false,
+      "right": false,
+      "up": false,
+      "down": false
+    },
+    "aligned_movable_stickers": 6,
+    "total_movable_stickers": 48,
+    "geometry_solved_faces": 0,
+    "geometry_valid": true,
+    "baseline_aligned_movable": 6,
+    "baseline_solved_faces": 0,
+    "delta_sticker_ratio": 0.0,
+    "delta_face_ratio": 0.0,
+    "actions_used": 10,
+    "step_count": 10,
+    "virtual_time_ms": 63522.3,
+    "blocked_external_count": 0,
+    "clock_mode": "virtual",
+    "scramble_seed": 20260401
+  },
+  "integrity_sha256": "195f100b38d1fc3b45567708632915f3aeb79ca2a83e84d23290af049e44539b"
+}

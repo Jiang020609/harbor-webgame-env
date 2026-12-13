@@ -1,0 +1,52 @@
+# Two-container Harbor trust boundary:
+#   - `main` (untrusted agent): connects to default network (for LLM API) + game-internal (for MCP :8000)
+#     and mounts shared-frames READ-ONLY at /frames. Cannot see game source, Chromium, CDP, or recordings.
+#   - `game-runtime` (trusted sidecar): attached ONLY to `game-internal` (internal: true -> ZERO internet route).
+services:
+  main:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    cpus: 1.5
+    mem_limit: 2048m
+    depends_on:
+      game-runtime:
+        condition: service_healthy
+    volumes:
+      - shared-frames:/frames:ro
+    networks:
+      - default
+      - game-internal
+
+  game-runtime:
+    build:
+      context: ./runtime
+      dockerfile: Dockerfile
+    cpus: 2.0
+    mem_limit: 3584m
+    shm_size: "512m"
+    environment:
+      - GAME_ADAPTER=rubiks_3d
+      - TARGET_CUBE_SIZE=3
+      - CLOCK_MODE=virtual
+      - GAME_SCRAMBLE_SEED=${GAME_SCRAMBLE_SEED:-random}
+      - MAX_ACTIONS=120
+      - VERIFIER_HOST=127.0.0.1
+      - ENABLE_DEV_FIXTURES=0
+    volumes:
+      - shared-frames:/shared/frames:rw
+    networks:
+      - game-internal
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://127.0.0.1:8000/health"]
+      interval: 3s
+      timeout: 3s
+      start_period: 60s
+      retries: 20
+
+networks:
+  game-internal:
+    internal: true
+
+volumes:
+  shared-frames:

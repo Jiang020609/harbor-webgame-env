@@ -1,0 +1,4 @@
+[verifier] Verified (separate bundle) reward=0.0000 reason=not_in_active_game (state=Creating)
+[verifier] Archived telemetry.json (1745 bytes)
+[verifier] Archived gameplay_annotated.mp4 (57845 bytes)
+[verifier] Archived gameplay_raw.mp4 (1640666 bytes)

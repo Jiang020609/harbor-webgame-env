@@ -1,0 +1,18 @@
+{
+  "game_title": "Canvas Sokoban 2D",
+  "engine": "HTML5 2D Canvas (zero external dependencies)",
+  "purpose": "Bonus 2 cross-game generalization task proving zero-change GUI MCP schema compatibility across 3D mouse-drag WebGL and 2D pure-keyboard Canvas games.",
+  "canvas_resolution": [
+    1024,
+    768
+  ],
+  "levels": 3,
+  "assets": [
+    {
+      "path": "index.html",
+      "size_bytes": 14175,
+      "sha256": "87a92f8144475f73b2dbdc5ea994791c91736d3b6adee1a264e596a899fba7a6",
+      "origin": "self_contained_offline_canvas"
+    }
+  ]
+}

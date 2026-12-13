@@ -1,0 +1,823 @@
+{
+  "config": {
+    "adapter": "rubiks_3d",
+    "viewport": [
+      1024,
+      768
+    ],
+    "clock_mode": "virtual",
+    "scramble_seed": 20260401,
+    "max_actions": 120
+  },
+  "runtime": {
+    "healthy": true,
+    "crash_reason": null,
+    "step_count": 24,
+    "actions_used": 24,
+    "blocked_external_requests": [],
+    "console_errors": [
+      "Unable to decode audio data",
+      "Unable to decode audio data"
+    ]
+  },
+  "adapter_telemetry": {
+    "adapter": "rubiks_3d",
+    "target_cube_size": 3,
+    "has_entered_gaming": true,
+    "valid_move_count": 1,
+    "restart_count": 0,
+    "baseline": {
+      "cube_size": 3,
+      "aligned_movable_stickers": 6,
+      "native_solved_face_count": 0,
+      "state_hash": "952b63f7a76ccd38"
+    },
+    "history": [
+      {
+        "step": 0,
+        "state": "Creating",
+        "game_time": 0.0,
+        "cube_size": null,
+        "piece_count": 0,
+        "native_test_win": false,
+        "native_solved_faces": 0,
+        "aligned_movable": 0,
+        "total_movable": 0,
+        "geometry_solved_faces": 0,
+        "geometry_valid": false,
+        "valid_move_count": 0,
+        "state_hash": ""
+      },
+      {
+        "step": 1,
+        "state": "Loading",
+        "game_time": 0.0,
+        "cube_size": null,
+        "piece_count": 0,
+        "native_test_win": false,
+        "native_solved_faces": 0,
+        "aligned_movable": 0,
+        "total_movable": 0,
+        "geometry_solved_faces": 0,
+        "geometry_valid": false,
+        "valid_move_count": 0,
+        "state_hash": ""
+      },
+      {
+        "step": 2,
+        "state": "Gaming",
+        "game_time": 10.119,
+        "cube_size": 3,
+        "piece_count": 26,
+        "native_test_win": false,
+        "native_solved_faces": 0,
+        "aligned_movable": 6,
+        "total_movable": 48,
+        "geometry_solved_faces": 0,
+        "geometry_valid": true,
+        "valid_move_count": 0,
+        "state_hash": "952b63f7a76ccd38"
+      },
+      {
+        "step": 3,
+        "state": "Gaming",
+        "game_time": 13.454,
+        "cube_size": 3,
+        "piece_count": 26,
+        "native_test_win": false,
+        "native_solved_faces": 0,
+        "aligned_movable": 6,
+        "total_movable": 48,
+        "geometry_solved_faces": 0,
+        "geometry_valid": true,
+        "valid_move_count": 1,
+        "state_hash": "df0f3fdcc3014f3e"
+      },
+      {
+        "step": 4,
+        "state": "Gaming",
+        "game_time": 21.758,
+        "cube_size": 3,
+        "piece_count": 26,
+        "native_test_win": false,
+        "native_solved_faces": 0,
+        "aligned_movable": 6,
+        "total_movable": 48,
+        "geometry_solved_faces": 0,
+        "geometry_valid": true,
+        "valid_move_count": 1,
+        "state_hash": "df0f3fdcc3014f3e"
+      },
+      {
+        "step": 5,
+        "state": "Gaming",
+        "game_time": 30.71,
+        "cube_size": 3,
+        "piece_count": 26,
+        "native_test_win": false,
+        "native_solved_faces": 0,
+        "aligned_movable": 6,
+        "total_movable": 48,
+        "geometry_solved_faces": 0,
+        "geometry_valid": true,
+        "valid_move_count": 1,
+        "state_hash": "df0f3fdcc3014f3e"
+      },
+      {
+        "step": 6,
+        "state": "Gaming",
+        "game_time": 34.251,
+        "cube_size": 3,
+        "piece_count": 26,
+        "native_test_win": false,
+        "native_solved_faces": 0,
+        "aligned_movable": 6,
+        "total_movable": 48,
+        "geometry_solved_faces": 0,
+        "geometry_valid": true,
+        "valid_move_count": 1,
+        "state_hash": "df0f3fdcc3014f3e"
+      },
+      {
+        "step": 7,
+        "state": "Gaming",
+        "game_time": 42.405,
+        "cube_size": 3,
+        "piece_count": 26,
+        "native_test_win": false,
+        "native_solved_faces": 0,
+        "aligned_movable": 6,
+        "total_movable": 48,
+        "geometry_solved_faces": 0,
+        "geometry_valid": true,
+        "valid_move_count": 1,
+        "state_hash": "df0f3fdcc3014f3e"
+      },
+      {
+        "step": 8,
+        "state": "Gaming",
+        "game_time": 50.742,
+        "cube_size": 3,
+        "piece_count": 26,
+        "native_test_win": false,
+        "native_solved_faces": 0,
+        "aligned_movable": 6,
+        "total_movable": 48,
+        "geometry_solved_faces": 0,
+        "geometry_valid": true,
+        "valid_move_count": 1,
+        "state_hash": "df0f3fdcc3014f3e"
+      },
+      {
+        "step": 9,
+        "state": "Gaming",
+        "game_time": 58.666,
+        "cube_size": 3,
+        "piece_count": 26,
+        "native_test_win": false,
+        "native_solved_faces": 0,
+        "aligned_movable": 6,
+        "total_movable": 48,
+        "geometry_solved_faces": 0,
+        "geometry_valid": true,
+        "valid_move_count": 1,
+        "state_hash": "df0f3fdcc3014f3e"
+      },
+      {
+        "step": 10,
+        "state": "Gaming",
+        "game_time": 66.695,
+        "cube_size": 3,
+        "piece_count": 26,
+        "native_test_win": false,
+        "native_solved_faces": 0,
+        "aligned_movable": 6,
+        "total_movable": 48,
+        "geometry_solved_faces": 0,
+        "geometry_valid": true,
+        "valid_move_count": 1,
+        "state_hash": "df0f3fdcc3014f3e"
+      },
+      {
+        "step": 11,
+        "state": "Gaming",
+        "game_time": 75.73,
+        "cube_size": 3,
+        "piece_count": 26,
+        "native_test_win": false,
+        "native_solved_faces": 0,
+        "aligned_movable": 6,
+        "total_movable": 48,
+        "geometry_solved_faces": 0,
+        "geometry_valid": true,
+        "valid_move_count": 1,
+        "state_hash": "df0f3fdcc3014f3e"
+      },
+      {
+        "step": 12,
+        "state": "Gaming",
+        "game_time": 84.293,
+        "cube_size": 3,
+        "piece_count": 26,
+        "native_test_win": false,
+        "native_solved_faces": 0,
+        "aligned_movable": 6,
+        "total_movable": 48,
+        "geometry_solved_faces": 0,
+        "geometry_valid": true,
+        "valid_move_count": 1,
+        "state_hash": "df0f3fdcc3014f3e"
+      },
+      {
+        "step": 13,
+        "state": "Gaming",
+        "game_time": 92.274,
+        "cube_size": 3,
+        "piece_count": 26,
+        "native_test_win": false,
+        "native_solved_faces": 0,
+        "aligned_movable": 6,
+        "total_movable": 48,
+        "geometry_solved_faces": 0,
+        "geometry_valid": true,
+        "valid_move_count": 1,
+        "state_hash": "df0f3fdcc3014f3e"
+      },
+      {
+        "step": 14,
+        "state": "Gaming",
+        "game_time": 100.116,
+        "cube_size": 3,
+        "piece_count": 26,
+        "native_test_win": false,
+        "native_solved_faces": 0,
+        "aligned_movable": 6,
+        "total_movable": 48,
+        "geometry_solved_faces": 0,
+        "geometry_valid": true,
+        "valid_move_count": 1,
+        "state_hash": "df0f3fdcc3014f3e"
+      },
+      {
+        "step": 15,
+        "state": "Gaming",
+        "game_time": 107.97,
+        "cube_size": 3,
+        "piece_count": 26,
+        "native_test_win": false,
+        "native_solved_faces": 0,
+        "aligned_movable": 6,
+        "total_movable": 48,
+        "geometry_solved_faces": 0,
+        "geometry_valid": true,
+        "valid_move_count": 1,
+        "state_hash": "df0f3fdcc3014f3e"
+      },
+      {
+        "step": 16,
+        "state": "Gaming",
+        "game_time": 115.598,
+        "cube_size": 3,
+        "piece_count": 26,
+        "native_test_win": false,
+        "native_solved_faces": 0,
+        "aligned_movable": 6,
+        "total_movable": 48,
+        "geometry_solved_faces": 0,
+        "geometry_valid": true,
+        "valid_move_count": 1,
+        "state_hash": "df0f3fdcc3014f3e"
+      },
+      {
+        "step": 17,
+        "state": "Gaming",
+        "game_time": 123.431,
+        "cube_size": 3,
+        "piece_count": 26,
+        "native_test_win": false,
+        "native_solved_faces": 0,
+        "aligned_movable": 6,
+        "total_movable": 48,
+        "geometry_solved_faces": 0,
+        "geometry_valid": true,
+        "valid_move_count": 1,
+        "state_hash": "df0f3fdcc3014f3e"
+      },
+      {
+        "step": 18,
+        "state": "Gaming",
+        "game_time": 131.349,
+        "cube_size": 3,
+        "piece_count": 26,
+        "native_test_win": false,
+        "native_solved_faces": 0,
+        "aligned_movable": 6,
+        "total_movable": 48,
+        "geometry_solved_faces": 0,
+        "geometry_valid": true,
+        "valid_move_count": 1,
+        "state_hash": "df0f3fdcc3014f3e"
+      },
+      {
+        "step": 19,
+        "state": "Gaming",
+        "game_time": 138.723,
+        "cube_size": 3,
+        "piece_count": 26,
+        "native_test_win": false,
+        "native_solved_faces": 0,
+        "aligned_movable": 6,
+        "total_movable": 48,
+        "geometry_solved_faces": 0,
+        "geometry_valid": true,
+        "valid_move_count": 1,
+        "state_hash": "df0f3fdcc3014f3e"
+      },
+      {
+        "step": 20,
+        "state": "Gaming",
+        "game_time": 146.097,
+        "cube_size": 3,
+        "piece_count": 26,
+        "native_test_win": false,
+        "native_solved_faces": 0,
+        "aligned_movable": 6,
+        "total_movable": 48,
+        "geometry_solved_faces": 0,
+        "geometry_valid": true,
+        "valid_move_count": 1,
+        "state_hash": "df0f3fdcc3014f3e"
+      },
+      {
+        "step": 21,
+        "state": "Gaming",
+        "game_time": 153.425,
+        "cube_size": 3,
+        "piece_count": 26,
+        "native_test_win": false,
+        "native_solved_faces": 0,
+        "aligned_movable": 6,
+        "total_movable": 48,
+        "geometry_solved_faces": 0,
+        "geometry_valid": true,
+        "valid_move_count": 1,
+        "state_hash": "df0f3fdcc3014f3e"
+      },
+      {
+        "step": 22,
+        "state": "Gaming",
+        "game_time": 160.897,
+        "cube_size": 3,
+        "piece_count": 26,
+        "native_test_win": false,
+        "native_solved_faces": 0,
+        "aligned_movable": 6,
+        "total_movable": 48,
+        "geometry_solved_faces": 0,
+        "geometry_valid": true,
+        "valid_move_count": 1,
+        "state_hash": "df0f3fdcc3014f3e"
+      },
+      {
+        "step": 23,
+        "state": "Gaming",
+        "game_time": 169.367,
+        "cube_size": 3,
+        "piece_count": 26,
+        "native_test_win": false,
+        "native_solved_faces": 0,
+        "aligned_movable": 6,
+        "total_movable": 48,
+        "geometry_solved_faces": 0,
+        "geometry_valid": true,
+        "valid_move_count": 1,
+        "state_hash": "df0f3fdcc3014f3e"
+      },
+      {
+        "step": 24,
+        "state": "Gaming",
+        "game_time": 177.08,
+        "cube_size": 3,
+        "piece_count": 26,
+        "native_test_win": false,
+        "native_solved_faces": 0,
+        "aligned_movable": 6,
+        "total_movable": 48,
+        "geometry_solved_faces": 0,
+        "geometry_valid": true,
+        "valid_move_count": 1,
+        "state_hash": "df0f3fdcc3014f3e"
+      },
+      {
+        "step": 24,
+        "state": "Gaming",
+        "game_time": 177.482,
+        "cube_size": 3,
+        "piece_count": 26,
+        "native_test_win": false,
+        "native_solved_faces": 0,
+        "aligned_movable": 6,
+        "total_movable": 48,
+        "geometry_solved_faces": 0,
+        "geometry_valid": true,
+        "valid_move_count": 1,
+        "state_hash": "df0f3fdcc3014f3e"
+      }
+    ]
+  },
+  "actions": [
+    {
+      "step": 1,
+      "wall_ts": 1796901428.149,
+      "elapsed_ms": 3583.4,
+      "virtual_time_ms": 12457.3,
+      "spec": {
+        "type": "click",
+        "x": 810,
+        "y": 660,
+        "button": "left",
+        "hold_ms": 80,
+        "clicks": 1,
+        "wait_after_ms": 400
+      }
+    },
+    {
+      "step": 2,
+      "wall_ts": 1796901454.487,
+      "elapsed_ms": 14390.2,
+      "virtual_time_ms": 27236.6,
+      "spec": {
+        "type": "wait",
+        "duration_ms": 2500
+      }
+    },
+    {
+      "step": 3,
+      "wall_ts": 1796901468.458,
+      "elapsed_ms": 2972.1,
+      "virtual_time_ms": 30571.7,
+      "spec": {
+        "type": "click",
+        "x": 980,
+        "y": 45,
+        "button": "left",
+        "hold_ms": 80,
+        "clicks": 1,
+        "wait_after_ms": 400
+      }
+    },
+    {
+      "step": 4,
+      "wall_ts": 1796901557.175,
+      "elapsed_ms": 7939.7,
+      "virtual_time_ms": 38875.6,
+      "spec": {
+        "type": "drag",
+        "start_x": 140,
+        "start_y": 620,
+        "end_x": 470,
+        "end_y": 620,
+        "button": "left",
+        "duration_ms": 450,
+        "steps": 16,
+        "wait_after_ms": 700
+      }
+    },
+    {
+      "step": 5,
+      "wall_ts": 1796901710.356,
+      "elapsed_ms": 8618.5,
+      "virtual_time_ms": 47827.6,
+      "spec": {
+        "type": "drag",
+        "start_x": 150,
+        "start_y": 700,
+        "end_x": 150,
+        "end_y": 400,
+        "button": "left",
+        "duration_ms": 450,
+        "steps": 16,
+        "wait_after_ms": 700
+      }
+    },
+    {
+      "step": 6,
+      "wall_ts": 1796901758.576,
+      "elapsed_ms": 3166.8,
+      "virtual_time_ms": 51368.1,
+      "spec": {
+        "type": "key_press",
+        "key": "u",
+        "modifiers": [],
+        "hold_ms": 80,
+        "wait_after_ms": 500
+      }
+    },
+    {
+      "step": 7,
+      "wall_ts": 1796901818.266,
+      "elapsed_ms": 7786.0,
+      "virtual_time_ms": 59522.8,
+      "spec": {
+        "type": "drag",
+        "start_x": 150,
+        "start_y": 400,
+        "end_x": 150,
+        "end_y": 690,
+        "button": "left",
+        "duration_ms": 450,
+        "steps": 16,
+        "wait_after_ms": 600
+      }
+    },
+    {
+      "step": 8,
+      "wall_ts": 1796901877.758,
+      "elapsed_ms": 7940.6,
+      "virtual_time_ms": 67859.3,
+      "spec": {
+        "type": "drag",
+        "start_x": 140,
+        "start_y": 620,
+        "end_x": 310,
+        "end_y": 620,
+        "button": "left",
+        "duration_ms": 450,
+        "steps": 16,
+        "wait_after_ms": 600
+      }
+    },
+    {
+      "step": 9,
+      "wall_ts": 1796901903.277,
+      "elapsed_ms": 7534.6,
+      "virtual_time_ms": 75783.8,
+      "spec": {
+        "type": "drag",
+        "start_x": 140,
+        "start_y": 620,
+        "end_x": 310,
+        "end_y": 620,
+        "button": "left",
+        "duration_ms": 450,
+        "steps": 16,
+        "wait_after_ms": 600
+      }
+    },
+    {
+      "step": 10,
+      "wall_ts": 1796902142.451,
+      "elapsed_ms": 7686.4,
+      "virtual_time_ms": 83812.6,
+      "spec": {
+        "type": "drag",
+        "start_x": 800,
+        "start_y": 650,
+        "end_x": 250,
+        "end_y": 650,
+        "button": "left",
+        "duration_ms": 600,
+        "steps": 16,
+        "wait_after_ms": 600
+      }
+    },
+    {
+      "step": 11,
+      "wall_ts": 1796902177.122,
+      "elapsed_ms": 8657.1,
+      "virtual_time_ms": 92847.8,
+      "spec": {
+        "type": "drag",
+        "start_x": 800,
+        "start_y": 650,
+        "end_x": 250,
+        "end_y": 650,
+        "button": "left",
+        "duration_ms": 600,
+        "steps": 16,
+        "wait_after_ms": 600
+      }
+    },
+    {
+      "step": 12,
+      "wall_ts": 1796902192.969,
+      "elapsed_ms": 8147.7,
+      "virtual_time_ms": 101410.8,
+      "spec": {
+        "type": "drag",
+        "start_x": 800,
+        "start_y": 650,
+        "end_x": 250,
+        "end_y": 650,
+        "button": "left",
+        "duration_ms": 600,
+        "steps": 16,
+        "wait_after_ms": 600
+      }
+    },
+    {
+      "step": 13,
+      "wall_ts": 1796902234.457,
+      "elapsed_ms": 7594.9,
+      "virtual_time_ms": 109391.5,
+      "spec": {
+        "type": "drag",
+        "start_x": 800,
+        "start_y": 650,
+        "end_x": 250,
+        "end_y": 650,
+        "button": "left",
+        "duration_ms": 600,
+        "steps": 16,
+        "wait_after_ms": 500
+      }
+    },
+    {
+      "step": 14,
+      "wall_ts": 1796902269.583,
+      "elapsed_ms": 7454.2,
+      "virtual_time_ms": 117233.1,
+      "spec": {
+        "type": "drag",
+        "start_x": 800,
+        "start_y": 650,
+        "end_x": 250,
+        "end_y": 650,
+        "button": "left",
+        "duration_ms": 600,
+        "steps": 16,
+        "wait_after_ms": 500
+      }
+    },
+    {
+      "step": 15,
+      "wall_ts": 1796902350.82,
+      "elapsed_ms": 7489.6,
+      "virtual_time_ms": 125086.9,
+      "spec": {
+        "type": "drag",
+        "start_x": 500,
+        "start_y": 150,
+        "end_x": 500,
+        "end_y": 680,
+        "button": "left",
+        "duration_ms": 600,
+        "steps": 16,
+        "wait_after_ms": 500
+      }
+    },
+    {
+      "step": 16,
+      "wall_ts": 1796902374.703,
+      "elapsed_ms": 7242.9,
+      "virtual_time_ms": 132715.0,
+      "spec": {
+        "type": "drag",
+        "start_x": 500,
+        "start_y": 150,
+        "end_x": 500,
+        "end_y": 680,
+        "button": "left",
+        "duration_ms": 600,
+        "steps": 16,
+        "wait_after_ms": 500
+      }
+    },
+    {
+      "step": 17,
+      "wall_ts": 1796902501.201,
+      "elapsed_ms": 7463.0,
+      "virtual_time_ms": 140548.3,
+      "spec": {
+        "type": "drag",
+        "start_x": 300,
+        "start_y": 700,
+        "end_x": 300,
+        "end_y": 140,
+        "button": "left",
+        "duration_ms": 600,
+        "steps": 16,
+        "wait_after_ms": 500
+      }
+    },
+    {
+      "step": 18,
+      "wall_ts": 1796902687.991,
+      "elapsed_ms": 7511.8,
+      "virtual_time_ms": 148465.9,
+      "spec": {
+        "type": "drag",
+        "start_x": 900,
+        "start_y": 650,
+        "end_x": 480,
+        "end_y": 650,
+        "button": "left",
+        "duration_ms": 500,
+        "steps": 16,
+        "wait_after_ms": 400
+      }
+    },
+    {
+      "step": 19,
+      "wall_ts": 1796902875.659,
+      "elapsed_ms": 6954.2,
+      "virtual_time_ms": 155840.8,
+      "spec": {
+        "type": "drag",
+        "start_x": 950,
+        "start_y": 650,
+        "end_x": 350,
+        "end_y": 650,
+        "button": "left",
+        "duration_ms": 550,
+        "steps": 16,
+        "wait_after_ms": 400
+      }
+    },
+    {
+      "step": 20,
+      "wall_ts": 1796902914.602,
+      "elapsed_ms": 6978.6,
+      "virtual_time_ms": 163214.2,
+      "spec": {
+        "type": "drag",
+        "start_x": 850,
+        "start_y": 240,
+        "end_x": 850,
+        "end_y": 640,
+        "button": "left",
+        "duration_ms": 550,
+        "steps": 16,
+        "wait_after_ms": 400
+      }
+    },
+    {
+      "step": 21,
+      "wall_ts": 1796903185.651,
+      "elapsed_ms": 6930.3,
+      "virtual_time_ms": 170542.2,
+      "spec": {
+        "type": "drag",
+        "start_x": 1000,
+        "start_y": 650,
+        "end_x": 20,
+        "end_y": 650,
+        "button": "left",
+        "duration_ms": 700,
+        "steps": 16,
+        "wait_after_ms": 400
+      }
+    },
+    {
+      "step": 22,
+      "wall_ts": 1796903281.526,
+      "elapsed_ms": 7030.5,
+      "virtual_time_ms": 178014.0,
+      "spec": {
+        "type": "drag",
+        "start_x": 1000,
+        "start_y": 700,
+        "end_x": 30,
+        "end_y": 700,
+        "button": "left",
+        "duration_ms": 700,
+        "steps": 20,
+        "wait_after_ms": 250
+      }
+    },
+    {
+      "step": 23,
+      "wall_ts": 1796903290.009,
+      "elapsed_ms": 8423.7,
+      "virtual_time_ms": 186484.9,
+      "spec": {
+        "type": "drag",
+        "start_x": 1000,
+        "start_y": 700,
+        "end_x": 30,
+        "end_y": 700,
+        "button": "left",
+        "duration_ms": 700,
+        "steps": 20,
+        "wait_after_ms": 400
+      }
+    },
+    {
+      "step": 24,
+      "wall_ts": 1796903446.672,
+      "elapsed_ms": 7283.0,
+      "virtual_time_ms": 194197.3,
+      "spec": {
+        "type": "drag",
+        "start_x": 150,
+        "start_y": 700,
+        "end_x": 900,
+        "end_y": 700,
+        "button": "left",
+        "duration_ms": 650,
+        "steps": 16,
+        "wait_after_ms": 400
+      }
+    }
+  ]
+}

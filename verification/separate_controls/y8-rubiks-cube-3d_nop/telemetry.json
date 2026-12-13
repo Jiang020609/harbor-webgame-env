@@ -1,0 +1,71 @@
+{
+  "config": {
+    "adapter": "rubiks_3d",
+    "viewport": [
+      1024,
+      768
+    ],
+    "clock_mode": "virtual",
+    "scramble_seed": null,
+    "max_actions": 120
+  },
+  "runtime": {
+    "trial_nonce": "4eb7b525e89e3bcc36be8070011e7281",
+    "healthy": true,
+    "crash_reason": null,
+    "step_count": 0,
+    "actions_used": 0,
+    "blocked_external_requests": [],
+    "console_errors": [],
+    "annotated_frames": 19,
+    "annotated_video_sha256": "6f603ff68549256187bf14d1cef7b1e0621143a476fcf526ca24a5c27779af9e",
+    "annotated_video_bytes": 57845
+  },
+  "adapter_telemetry": {
+    "adapter": "rubiks_3d",
+    "phase": "MENU",
+    "target_cube_size": 3,
+    "has_entered_gaming": false,
+    "valid_move_count": 0,
+    "total_valid_move_count": 0,
+    "restart_count": 0,
+    "baseline": null,
+    "history": [
+      {
+        "step": 0,
+        "phase": "MENU",
+        "state": "Creating",
+        "game_time": 0.0,
+        "cube_size": null,
+        "piece_count": 0,
+        "native_test_win": false,
+        "native_solved_faces": 0,
+        "aligned_movable": 0,
+        "total_movable": 0,
+        "geometry_solved_faces": 0,
+        "geometry_valid": false,
+        "is_locked": false,
+        "valid_move_count": 0,
+        "state_hash": ""
+      },
+      {
+        "step": 0,
+        "phase": "MENU",
+        "state": "Creating",
+        "game_time": 0.0,
+        "cube_size": null,
+        "piece_count": 0,
+        "native_test_win": false,
+        "native_solved_faces": 0,
+        "aligned_movable": 0,
+        "total_movable": 0,
+        "geometry_solved_faces": 0,
+        "geometry_valid": false,
+        "is_locked": false,
+        "valid_move_count": 0,
+        "state_hash": ""
+      }
+    ]
+  },
+  "actions": []
+}

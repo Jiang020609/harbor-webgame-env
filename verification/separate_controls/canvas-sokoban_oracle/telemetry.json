@@ -1,0 +1,10129 @@
+{
+  "config": {
+    "adapter": "sokoban_2d",
+    "viewport": [
+      1024,
+      768
+    ],
+    "clock_mode": "virtual",
+    "scramble_seed": null,
+    "max_actions": 120
+  },
+  "runtime": {
+    "trial_nonce": "64838aaab86e1e2000adfac92fcaa760",
+    "healthy": true,
+    "crash_reason": null,
+    "step_count": 50,
+    "actions_used": 50,
+    "blocked_external_requests": [],
+    "console_errors": [],
+    "annotated_frames": 101,
+    "annotated_video_sha256": "0c830a68f8d9e95b8c40b41e94d6c8d739f7a2e2b726b68c922120625d562181",
+    "annotated_video_bytes": 206803
+  },
+  "adapter_telemetry": {
+    "adapter": "sokoban_2d",
+    "latest": {
+      "started": true,
+      "level_index": 2,
+      "total_levels": 3,
+      "levels_cleared": 3,
+      "all_cleared": true,
+      "boxes_on_goals": 3,
+      "total_boxes": 3,
+      "level_initial_boxes_on_goals": 0,
+      "total_moves": 49,
+      "level_moves": 28,
+      "board_seed": null,
+      "level_transform": {
+        "rot90": 1,
+        "mirror_x": true
+      },
+      "board_state": {
+        "grid_w": 7,
+        "grid_h": 10,
+        "walls": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            6,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            6,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            6,
+            4
+          ],
+          [
+            0,
+            5
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            5,
+            5
+          ],
+          [
+            6,
+            5
+          ],
+          [
+            0,
+            6
+          ],
+          [
+            6,
+            6
+          ],
+          [
+            0,
+            7
+          ],
+          [
+            3,
+            7
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            0,
+            8
+          ],
+          [
+            3,
+            8
+          ],
+          [
+            6,
+            8
+          ],
+          [
+            0,
+            9
+          ],
+          [
+            1,
+            9
+          ],
+          [
+            2,
+            9
+          ],
+          [
+            3,
+            9
+          ],
+          [
+            4,
+            9
+          ],
+          [
+            5,
+            9
+          ],
+          [
+            6,
+            9
+          ]
+        ],
+        "goals": [
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        "boxes": [
+          [
+            3,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        "player": [
+          4,
+          3
+        ]
+      }
+    },
+    "history": [
+      {
+        "step": 0,
+        "started": false,
+        "level_index": 0,
+        "total_levels": 3,
+        "levels_cleared": 0,
+        "all_cleared": false,
+        "boxes_on_goals": 0,
+        "total_boxes": 0,
+        "level_initial_boxes_on_goals": 0,
+        "total_moves": 0,
+        "level_moves": 0,
+        "board_seed": null,
+        "level_transform": {
+          "rot90": 3,
+          "mirror_x": false
+        },
+        "board_state": null
+      },
+      {
+        "step": 1,
+        "started": true,
+        "level_index": 0,
+        "total_levels": 3,
+        "levels_cleared": 0,
+        "all_cleared": false,
+        "boxes_on_goals": 0,
+        "total_boxes": 2,
+        "level_initial_boxes_on_goals": 0,
+        "total_moves": 0,
+        "level_moves": 0,
+        "board_seed": null,
+        "level_transform": {
+          "rot90": 3,
+          "mirror_x": false
+        },
+        "board_state": {
+          "grid_w": 6,
+          "grid_h": 8,
+          "walls": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              4,
+              0
+            ],
+            [
+              5,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              5,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              5,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              5,
+              3
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              5,
+              4
+            ],
+            [
+              0,
+              5
+            ],
+            [
+              5,
+              5
+            ],
+            [
+              0,
+              6
+            ],
+            [
+              5,
+              6
+            ],
+            [
+              0,
+              7
+            ],
+            [
+              1,
+              7
+            ],
+            [
+              2,
+              7
+            ],
+            [
+              3,
+              7
+            ],
+            [
+              4,
+              7
+            ],
+            [
+              5,
+              7
+            ]
+          ],
+          "goals": [
+            [
+              3,
+              2
+            ],
+            [
+              1,
+              4
+            ]
+          ],
+          "boxes": [
+            [
+              2,
+              4
+            ],
+            [
+              3,
+              4
+            ]
+          ],
+          "player": [
+            3,
+            5
+          ]
+        }
+      },
+      {
+        "step": 2,
+        "started": true,
+        "level_index": 0,
+        "total_levels": 3,
+        "levels_cleared": 0,
+        "all_cleared": false,
+        "boxes_on_goals": 0,
+        "total_boxes": 2,
+        "level_initial_boxes_on_goals": 0,
+        "total_moves": 1,
+        "level_moves": 1,
+        "board_seed": null,
+        "level_transform": {
+          "rot90": 3,
+          "mirror_x": false
+        },
+        "board_state": {
+          "grid_w": 6,
+          "grid_h": 8,
+          "walls": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              4,
+              0
+            ],
+            [
+              5,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              5,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              5,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              5,
+              3
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              5,
+              4
+            ],
+            [
+              0,
+              5
+            ],
+            [
+              5,
+              5
+            ],
+            [
+              0,
+              6
+            ],
+            [
+              5,
+              6
+            ],
+            [
+              0,
+              7
+            ],
+            [
+              1,
+              7
+            ],
+            [
+              2,
+              7
+            ],
+            [
+              3,
+              7
+            ],
+            [
+              4,
+              7
+            ],
+            [
+              5,
+              7
+            ]
+          ],
+          "goals": [
+            [
+              3,
+              2
+            ],
+            [
+              1,
+              4
+            ]
+          ],
+          "boxes": [
+            [
+              2,
+              4
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          "player": [
+            3,
+            4
+          ]
+        }
+      },
+      {
+        "step": 3,
+        "started": true,
+        "level_index": 0,
+        "total_levels": 3,
+        "levels_cleared": 0,
+        "all_cleared": false,
+        "boxes_on_goals": 1,
+        "total_boxes": 2,
+        "level_initial_boxes_on_goals": 0,
+        "total_moves": 2,
+        "level_moves": 2,
+        "board_seed": null,
+        "level_transform": {
+          "rot90": 3,
+          "mirror_x": false
+        },
+        "board_state": {
+          "grid_w": 6,
+          "grid_h": 8,
+          "walls": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              4,
+              0
+            ],
+            [
+              5,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              5,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              5,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              5,
+              3
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              5,
+              4
+            ],
+            [
+              0,
+              5
+            ],
+            [
+              5,
+              5
+            ],
+            [
+              0,
+              6
+            ],
+            [
+              5,
+              6
+            ],
+            [
+              0,
+              7
+            ],
+            [
+              1,
+              7
+            ],
+            [
+              2,
+              7
+            ],
+            [
+              3,
+              7
+            ],
+            [
+              4,
+              7
+            ],
+            [
+              5,
+              7
+            ]
+          ],
+          "goals": [
+            [
+              3,
+              2
+            ],
+            [
+              1,
+              4
+            ]
+          ],
+          "boxes": [
+            [
+              2,
+              4
+            ],
+            [
+              3,
+              2
+            ]
+          ],
+          "player": [
+            3,
+            3
+          ]
+        }
+      },
+      {
+        "step": 4,
+        "started": true,
+        "level_index": 0,
+        "total_levels": 3,
+        "levels_cleared": 0,
+        "all_cleared": false,
+        "boxes_on_goals": 1,
+        "total_boxes": 2,
+        "level_initial_boxes_on_goals": 0,
+        "total_moves": 3,
+        "level_moves": 3,
+        "board_seed": null,
+        "level_transform": {
+          "rot90": 3,
+          "mirror_x": false
+        },
+        "board_state": {
+          "grid_w": 6,
+          "grid_h": 8,
+          "walls": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              4,
+              0
+            ],
+            [
+              5,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              5,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              5,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              5,
+              3
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              5,
+              4
+            ],
+            [
+              0,
+              5
+            ],
+            [
+              5,
+              5
+            ],
+            [
+              0,
+              6
+            ],
+            [
+              5,
+              6
+            ],
+            [
+              0,
+              7
+            ],
+            [
+              1,
+              7
+            ],
+            [
+              2,
+              7
+            ],
+            [
+              3,
+              7
+            ],
+            [
+              4,
+              7
+            ],
+            [
+              5,
+              7
+            ]
+          ],
+          "goals": [
+            [
+              3,
+              2
+            ],
+            [
+              1,
+              4
+            ]
+          ],
+          "boxes": [
+            [
+              2,
+              4
+            ],
+            [
+              3,
+              2
+            ]
+          ],
+          "player": [
+            3,
+            4
+          ]
+        }
+      },
+      {
+        "step": 5,
+        "started": true,
+        "level_index": 1,
+        "total_levels": 3,
+        "levels_cleared": 1,
+        "all_cleared": false,
+        "boxes_on_goals": 0,
+        "total_boxes": 2,
+        "level_initial_boxes_on_goals": 0,
+        "total_moves": 4,
+        "level_moves": 0,
+        "board_seed": null,
+        "level_transform": {
+          "rot90": 0,
+          "mirror_x": true
+        },
+        "board_state": {
+          "grid_w": 9,
+          "grid_h": 7,
+          "walls": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              4,
+              0
+            ],
+            [
+              5,
+              0
+            ],
+            [
+              6,
+              0
+            ],
+            [
+              7,
+              0
+            ],
+            [
+              8,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              8,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              8,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              4,
+              3
+            ],
+            [
+              8,
+              3
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              8,
+              4
+            ],
+            [
+              0,
+              5
+            ],
+            [
+              4,
+              5
+            ],
+            [
+              8,
+              5
+            ],
+            [
+              0,
+              6
+            ],
+            [
+              1,
+              6
+            ],
+            [
+              2,
+              6
+            ],
+            [
+              3,
+              6
+            ],
+            [
+              4,
+              6
+            ],
+            [
+              5,
+              6
+            ],
+            [
+              6,
+              6
+            ],
+            [
+              7,
+              6
+            ],
+            [
+              8,
+              6
+            ]
+          ],
+          "goals": [
+            [
+              2,
+              2
+            ],
+            [
+              2,
+              4
+            ]
+          ],
+          "boxes": [
+            [
+              6,
+              2
+            ],
+            [
+              6,
+              4
+            ]
+          ],
+          "player": [
+            5,
+            3
+          ]
+        }
+      },
+      {
+        "step": 6,
+        "started": true,
+        "level_index": 1,
+        "total_levels": 3,
+        "levels_cleared": 1,
+        "all_cleared": false,
+        "boxes_on_goals": 0,
+        "total_boxes": 2,
+        "level_initial_boxes_on_goals": 0,
+        "total_moves": 5,
+        "level_moves": 1,
+        "board_seed": null,
+        "level_transform": {
+          "rot90": 0,
+          "mirror_x": true
+        },
+        "board_state": {
+          "grid_w": 9,
+          "grid_h": 7,
+          "walls": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              4,
+              0
+            ],
+            [
+              5,
+              0
+            ],
+            [
+              6,
+              0
+            ],
+            [
+              7,
+              0
+            ],
+            [
+              8,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              8,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              8,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              4,
+              3
+            ],
+            [
+              8,
+              3
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              8,
+              4
+            ],
+            [
+              0,
+              5
+            ],
+            [
+              4,
+              5
+            ],
+            [
+              8,
+              5
+            ],
+            [
+              0,
+              6
+            ],
+            [
+              1,
+              6
+            ],
+            [
+              2,
+              6
+            ],
+            [
+              3,
+              6
+            ],
+            [
+              4,
+              6
+            ],
+            [
+              5,
+              6
+            ],
+            [
+              6,
+              6
+            ],
+            [
+              7,
+              6
+            ],
+            [
+              8,
+              6
+            ]
+          ],
+          "goals": [
+            [
+              2,
+              2
+            ],
+            [
+              2,
+              4
+            ]
+          ],
+          "boxes": [
+            [
+              6,
+              2
+            ],
+            [
+              6,
+              4
+            ]
+          ],
+          "player": [
+            6,
+            3
+          ]
+        }
+      },
+      {
+        "step": 7,
+        "started": true,
+        "level_index": 1,
+        "total_levels": 3,
+        "levels_cleared": 1,
+        "all_cleared": false,
+        "boxes_on_goals": 0,
+        "total_boxes": 2,
+        "level_initial_boxes_on_goals": 0,
+        "total_moves": 6,
+        "level_moves": 2,
+        "board_seed": null,
+        "level_transform": {
+          "rot90": 0,
+          "mirror_x": true
+        },
+        "board_state": {
+          "grid_w": 9,
+          "grid_h": 7,
+          "walls": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              4,
+              0
+            ],
+            [
+              5,
+              0
+            ],
+            [
+              6,
+              0
+            ],
+            [
+              7,
+              0
+            ],
+            [
+              8,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              8,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              8,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              4,
+              3
+            ],
+            [
+              8,
+              3
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              8,
+              4
+            ],
+            [
+              0,
+              5
+            ],
+            [
+              4,
+              5
+            ],
+            [
+              8,
+              5
+            ],
+            [
+              0,
+              6
+            ],
+            [
+              1,
+              6
+            ],
+            [
+              2,
+              6
+            ],
+            [
+              3,
+              6
+            ],
+            [
+              4,
+              6
+            ],
+            [
+              5,
+              6
+            ],
+            [
+              6,
+              6
+            ],
+            [
+              7,
+              6
+            ],
+            [
+              8,
+              6
+            ]
+          ],
+          "goals": [
+            [
+              2,
+              2
+            ],
+            [
+              2,
+              4
+            ]
+          ],
+          "boxes": [
+            [
+              6,
+              2
+            ],
+            [
+              6,
+              4
+            ]
+          ],
+          "player": [
+            7,
+            3
+          ]
+        }
+      },
+      {
+        "step": 8,
+        "started": true,
+        "level_index": 1,
+        "total_levels": 3,
+        "levels_cleared": 1,
+        "all_cleared": false,
+        "boxes_on_goals": 0,
+        "total_boxes": 2,
+        "level_initial_boxes_on_goals": 0,
+        "total_moves": 7,
+        "level_moves": 3,
+        "board_seed": null,
+        "level_transform": {
+          "rot90": 0,
+          "mirror_x": true
+        },
+        "board_state": {
+          "grid_w": 9,
+          "grid_h": 7,
+          "walls": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              4,
+              0
+            ],
+            [
+              5,
+              0
+            ],
+            [
+              6,
+              0
+            ],
+            [
+              7,
+              0
+            ],
+            [
+              8,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              8,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              8,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              4,
+              3
+            ],
+            [
+              8,
+              3
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              8,
+              4
+            ],
+            [
+              0,
+              5
+            ],
+            [
+              4,
+              5
+            ],
+            [
+              8,
+              5
+            ],
+            [
+              0,
+              6
+            ],
+            [
+              1,
+              6
+            ],
+            [
+              2,
+              6
+            ],
+            [
+              3,
+              6
+            ],
+            [
+              4,
+              6
+            ],
+            [
+              5,
+              6
+            ],
+            [
+              6,
+              6
+            ],
+            [
+              7,
+              6
+            ],
+            [
+              8,
+              6
+            ]
+          ],
+          "goals": [
+            [
+              2,
+              2
+            ],
+            [
+              2,
+              4
+            ]
+          ],
+          "boxes": [
+            [
+              6,
+              2
+            ],
+            [
+              6,
+              4
+            ]
+          ],
+          "player": [
+            7,
+            2
+          ]
+        }
+      },
+      {
+        "step": 9,
+        "started": true,
+        "level_index": 1,
+        "total_levels": 3,
+        "levels_cleared": 1,
+        "all_cleared": false,
+        "boxes_on_goals": 0,
+        "total_boxes": 2,
+        "level_initial_boxes_on_goals": 0,
+        "total_moves": 8,
+        "level_moves": 4,
+        "board_seed": null,
+        "level_transform": {
+          "rot90": 0,
+          "mirror_x": true
+        },
+        "board_state": {
+          "grid_w": 9,
+          "grid_h": 7,
+          "walls": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              4,
+              0
+            ],
+            [
+              5,
+              0
+            ],
+            [
+              6,
+              0
+            ],
+            [
+              7,
+              0
+            ],
+            [
+              8,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              8,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              8,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              4,
+              3
+            ],
+            [
+              8,
+              3
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              8,
+              4
+            ],
+            [
+              0,
+              5
+            ],
+            [
+              4,
+              5
+            ],
+            [
+              8,
+              5
+            ],
+            [
+              0,
+              6
+            ],
+            [
+              1,
+              6
+            ],
+            [
+              2,
+              6
+            ],
+            [
+              3,
+              6
+            ],
+            [
+              4,
+              6
+            ],
+            [
+              5,
+              6
+            ],
+            [
+              6,
+              6
+            ],
+            [
+              7,
+              6
+            ],
+            [
+              8,
+              6
+            ]
+          ],
+          "goals": [
+            [
+              2,
+              2
+            ],
+            [
+              2,
+              4
+            ]
+          ],
+          "boxes": [
+            [
+              5,
+              2
+            ],
+            [
+              6,
+              4
+            ]
+          ],
+          "player": [
+            6,
+            2
+          ]
+        }
+      },
+      {
+        "step": 10,
+        "started": true,
+        "level_index": 1,
+        "total_levels": 3,
+        "levels_cleared": 1,
+        "all_cleared": false,
+        "boxes_on_goals": 0,
+        "total_boxes": 2,
+        "level_initial_boxes_on_goals": 0,
+        "total_moves": 9,
+        "level_moves": 5,
+        "board_seed": null,
+        "level_transform": {
+          "rot90": 0,
+          "mirror_x": true
+        },
+        "board_state": {
+          "grid_w": 9,
+          "grid_h": 7,
+          "walls": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              4,
+              0
+            ],
+            [
+              5,
+              0
+            ],
+            [
+              6,
+              0
+            ],
+            [
+              7,
+              0
+            ],
+            [
+              8,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              8,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              8,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              4,
+              3
+            ],
+            [
+              8,
+              3
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              8,
+              4
+            ],
+            [
+              0,
+              5
+            ],
+            [
+              4,
+              5
+            ],
+            [
+              8,
+              5
+            ],
+            [
+              0,
+              6
+            ],
+            [
+              1,
+              6
+            ],
+            [
+              2,
+              6
+            ],
+            [
+              3,
+              6
+            ],
+            [
+              4,
+              6
+            ],
+            [
+              5,
+              6
+            ],
+            [
+              6,
+              6
+            ],
+            [
+              7,
+              6
+            ],
+            [
+              8,
+              6
+            ]
+          ],
+          "goals": [
+            [
+              2,
+              2
+            ],
+            [
+              2,
+              4
+            ]
+          ],
+          "boxes": [
+            [
+              4,
+              2
+            ],
+            [
+              6,
+              4
+            ]
+          ],
+          "player": [
+            5,
+            2
+          ]
+        }
+      },
+      {
+        "step": 11,
+        "started": true,
+        "level_index": 1,
+        "total_levels": 3,
+        "levels_cleared": 1,
+        "all_cleared": false,
+        "boxes_on_goals": 0,
+        "total_boxes": 2,
+        "level_initial_boxes_on_goals": 0,
+        "total_moves": 10,
+        "level_moves": 6,
+        "board_seed": null,
+        "level_transform": {
+          "rot90": 0,
+          "mirror_x": true
+        },
+        "board_state": {
+          "grid_w": 9,
+          "grid_h": 7,
+          "walls": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              4,
+              0
+            ],
+            [
+              5,
+              0
+            ],
+            [
+              6,
+              0
+            ],
+            [
+              7,
+              0
+            ],
+            [
+              8,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              8,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              8,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              4,
+              3
+            ],
+            [
+              8,
+              3
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              8,
+              4
+            ],
+            [
+              0,
+              5
+            ],
+            [
+              4,
+              5
+            ],
+            [
+              8,
+              5
+            ],
+            [
+              0,
+              6
+            ],
+            [
+              1,
+              6
+            ],
+            [
+              2,
+              6
+            ],
+            [
+              3,
+              6
+            ],
+            [
+              4,
+              6
+            ],
+            [
+              5,
+              6
+            ],
+            [
+              6,
+              6
+            ],
+            [
+              7,
+              6
+            ],
+            [
+              8,
+              6
+            ]
+          ],
+          "goals": [
+            [
+              2,
+              2
+            ],
+            [
+              2,
+              4
+            ]
+          ],
+          "boxes": [
+            [
+              3,
+              2
+            ],
+            [
+              6,
+              4
+            ]
+          ],
+          "player": [
+            4,
+            2
+          ]
+        }
+      },
+      {
+        "step": 12,
+        "started": true,
+        "level_index": 1,
+        "total_levels": 3,
+        "levels_cleared": 1,
+        "all_cleared": false,
+        "boxes_on_goals": 1,
+        "total_boxes": 2,
+        "level_initial_boxes_on_goals": 0,
+        "total_moves": 11,
+        "level_moves": 7,
+        "board_seed": null,
+        "level_transform": {
+          "rot90": 0,
+          "mirror_x": true
+        },
+        "board_state": {
+          "grid_w": 9,
+          "grid_h": 7,
+          "walls": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              4,
+              0
+            ],
+            [
+              5,
+              0
+            ],
+            [
+              6,
+              0
+            ],
+            [
+              7,
+              0
+            ],
+            [
+              8,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              8,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              8,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              4,
+              3
+            ],
+            [
+              8,
+              3
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              8,
+              4
+            ],
+            [
+              0,
+              5
+            ],
+            [
+              4,
+              5
+            ],
+            [
+              8,
+              5
+            ],
+            [
+              0,
+              6
+            ],
+            [
+              1,
+              6
+            ],
+            [
+              2,
+              6
+            ],
+            [
+              3,
+              6
+            ],
+            [
+              4,
+              6
+            ],
+            [
+              5,
+              6
+            ],
+            [
+              6,
+              6
+            ],
+            [
+              7,
+              6
+            ],
+            [
+              8,
+              6
+            ]
+          ],
+          "goals": [
+            [
+              2,
+              2
+            ],
+            [
+              2,
+              4
+            ]
+          ],
+          "boxes": [
+            [
+              2,
+              2
+            ],
+            [
+              6,
+              4
+            ]
+          ],
+          "player": [
+            3,
+            2
+          ]
+        }
+      },
+      {
+        "step": 13,
+        "started": true,
+        "level_index": 1,
+        "total_levels": 3,
+        "levels_cleared": 1,
+        "all_cleared": false,
+        "boxes_on_goals": 1,
+        "total_boxes": 2,
+        "level_initial_boxes_on_goals": 0,
+        "total_moves": 12,
+        "level_moves": 8,
+        "board_seed": null,
+        "level_transform": {
+          "rot90": 0,
+          "mirror_x": true
+        },
+        "board_state": {
+          "grid_w": 9,
+          "grid_h": 7,
+          "walls": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              4,
+              0
+            ],
+            [
+              5,
+              0
+            ],
+            [
+              6,
+              0
+            ],
+            [
+              7,
+              0
+            ],
+            [
+              8,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              8,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              8,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              4,
+              3
+            ],
+            [
+              8,
+              3
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              8,
+              4
+            ],
+            [
+              0,
+              5
+            ],
+            [
+              4,
+              5
+            ],
+            [
+              8,
+              5
+            ],
+            [
+              0,
+              6
+            ],
+            [
+              1,
+              6
+            ],
+            [
+              2,
+              6
+            ],
+            [
+              3,
+              6
+            ],
+            [
+              4,
+              6
+            ],
+            [
+              5,
+              6
+            ],
+            [
+              6,
+              6
+            ],
+            [
+              7,
+              6
+            ],
+            [
+              8,
+              6
+            ]
+          ],
+          "goals": [
+            [
+              2,
+              2
+            ],
+            [
+              2,
+              4
+            ]
+          ],
+          "boxes": [
+            [
+              2,
+              2
+            ],
+            [
+              6,
+              4
+            ]
+          ],
+          "player": [
+            4,
+            2
+          ]
+        }
+      },
+      {
+        "step": 14,
+        "started": true,
+        "level_index": 1,
+        "total_levels": 3,
+        "levels_cleared": 1,
+        "all_cleared": false,
+        "boxes_on_goals": 1,
+        "total_boxes": 2,
+        "level_initial_boxes_on_goals": 0,
+        "total_moves": 13,
+        "level_moves": 9,
+        "board_seed": null,
+        "level_transform": {
+          "rot90": 0,
+          "mirror_x": true
+        },
+        "board_state": {
+          "grid_w": 9,
+          "grid_h": 7,
+          "walls": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              4,
+              0
+            ],
+            [
+              5,
+              0
+            ],
+            [
+              6,
+              0
+            ],
+            [
+              7,
+              0
+            ],
+            [
+              8,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              8,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              8,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              4,
+              3
+            ],
+            [
+              8,
+              3
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              8,
+              4
+            ],
+            [
+              0,
+              5
+            ],
+            [
+              4,
+              5
+            ],
+            [
+              8,
+              5
+            ],
+            [
+              0,
+              6
+            ],
+            [
+              1,
+              6
+            ],
+            [
+              2,
+              6
+            ],
+            [
+              3,
+              6
+            ],
+            [
+              4,
+              6
+            ],
+            [
+              5,
+              6
+            ],
+            [
+              6,
+              6
+            ],
+            [
+              7,
+              6
+            ],
+            [
+              8,
+              6
+            ]
+          ],
+          "goals": [
+            [
+              2,
+              2
+            ],
+            [
+              2,
+              4
+            ]
+          ],
+          "boxes": [
+            [
+              2,
+              2
+            ],
+            [
+              6,
+              4
+            ]
+          ],
+          "player": [
+            5,
+            2
+          ]
+        }
+      },
+      {
+        "step": 15,
+        "started": true,
+        "level_index": 1,
+        "total_levels": 3,
+        "levels_cleared": 1,
+        "all_cleared": false,
+        "boxes_on_goals": 1,
+        "total_boxes": 2,
+        "level_initial_boxes_on_goals": 0,
+        "total_moves": 14,
+        "level_moves": 10,
+        "board_seed": null,
+        "level_transform": {
+          "rot90": 0,
+          "mirror_x": true
+        },
+        "board_state": {
+          "grid_w": 9,
+          "grid_h": 7,
+          "walls": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              4,
+              0
+            ],
+            [
+              5,
+              0
+            ],
+            [
+              6,
+              0
+            ],
+            [
+              7,
+              0
+            ],
+            [
+              8,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              8,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              8,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              4,
+              3
+            ],
+            [
+              8,
+              3
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              8,
+              4
+            ],
+            [
+              0,
+              5
+            ],
+            [
+              4,
+              5
+            ],
+            [
+              8,
+              5
+            ],
+            [
+              0,
+              6
+            ],
+            [
+              1,
+              6
+            ],
+            [
+              2,
+              6
+            ],
+            [
+              3,
+              6
+            ],
+            [
+              4,
+              6
+            ],
+            [
+              5,
+              6
+            ],
+            [
+              6,
+              6
+            ],
+            [
+              7,
+              6
+            ],
+            [
+              8,
+              6
+            ]
+          ],
+          "goals": [
+            [
+              2,
+              2
+            ],
+            [
+              2,
+              4
+            ]
+          ],
+          "boxes": [
+            [
+              2,
+              2
+            ],
+            [
+              6,
+              4
+            ]
+          ],
+          "player": [
+            5,
+            3
+          ]
+        }
+      },
+      {
+        "step": 16,
+        "started": true,
+        "level_index": 1,
+        "total_levels": 3,
+        "levels_cleared": 1,
+        "all_cleared": false,
+        "boxes_on_goals": 1,
+        "total_boxes": 2,
+        "level_initial_boxes_on_goals": 0,
+        "total_moves": 15,
+        "level_moves": 11,
+        "board_seed": null,
+        "level_transform": {
+          "rot90": 0,
+          "mirror_x": true
+        },
+        "board_state": {
+          "grid_w": 9,
+          "grid_h": 7,
+          "walls": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              4,
+              0
+            ],
+            [
+              5,
+              0
+            ],
+            [
+              6,
+              0
+            ],
+            [
+              7,
+              0
+            ],
+            [
+              8,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              8,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              8,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              4,
+              3
+            ],
+            [
+              8,
+              3
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              8,
+              4
+            ],
+            [
+              0,
+              5
+            ],
+            [
+              4,
+              5
+            ],
+            [
+              8,
+              5
+            ],
+            [
+              0,
+              6
+            ],
+            [
+              1,
+              6
+            ],
+            [
+              2,
+              6
+            ],
+            [
+              3,
+              6
+            ],
+            [
+              4,
+              6
+            ],
+            [
+              5,
+              6
+            ],
+            [
+              6,
+              6
+            ],
+            [
+              7,
+              6
+            ],
+            [
+              8,
+              6
+            ]
+          ],
+          "goals": [
+            [
+              2,
+              2
+            ],
+            [
+              2,
+              4
+            ]
+          ],
+          "boxes": [
+            [
+              2,
+              2
+            ],
+            [
+              6,
+              4
+            ]
+          ],
+          "player": [
+            6,
+            3
+          ]
+        }
+      },
+      {
+        "step": 17,
+        "started": true,
+        "level_index": 1,
+        "total_levels": 3,
+        "levels_cleared": 1,
+        "all_cleared": false,
+        "boxes_on_goals": 1,
+        "total_boxes": 2,
+        "level_initial_boxes_on_goals": 0,
+        "total_moves": 16,
+        "level_moves": 12,
+        "board_seed": null,
+        "level_transform": {
+          "rot90": 0,
+          "mirror_x": true
+        },
+        "board_state": {
+          "grid_w": 9,
+          "grid_h": 7,
+          "walls": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              4,
+              0
+            ],
+            [
+              5,
+              0
+            ],
+            [
+              6,
+              0
+            ],
+            [
+              7,
+              0
+            ],
+            [
+              8,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              8,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              8,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              4,
+              3
+            ],
+            [
+              8,
+              3
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              8,
+              4
+            ],
+            [
+              0,
+              5
+            ],
+            [
+              4,
+              5
+            ],
+            [
+              8,
+              5
+            ],
+            [
+              0,
+              6
+            ],
+            [
+              1,
+              6
+            ],
+            [
+              2,
+              6
+            ],
+            [
+              3,
+              6
+            ],
+            [
+              4,
+              6
+            ],
+            [
+              5,
+              6
+            ],
+            [
+              6,
+              6
+            ],
+            [
+              7,
+              6
+            ],
+            [
+              8,
+              6
+            ]
+          ],
+          "goals": [
+            [
+              2,
+              2
+            ],
+            [
+              2,
+              4
+            ]
+          ],
+          "boxes": [
+            [
+              2,
+              2
+            ],
+            [
+              6,
+              4
+            ]
+          ],
+          "player": [
+            7,
+            3
+          ]
+        }
+      },
+      {
+        "step": 18,
+        "started": true,
+        "level_index": 1,
+        "total_levels": 3,
+        "levels_cleared": 1,
+        "all_cleared": false,
+        "boxes_on_goals": 1,
+        "total_boxes": 2,
+        "level_initial_boxes_on_goals": 0,
+        "total_moves": 17,
+        "level_moves": 13,
+        "board_seed": null,
+        "level_transform": {
+          "rot90": 0,
+          "mirror_x": true
+        },
+        "board_state": {
+          "grid_w": 9,
+          "grid_h": 7,
+          "walls": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              4,
+              0
+            ],
+            [
+              5,
+              0
+            ],
+            [
+              6,
+              0
+            ],
+            [
+              7,
+              0
+            ],
+            [
+              8,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              8,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              8,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              4,
+              3
+            ],
+            [
+              8,
+              3
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              8,
+              4
+            ],
+            [
+              0,
+              5
+            ],
+            [
+              4,
+              5
+            ],
+            [
+              8,
+              5
+            ],
+            [
+              0,
+              6
+            ],
+            [
+              1,
+              6
+            ],
+            [
+              2,
+              6
+            ],
+            [
+              3,
+              6
+            ],
+            [
+              4,
+              6
+            ],
+            [
+              5,
+              6
+            ],
+            [
+              6,
+              6
+            ],
+            [
+              7,
+              6
+            ],
+            [
+              8,
+              6
+            ]
+          ],
+          "goals": [
+            [
+              2,
+              2
+            ],
+            [
+              2,
+              4
+            ]
+          ],
+          "boxes": [
+            [
+              2,
+              2
+            ],
+            [
+              6,
+              4
+            ]
+          ],
+          "player": [
+            7,
+            4
+          ]
+        }
+      },
+      {
+        "step": 19,
+        "started": true,
+        "level_index": 1,
+        "total_levels": 3,
+        "levels_cleared": 1,
+        "all_cleared": false,
+        "boxes_on_goals": 1,
+        "total_boxes": 2,
+        "level_initial_boxes_on_goals": 0,
+        "total_moves": 18,
+        "level_moves": 14,
+        "board_seed": null,
+        "level_transform": {
+          "rot90": 0,
+          "mirror_x": true
+        },
+        "board_state": {
+          "grid_w": 9,
+          "grid_h": 7,
+          "walls": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              4,
+              0
+            ],
+            [
+              5,
+              0
+            ],
+            [
+              6,
+              0
+            ],
+            [
+              7,
+              0
+            ],
+            [
+              8,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              8,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              8,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              4,
+              3
+            ],
+            [
+              8,
+              3
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              8,
+              4
+            ],
+            [
+              0,
+              5
+            ],
+            [
+              4,
+              5
+            ],
+            [
+              8,
+              5
+            ],
+            [
+              0,
+              6
+            ],
+            [
+              1,
+              6
+            ],
+            [
+              2,
+              6
+            ],
+            [
+              3,
+              6
+            ],
+            [
+              4,
+              6
+            ],
+            [
+              5,
+              6
+            ],
+            [
+              6,
+              6
+            ],
+            [
+              7,
+              6
+            ],
+            [
+              8,
+              6
+            ]
+          ],
+          "goals": [
+            [
+              2,
+              2
+            ],
+            [
+              2,
+              4
+            ]
+          ],
+          "boxes": [
+            [
+              2,
+              2
+            ],
+            [
+              5,
+              4
+            ]
+          ],
+          "player": [
+            6,
+            4
+          ]
+        }
+      },
+      {
+        "step": 20,
+        "started": true,
+        "level_index": 1,
+        "total_levels": 3,
+        "levels_cleared": 1,
+        "all_cleared": false,
+        "boxes_on_goals": 1,
+        "total_boxes": 2,
+        "level_initial_boxes_on_goals": 0,
+        "total_moves": 19,
+        "level_moves": 15,
+        "board_seed": null,
+        "level_transform": {
+          "rot90": 0,
+          "mirror_x": true
+        },
+        "board_state": {
+          "grid_w": 9,
+          "grid_h": 7,
+          "walls": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              4,
+              0
+            ],
+            [
+              5,
+              0
+            ],
+            [
+              6,
+              0
+            ],
+            [
+              7,
+              0
+            ],
+            [
+              8,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              8,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              8,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              4,
+              3
+            ],
+            [
+              8,
+              3
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              8,
+              4
+            ],
+            [
+              0,
+              5
+            ],
+            [
+              4,
+              5
+            ],
+            [
+              8,
+              5
+            ],
+            [
+              0,
+              6
+            ],
+            [
+              1,
+              6
+            ],
+            [
+              2,
+              6
+            ],
+            [
+              3,
+              6
+            ],
+            [
+              4,
+              6
+            ],
+            [
+              5,
+              6
+            ],
+            [
+              6,
+              6
+            ],
+            [
+              7,
+              6
+            ],
+            [
+              8,
+              6
+            ]
+          ],
+          "goals": [
+            [
+              2,
+              2
+            ],
+            [
+              2,
+              4
+            ]
+          ],
+          "boxes": [
+            [
+              2,
+              2
+            ],
+            [
+              4,
+              4
+            ]
+          ],
+          "player": [
+            5,
+            4
+          ]
+        }
+      },
+      {
+        "step": 21,
+        "started": true,
+        "level_index": 1,
+        "total_levels": 3,
+        "levels_cleared": 1,
+        "all_cleared": false,
+        "boxes_on_goals": 1,
+        "total_boxes": 2,
+        "level_initial_boxes_on_goals": 0,
+        "total_moves": 20,
+        "level_moves": 16,
+        "board_seed": null,
+        "level_transform": {
+          "rot90": 0,
+          "mirror_x": true
+        },
+        "board_state": {
+          "grid_w": 9,
+          "grid_h": 7,
+          "walls": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              4,
+              0
+            ],
+            [
+              5,
+              0
+            ],
+            [
+              6,
+              0
+            ],
+            [
+              7,
+              0
+            ],
+            [
+              8,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              8,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              8,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              4,
+              3
+            ],
+            [
+              8,
+              3
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              8,
+              4
+            ],
+            [
+              0,
+              5
+            ],
+            [
+              4,
+              5
+            ],
+            [
+              8,
+              5
+            ],
+            [
+              0,
+              6
+            ],
+            [
+              1,
+              6
+            ],
+            [
+              2,
+              6
+            ],
+            [
+              3,
+              6
+            ],
+            [
+              4,
+              6
+            ],
+            [
+              5,
+              6
+            ],
+            [
+              6,
+              6
+            ],
+            [
+              7,
+              6
+            ],
+            [
+              8,
+              6
+            ]
+          ],
+          "goals": [
+            [
+              2,
+              2
+            ],
+            [
+              2,
+              4
+            ]
+          ],
+          "boxes": [
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              4
+            ]
+          ],
+          "player": [
+            4,
+            4
+          ]
+        }
+      },
+      {
+        "step": 22,
+        "started": true,
+        "level_index": 2,
+        "total_levels": 3,
+        "levels_cleared": 2,
+        "all_cleared": false,
+        "boxes_on_goals": 0,
+        "total_boxes": 3,
+        "level_initial_boxes_on_goals": 0,
+        "total_moves": 21,
+        "level_moves": 0,
+        "board_seed": null,
+        "level_transform": {
+          "rot90": 1,
+          "mirror_x": true
+        },
+        "board_state": {
+          "grid_w": 7,
+          "grid_h": 10,
+          "walls": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              4,
+              0
+            ],
+            [
+              5,
+              0
+            ],
+            [
+              6,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              6,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              6,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              6,
+              3
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              6,
+              4
+            ],
+            [
+              0,
+              5
+            ],
+            [
+              3,
+              5
+            ],
+            [
+              5,
+              5
+            ],
+            [
+              6,
+              5
+            ],
+            [
+              0,
+              6
+            ],
+            [
+              6,
+              6
+            ],
+            [
+              0,
+              7
+            ],
+            [
+              3,
+              7
+            ],
+            [
+              6,
+              7
+            ],
+            [
+              0,
+              8
+            ],
+            [
+              3,
+              8
+            ],
+            [
+              6,
+              8
+            ],
+            [
+              0,
+              9
+            ],
+            [
+              1,
+              9
+            ],
+            [
+              2,
+              9
+            ],
+            [
+              3,
+              9
+            ],
+            [
+              4,
+              9
+            ],
+            [
+              5,
+              9
+            ],
+            [
+              6,
+              9
+            ]
+          ],
+          "goals": [
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              4,
+              2
+            ]
+          ],
+          "boxes": [
+            [
+              4,
+              4
+            ],
+            [
+              2,
+              5
+            ],
+            [
+              4,
+              7
+            ]
+          ],
+          "player": [
+            3,
+            6
+          ]
+        }
+      },
+      {
+        "step": 23,
+        "started": true,
+        "level_index": 2,
+        "total_levels": 3,
+        "levels_cleared": 2,
+        "all_cleared": false,
+        "boxes_on_goals": 0,
+        "total_boxes": 3,
+        "level_initial_boxes_on_goals": 0,
+        "total_moves": 22,
+        "level_moves": 1,
+        "board_seed": null,
+        "level_transform": {
+          "rot90": 1,
+          "mirror_x": true
+        },
+        "board_state": {
+          "grid_w": 7,
+          "grid_h": 10,
+          "walls": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              4,
+              0
+            ],
+            [
+              5,
+              0
+            ],
+            [
+              6,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              6,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              6,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              6,
+              3
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              6,
+              4
+            ],
+            [
+              0,
+              5
+            ],
+            [
+              3,
+              5
+            ],
+            [
+              5,
+              5
+            ],
+            [
+              6,
+              5
+            ],
+            [
+              0,
+              6
+            ],
+            [
+              6,
+              6
+            ],
+            [
+              0,
+              7
+            ],
+            [
+              3,
+              7
+            ],
+            [
+              6,
+              7
+            ],
+            [
+              0,
+              8
+            ],
+            [
+              3,
+              8
+            ],
+            [
+              6,
+              8
+            ],
+            [
+              0,
+              9
+            ],
+            [
+              1,
+              9
+            ],
+            [
+              2,
+              9
+            ],
+            [
+              3,
+              9
+            ],
+            [
+              4,
+              9
+            ],
+            [
+              5,
+              9
+            ],
+            [
+              6,
+              9
+            ]
+          ],
+          "goals": [
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              4,
+              2
+            ]
+          ],
+          "boxes": [
+            [
+              4,
+              4
+            ],
+            [
+              2,
+              5
+            ],
+            [
+              4,
+              7
+            ]
+          ],
+          "player": [
+            2,
+            6
+          ]
+        }
+      },
+      {
+        "step": 24,
+        "started": true,
+        "level_index": 2,
+        "total_levels": 3,
+        "levels_cleared": 2,
+        "all_cleared": false,
+        "boxes_on_goals": 0,
+        "total_boxes": 3,
+        "level_initial_boxes_on_goals": 0,
+        "total_moves": 23,
+        "level_moves": 2,
+        "board_seed": null,
+        "level_transform": {
+          "rot90": 1,
+          "mirror_x": true
+        },
+        "board_state": {
+          "grid_w": 7,
+          "grid_h": 10,
+          "walls": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              4,
+              0
+            ],
+            [
+              5,
+              0
+            ],
+            [
+              6,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              6,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              6,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              6,
+              3
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              6,
+              4
+            ],
+            [
+              0,
+              5
+            ],
+            [
+              3,
+              5
+            ],
+            [
+              5,
+              5
+            ],
+            [
+              6,
+              5
+            ],
+            [
+              0,
+              6
+            ],
+            [
+              6,
+              6
+            ],
+            [
+              0,
+              7
+            ],
+            [
+              3,
+              7
+            ],
+            [
+              6,
+              7
+            ],
+            [
+              0,
+              8
+            ],
+            [
+              3,
+              8
+            ],
+            [
+              6,
+              8
+            ],
+            [
+              0,
+              9
+            ],
+            [
+              1,
+              9
+            ],
+            [
+              2,
+              9
+            ],
+            [
+              3,
+              9
+            ],
+            [
+              4,
+              9
+            ],
+            [
+              5,
+              9
+            ],
+            [
+              6,
+              9
+            ]
+          ],
+          "goals": [
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              4,
+              2
+            ]
+          ],
+          "boxes": [
+            [
+              4,
+              4
+            ],
+            [
+              2,
+              4
+            ],
+            [
+              4,
+              7
+            ]
+          ],
+          "player": [
+            2,
+            5
+          ]
+        }
+      },
+      {
+        "step": 25,
+        "started": true,
+        "level_index": 2,
+        "total_levels": 3,
+        "levels_cleared": 2,
+        "all_cleared": false,
+        "boxes_on_goals": 0,
+        "total_boxes": 3,
+        "level_initial_boxes_on_goals": 0,
+        "total_moves": 24,
+        "level_moves": 3,
+        "board_seed": null,
+        "level_transform": {
+          "rot90": 1,
+          "mirror_x": true
+        },
+        "board_state": {
+          "grid_w": 7,
+          "grid_h": 10,
+          "walls": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              4,
+              0
+            ],
+            [
+              5,
+              0
+            ],
+            [
+              6,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              6,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              6,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              6,
+              3
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              6,
+              4
+            ],
+            [
+              0,
+              5
+            ],
+            [
+              3,
+              5
+            ],
+            [
+              5,
+              5
+            ],
+            [
+              6,
+              5
+            ],
+            [
+              0,
+              6
+            ],
+            [
+              6,
+              6
+            ],
+            [
+              0,
+              7
+            ],
+            [
+              3,
+              7
+            ],
+            [
+              6,
+              7
+            ],
+            [
+              0,
+              8
+            ],
+            [
+              3,
+              8
+            ],
+            [
+              6,
+              8
+            ],
+            [
+              0,
+              9
+            ],
+            [
+              1,
+              9
+            ],
+            [
+              2,
+              9
+            ],
+            [
+              3,
+              9
+            ],
+            [
+              4,
+              9
+            ],
+            [
+              5,
+              9
+            ],
+            [
+              6,
+              9
+            ]
+          ],
+          "goals": [
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              4,
+              2
+            ]
+          ],
+          "boxes": [
+            [
+              4,
+              4
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              4,
+              7
+            ]
+          ],
+          "player": [
+            2,
+            4
+          ]
+        }
+      },
+      {
+        "step": 26,
+        "started": true,
+        "level_index": 2,
+        "total_levels": 3,
+        "levels_cleared": 2,
+        "all_cleared": false,
+        "boxes_on_goals": 1,
+        "total_boxes": 3,
+        "level_initial_boxes_on_goals": 0,
+        "total_moves": 25,
+        "level_moves": 4,
+        "board_seed": null,
+        "level_transform": {
+          "rot90": 1,
+          "mirror_x": true
+        },
+        "board_state": {
+          "grid_w": 7,
+          "grid_h": 10,
+          "walls": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              4,
+              0
+            ],
+            [
+              5,
+              0
+            ],
+            [
+              6,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              6,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              6,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              6,
+              3
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              6,
+              4
+            ],
+            [
+              0,
+              5
+            ],
+            [
+              3,
+              5
+            ],
+            [
+              5,
+              5
+            ],
+            [
+              6,
+              5
+            ],
+            [
+              0,
+              6
+            ],
+            [
+              6,
+              6
+            ],
+            [
+              0,
+              7
+            ],
+            [
+              3,
+              7
+            ],
+            [
+              6,
+              7
+            ],
+            [
+              0,
+              8
+            ],
+            [
+              3,
+              8
+            ],
+            [
+              6,
+              8
+            ],
+            [
+              0,
+              9
+            ],
+            [
+              1,
+              9
+            ],
+            [
+              2,
+              9
+            ],
+            [
+              3,
+              9
+            ],
+            [
+              4,
+              9
+            ],
+            [
+              5,
+              9
+            ],
+            [
+              6,
+              9
+            ]
+          ],
+          "goals": [
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              4,
+              2
+            ]
+          ],
+          "boxes": [
+            [
+              4,
+              4
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              4,
+              7
+            ]
+          ],
+          "player": [
+            2,
+            3
+          ]
+        }
+      },
+      {
+        "step": 27,
+        "started": true,
+        "level_index": 2,
+        "total_levels": 3,
+        "levels_cleared": 2,
+        "all_cleared": false,
+        "boxes_on_goals": 1,
+        "total_boxes": 3,
+        "level_initial_boxes_on_goals": 0,
+        "total_moves": 26,
+        "level_moves": 5,
+        "board_seed": null,
+        "level_transform": {
+          "rot90": 1,
+          "mirror_x": true
+        },
+        "board_state": {
+          "grid_w": 7,
+          "grid_h": 10,
+          "walls": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              4,
+              0
+            ],
+            [
+              5,
+              0
+            ],
+            [
+              6,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              6,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              6,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              6,
+              3
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              6,
+              4
+            ],
+            [
+              0,
+              5
+            ],
+            [
+              3,
+              5
+            ],
+            [
+              5,
+              5
+            ],
+            [
+              6,
+              5
+            ],
+            [
+              0,
+              6
+            ],
+            [
+              6,
+              6
+            ],
+            [
+              0,
+              7
+            ],
+            [
+              3,
+              7
+            ],
+            [
+              6,
+              7
+            ],
+            [
+              0,
+              8
+            ],
+            [
+              3,
+              8
+            ],
+            [
+              6,
+              8
+            ],
+            [
+              0,
+              9
+            ],
+            [
+              1,
+              9
+            ],
+            [
+              2,
+              9
+            ],
+            [
+              3,
+              9
+            ],
+            [
+              4,
+              9
+            ],
+            [
+              5,
+              9
+            ],
+            [
+              6,
+              9
+            ]
+          ],
+          "goals": [
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              4,
+              2
+            ]
+          ],
+          "boxes": [
+            [
+              4,
+              4
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              4,
+              7
+            ]
+          ],
+          "player": [
+            2,
+            4
+          ]
+        }
+      },
+      {
+        "step": 28,
+        "started": true,
+        "level_index": 2,
+        "total_levels": 3,
+        "levels_cleared": 2,
+        "all_cleared": false,
+        "boxes_on_goals": 1,
+        "total_boxes": 3,
+        "level_initial_boxes_on_goals": 0,
+        "total_moves": 27,
+        "level_moves": 6,
+        "board_seed": null,
+        "level_transform": {
+          "rot90": 1,
+          "mirror_x": true
+        },
+        "board_state": {
+          "grid_w": 7,
+          "grid_h": 10,
+          "walls": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              4,
+              0
+            ],
+            [
+              5,
+              0
+            ],
+            [
+              6,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              6,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              6,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              6,
+              3
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              6,
+              4
+            ],
+            [
+              0,
+              5
+            ],
+            [
+              3,
+              5
+            ],
+            [
+              5,
+              5
+            ],
+            [
+              6,
+              5
+            ],
+            [
+              0,
+              6
+            ],
+            [
+              6,
+              6
+            ],
+            [
+              0,
+              7
+            ],
+            [
+              3,
+              7
+            ],
+            [
+              6,
+              7
+            ],
+            [
+              0,
+              8
+            ],
+            [
+              3,
+              8
+            ],
+            [
+              6,
+              8
+            ],
+            [
+              0,
+              9
+            ],
+            [
+              1,
+              9
+            ],
+            [
+              2,
+              9
+            ],
+            [
+              3,
+              9
+            ],
+            [
+              4,
+              9
+            ],
+            [
+              5,
+              9
+            ],
+            [
+              6,
+              9
+            ]
+          ],
+          "goals": [
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              4,
+              2
+            ]
+          ],
+          "boxes": [
+            [
+              4,
+              4
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              4,
+              7
+            ]
+          ],
+          "player": [
+            2,
+            5
+          ]
+        }
+      },
+      {
+        "step": 29,
+        "started": true,
+        "level_index": 2,
+        "total_levels": 3,
+        "levels_cleared": 2,
+        "all_cleared": false,
+        "boxes_on_goals": 1,
+        "total_boxes": 3,
+        "level_initial_boxes_on_goals": 0,
+        "total_moves": 28,
+        "level_moves": 7,
+        "board_seed": null,
+        "level_transform": {
+          "rot90": 1,
+          "mirror_x": true
+        },
+        "board_state": {
+          "grid_w": 7,
+          "grid_h": 10,
+          "walls": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              4,
+              0
+            ],
+            [
+              5,
+              0
+            ],
+            [
+              6,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              6,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              6,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              6,
+              3
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              6,
+              4
+            ],
+            [
+              0,
+              5
+            ],
+            [
+              3,
+              5
+            ],
+            [
+              5,
+              5
+            ],
+            [
+              6,
+              5
+            ],
+            [
+              0,
+              6
+            ],
+            [
+              6,
+              6
+            ],
+            [
+              0,
+              7
+            ],
+            [
+              3,
+              7
+            ],
+            [
+              6,
+              7
+            ],
+            [
+              0,
+              8
+            ],
+            [
+              3,
+              8
+            ],
+            [
+              6,
+              8
+            ],
+            [
+              0,
+              9
+            ],
+            [
+              1,
+              9
+            ],
+            [
+              2,
+              9
+            ],
+            [
+              3,
+              9
+            ],
+            [
+              4,
+              9
+            ],
+            [
+              5,
+              9
+            ],
+            [
+              6,
+              9
+            ]
+          ],
+          "goals": [
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              4,
+              2
+            ]
+          ],
+          "boxes": [
+            [
+              4,
+              4
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              4,
+              7
+            ]
+          ],
+          "player": [
+            2,
+            6
+          ]
+        }
+      },
+      {
+        "step": 30,
+        "started": true,
+        "level_index": 2,
+        "total_levels": 3,
+        "levels_cleared": 2,
+        "all_cleared": false,
+        "boxes_on_goals": 1,
+        "total_boxes": 3,
+        "level_initial_boxes_on_goals": 0,
+        "total_moves": 29,
+        "level_moves": 8,
+        "board_seed": null,
+        "level_transform": {
+          "rot90": 1,
+          "mirror_x": true
+        },
+        "board_state": {
+          "grid_w": 7,
+          "grid_h": 10,
+          "walls": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              4,
+              0
+            ],
+            [
+              5,
+              0
+            ],
+            [
+              6,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              6,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              6,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              6,
+              3
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              6,
+              4
+            ],
+            [
+              0,
+              5
+            ],
+            [
+              3,
+              5
+            ],
+            [
+              5,
+              5
+            ],
+            [
+              6,
+              5
+            ],
+            [
+              0,
+              6
+            ],
+            [
+              6,
+              6
+            ],
+            [
+              0,
+              7
+            ],
+            [
+              3,
+              7
+            ],
+            [
+              6,
+              7
+            ],
+            [
+              0,
+              8
+            ],
+            [
+              3,
+              8
+            ],
+            [
+              6,
+              8
+            ],
+            [
+              0,
+              9
+            ],
+            [
+              1,
+              9
+            ],
+            [
+              2,
+              9
+            ],
+            [
+              3,
+              9
+            ],
+            [
+              4,
+              9
+            ],
+            [
+              5,
+              9
+            ],
+            [
+              6,
+              9
+            ]
+          ],
+          "goals": [
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              4,
+              2
+            ]
+          ],
+          "boxes": [
+            [
+              4,
+              4
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              4,
+              7
+            ]
+          ],
+          "player": [
+            3,
+            6
+          ]
+        }
+      },
+      {
+        "step": 31,
+        "started": true,
+        "level_index": 2,
+        "total_levels": 3,
+        "levels_cleared": 2,
+        "all_cleared": false,
+        "boxes_on_goals": 1,
+        "total_boxes": 3,
+        "level_initial_boxes_on_goals": 0,
+        "total_moves": 30,
+        "level_moves": 9,
+        "board_seed": null,
+        "level_transform": {
+          "rot90": 1,
+          "mirror_x": true
+        },
+        "board_state": {
+          "grid_w": 7,
+          "grid_h": 10,
+          "walls": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              4,
+              0
+            ],
+            [
+              5,
+              0
+            ],
+            [
+              6,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              6,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              6,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              6,
+              3
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              6,
+              4
+            ],
+            [
+              0,
+              5
+            ],
+            [
+              3,
+              5
+            ],
+            [
+              5,
+              5
+            ],
+            [
+              6,
+              5
+            ],
+            [
+              0,
+              6
+            ],
+            [
+              6,
+              6
+            ],
+            [
+              0,
+              7
+            ],
+            [
+              3,
+              7
+            ],
+            [
+              6,
+              7
+            ],
+            [
+              0,
+              8
+            ],
+            [
+              3,
+              8
+            ],
+            [
+              6,
+              8
+            ],
+            [
+              0,
+              9
+            ],
+            [
+              1,
+              9
+            ],
+            [
+              2,
+              9
+            ],
+            [
+              3,
+              9
+            ],
+            [
+              4,
+              9
+            ],
+            [
+              5,
+              9
+            ],
+            [
+              6,
+              9
+            ]
+          ],
+          "goals": [
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              4,
+              2
+            ]
+          ],
+          "boxes": [
+            [
+              4,
+              4
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              4,
+              7
+            ]
+          ],
+          "player": [
+            4,
+            6
+          ]
+        }
+      },
+      {
+        "step": 32,
+        "started": true,
+        "level_index": 2,
+        "total_levels": 3,
+        "levels_cleared": 2,
+        "all_cleared": false,
+        "boxes_on_goals": 1,
+        "total_boxes": 3,
+        "level_initial_boxes_on_goals": 0,
+        "total_moves": 31,
+        "level_moves": 10,
+        "board_seed": null,
+        "level_transform": {
+          "rot90": 1,
+          "mirror_x": true
+        },
+        "board_state": {
+          "grid_w": 7,
+          "grid_h": 10,
+          "walls": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              4,
+              0
+            ],
+            [
+              5,
+              0
+            ],
+            [
+              6,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              6,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              6,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              6,
+              3
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              6,
+              4
+            ],
+            [
+              0,
+              5
+            ],
+            [
+              3,
+              5
+            ],
+            [
+              5,
+              5
+            ],
+            [
+              6,
+              5
+            ],
+            [
+              0,
+              6
+            ],
+            [
+              6,
+              6
+            ],
+            [
+              0,
+              7
+            ],
+            [
+              3,
+              7
+            ],
+            [
+              6,
+              7
+            ],
+            [
+              0,
+              8
+            ],
+            [
+              3,
+              8
+            ],
+            [
+              6,
+              8
+            ],
+            [
+              0,
+              9
+            ],
+            [
+              1,
+              9
+            ],
+            [
+              2,
+              9
+            ],
+            [
+              3,
+              9
+            ],
+            [
+              4,
+              9
+            ],
+            [
+              5,
+              9
+            ],
+            [
+              6,
+              9
+            ]
+          ],
+          "goals": [
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              4,
+              2
+            ]
+          ],
+          "boxes": [
+            [
+              4,
+              4
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              4,
+              7
+            ]
+          ],
+          "player": [
+            4,
+            5
+          ]
+        }
+      },
+      {
+        "step": 33,
+        "started": true,
+        "level_index": 2,
+        "total_levels": 3,
+        "levels_cleared": 2,
+        "all_cleared": false,
+        "boxes_on_goals": 1,
+        "total_boxes": 3,
+        "level_initial_boxes_on_goals": 0,
+        "total_moves": 32,
+        "level_moves": 11,
+        "board_seed": null,
+        "level_transform": {
+          "rot90": 1,
+          "mirror_x": true
+        },
+        "board_state": {
+          "grid_w": 7,
+          "grid_h": 10,
+          "walls": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              4,
+              0
+            ],
+            [
+              5,
+              0
+            ],
+            [
+              6,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              6,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              6,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              6,
+              3
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              6,
+              4
+            ],
+            [
+              0,
+              5
+            ],
+            [
+              3,
+              5
+            ],
+            [
+              5,
+              5
+            ],
+            [
+              6,
+              5
+            ],
+            [
+              0,
+              6
+            ],
+            [
+              6,
+              6
+            ],
+            [
+              0,
+              7
+            ],
+            [
+              3,
+              7
+            ],
+            [
+              6,
+              7
+            ],
+            [
+              0,
+              8
+            ],
+            [
+              3,
+              8
+            ],
+            [
+              6,
+              8
+            ],
+            [
+              0,
+              9
+            ],
+            [
+              1,
+              9
+            ],
+            [
+              2,
+              9
+            ],
+            [
+              3,
+              9
+            ],
+            [
+              4,
+              9
+            ],
+            [
+              5,
+              9
+            ],
+            [
+              6,
+              9
+            ]
+          ],
+          "goals": [
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              4,
+              2
+            ]
+          ],
+          "boxes": [
+            [
+              4,
+              3
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              4,
+              7
+            ]
+          ],
+          "player": [
+            4,
+            4
+          ]
+        }
+      },
+      {
+        "step": 34,
+        "started": true,
+        "level_index": 2,
+        "total_levels": 3,
+        "levels_cleared": 2,
+        "all_cleared": false,
+        "boxes_on_goals": 2,
+        "total_boxes": 3,
+        "level_initial_boxes_on_goals": 0,
+        "total_moves": 33,
+        "level_moves": 12,
+        "board_seed": null,
+        "level_transform": {
+          "rot90": 1,
+          "mirror_x": true
+        },
+        "board_state": {
+          "grid_w": 7,
+          "grid_h": 10,
+          "walls": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              4,
+              0
+            ],
+            [
+              5,
+              0
+            ],
+            [
+              6,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              6,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              6,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              6,
+              3
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              6,
+              4
+            ],
+            [
+              0,
+              5
+            ],
+            [
+              3,
+              5
+            ],
+            [
+              5,
+              5
+            ],
+            [
+              6,
+              5
+            ],
+            [
+              0,
+              6
+            ],
+            [
+              6,
+              6
+            ],
+            [
+              0,
+              7
+            ],
+            [
+              3,
+              7
+            ],
+            [
+              6,
+              7
+            ],
+            [
+              0,
+              8
+            ],
+            [
+              3,
+              8
+            ],
+            [
+              6,
+              8
+            ],
+            [
+              0,
+              9
+            ],
+            [
+              1,
+              9
+            ],
+            [
+              2,
+              9
+            ],
+            [
+              3,
+              9
+            ],
+            [
+              4,
+              9
+            ],
+            [
+              5,
+              9
+            ],
+            [
+              6,
+              9
+            ]
+          ],
+          "goals": [
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              4,
+              2
+            ]
+          ],
+          "boxes": [
+            [
+              4,
+              2
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              4,
+              7
+            ]
+          ],
+          "player": [
+            4,
+            3
+          ]
+        }
+      },
+      {
+        "step": 35,
+        "started": true,
+        "level_index": 2,
+        "total_levels": 3,
+        "levels_cleared": 2,
+        "all_cleared": false,
+        "boxes_on_goals": 2,
+        "total_boxes": 3,
+        "level_initial_boxes_on_goals": 0,
+        "total_moves": 34,
+        "level_moves": 13,
+        "board_seed": null,
+        "level_transform": {
+          "rot90": 1,
+          "mirror_x": true
+        },
+        "board_state": {
+          "grid_w": 7,
+          "grid_h": 10,
+          "walls": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              4,
+              0
+            ],
+            [
+              5,
+              0
+            ],
+            [
+              6,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              6,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              6,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              6,
+              3
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              6,
+              4
+            ],
+            [
+              0,
+              5
+            ],
+            [
+              3,
+              5
+            ],
+            [
+              5,
+              5
+            ],
+            [
+              6,
+              5
+            ],
+            [
+              0,
+              6
+            ],
+            [
+              6,
+              6
+            ],
+            [
+              0,
+              7
+            ],
+            [
+              3,
+              7
+            ],
+            [
+              6,
+              7
+            ],
+            [
+              0,
+              8
+            ],
+            [
+              3,
+              8
+            ],
+            [
+              6,
+              8
+            ],
+            [
+              0,
+              9
+            ],
+            [
+              1,
+              9
+            ],
+            [
+              2,
+              9
+            ],
+            [
+              3,
+              9
+            ],
+            [
+              4,
+              9
+            ],
+            [
+              5,
+              9
+            ],
+            [
+              6,
+              9
+            ]
+          ],
+          "goals": [
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              4,
+              2
+            ]
+          ],
+          "boxes": [
+            [
+              4,
+              2
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              4,
+              7
+            ]
+          ],
+          "player": [
+            5,
+            3
+          ]
+        }
+      },
+      {
+        "step": 36,
+        "started": true,
+        "level_index": 2,
+        "total_levels": 3,
+        "levels_cleared": 2,
+        "all_cleared": false,
+        "boxes_on_goals": 2,
+        "total_boxes": 3,
+        "level_initial_boxes_on_goals": 0,
+        "total_moves": 35,
+        "level_moves": 14,
+        "board_seed": null,
+        "level_transform": {
+          "rot90": 1,
+          "mirror_x": true
+        },
+        "board_state": {
+          "grid_w": 7,
+          "grid_h": 10,
+          "walls": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              4,
+              0
+            ],
+            [
+              5,
+              0
+            ],
+            [
+              6,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              6,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              6,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              6,
+              3
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              6,
+              4
+            ],
+            [
+              0,
+              5
+            ],
+            [
+              3,
+              5
+            ],
+            [
+              5,
+              5
+            ],
+            [
+              6,
+              5
+            ],
+            [
+              0,
+              6
+            ],
+            [
+              6,
+              6
+            ],
+            [
+              0,
+              7
+            ],
+            [
+              3,
+              7
+            ],
+            [
+              6,
+              7
+            ],
+            [
+              0,
+              8
+            ],
+            [
+              3,
+              8
+            ],
+            [
+              6,
+              8
+            ],
+            [
+              0,
+              9
+            ],
+            [
+              1,
+              9
+            ],
+            [
+              2,
+              9
+            ],
+            [
+              3,
+              9
+            ],
+            [
+              4,
+              9
+            ],
+            [
+              5,
+              9
+            ],
+            [
+              6,
+              9
+            ]
+          ],
+          "goals": [
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              4,
+              2
+            ]
+          ],
+          "boxes": [
+            [
+              4,
+              2
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              4,
+              7
+            ]
+          ],
+          "player": [
+            5,
+            2
+          ]
+        }
+      },
+      {
+        "step": 37,
+        "started": true,
+        "level_index": 2,
+        "total_levels": 3,
+        "levels_cleared": 2,
+        "all_cleared": false,
+        "boxes_on_goals": 2,
+        "total_boxes": 3,
+        "level_initial_boxes_on_goals": 0,
+        "total_moves": 36,
+        "level_moves": 15,
+        "board_seed": null,
+        "level_transform": {
+          "rot90": 1,
+          "mirror_x": true
+        },
+        "board_state": {
+          "grid_w": 7,
+          "grid_h": 10,
+          "walls": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              4,
+              0
+            ],
+            [
+              5,
+              0
+            ],
+            [
+              6,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              6,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              6,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              6,
+              3
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              6,
+              4
+            ],
+            [
+              0,
+              5
+            ],
+            [
+              3,
+              5
+            ],
+            [
+              5,
+              5
+            ],
+            [
+              6,
+              5
+            ],
+            [
+              0,
+              6
+            ],
+            [
+              6,
+              6
+            ],
+            [
+              0,
+              7
+            ],
+            [
+              3,
+              7
+            ],
+            [
+              6,
+              7
+            ],
+            [
+              0,
+              8
+            ],
+            [
+              3,
+              8
+            ],
+            [
+              6,
+              8
+            ],
+            [
+              0,
+              9
+            ],
+            [
+              1,
+              9
+            ],
+            [
+              2,
+              9
+            ],
+            [
+              3,
+              9
+            ],
+            [
+              4,
+              9
+            ],
+            [
+              5,
+              9
+            ],
+            [
+              6,
+              9
+            ]
+          ],
+          "goals": [
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              4,
+              2
+            ]
+          ],
+          "boxes": [
+            [
+              3,
+              2
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              4,
+              7
+            ]
+          ],
+          "player": [
+            4,
+            2
+          ]
+        }
+      },
+      {
+        "step": 38,
+        "started": true,
+        "level_index": 2,
+        "total_levels": 3,
+        "levels_cleared": 2,
+        "all_cleared": false,
+        "boxes_on_goals": 2,
+        "total_boxes": 3,
+        "level_initial_boxes_on_goals": 0,
+        "total_moves": 37,
+        "level_moves": 16,
+        "board_seed": null,
+        "level_transform": {
+          "rot90": 1,
+          "mirror_x": true
+        },
+        "board_state": {
+          "grid_w": 7,
+          "grid_h": 10,
+          "walls": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              4,
+              0
+            ],
+            [
+              5,
+              0
+            ],
+            [
+              6,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              6,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              6,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              6,
+              3
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              6,
+              4
+            ],
+            [
+              0,
+              5
+            ],
+            [
+              3,
+              5
+            ],
+            [
+              5,
+              5
+            ],
+            [
+              6,
+              5
+            ],
+            [
+              0,
+              6
+            ],
+            [
+              6,
+              6
+            ],
+            [
+              0,
+              7
+            ],
+            [
+              3,
+              7
+            ],
+            [
+              6,
+              7
+            ],
+            [
+              0,
+              8
+            ],
+            [
+              3,
+              8
+            ],
+            [
+              6,
+              8
+            ],
+            [
+              0,
+              9
+            ],
+            [
+              1,
+              9
+            ],
+            [
+              2,
+              9
+            ],
+            [
+              3,
+              9
+            ],
+            [
+              4,
+              9
+            ],
+            [
+              5,
+              9
+            ],
+            [
+              6,
+              9
+            ]
+          ],
+          "goals": [
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              4,
+              2
+            ]
+          ],
+          "boxes": [
+            [
+              3,
+              2
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              4,
+              7
+            ]
+          ],
+          "player": [
+            4,
+            3
+          ]
+        }
+      },
+      {
+        "step": 39,
+        "started": true,
+        "level_index": 2,
+        "total_levels": 3,
+        "levels_cleared": 2,
+        "all_cleared": false,
+        "boxes_on_goals": 2,
+        "total_boxes": 3,
+        "level_initial_boxes_on_goals": 0,
+        "total_moves": 38,
+        "level_moves": 17,
+        "board_seed": null,
+        "level_transform": {
+          "rot90": 1,
+          "mirror_x": true
+        },
+        "board_state": {
+          "grid_w": 7,
+          "grid_h": 10,
+          "walls": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              4,
+              0
+            ],
+            [
+              5,
+              0
+            ],
+            [
+              6,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              6,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              6,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              6,
+              3
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              6,
+              4
+            ],
+            [
+              0,
+              5
+            ],
+            [
+              3,
+              5
+            ],
+            [
+              5,
+              5
+            ],
+            [
+              6,
+              5
+            ],
+            [
+              0,
+              6
+            ],
+            [
+              6,
+              6
+            ],
+            [
+              0,
+              7
+            ],
+            [
+              3,
+              7
+            ],
+            [
+              6,
+              7
+            ],
+            [
+              0,
+              8
+            ],
+            [
+              3,
+              8
+            ],
+            [
+              6,
+              8
+            ],
+            [
+              0,
+              9
+            ],
+            [
+              1,
+              9
+            ],
+            [
+              2,
+              9
+            ],
+            [
+              3,
+              9
+            ],
+            [
+              4,
+              9
+            ],
+            [
+              5,
+              9
+            ],
+            [
+              6,
+              9
+            ]
+          ],
+          "goals": [
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              4,
+              2
+            ]
+          ],
+          "boxes": [
+            [
+              3,
+              2
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              4,
+              7
+            ]
+          ],
+          "player": [
+            4,
+            4
+          ]
+        }
+      },
+      {
+        "step": 40,
+        "started": true,
+        "level_index": 2,
+        "total_levels": 3,
+        "levels_cleared": 2,
+        "all_cleared": false,
+        "boxes_on_goals": 2,
+        "total_boxes": 3,
+        "level_initial_boxes_on_goals": 0,
+        "total_moves": 39,
+        "level_moves": 18,
+        "board_seed": null,
+        "level_transform": {
+          "rot90": 1,
+          "mirror_x": true
+        },
+        "board_state": {
+          "grid_w": 7,
+          "grid_h": 10,
+          "walls": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              4,
+              0
+            ],
+            [
+              5,
+              0
+            ],
+            [
+              6,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              6,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              6,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              6,
+              3
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              6,
+              4
+            ],
+            [
+              0,
+              5
+            ],
+            [
+              3,
+              5
+            ],
+            [
+              5,
+              5
+            ],
+            [
+              6,
+              5
+            ],
+            [
+              0,
+              6
+            ],
+            [
+              6,
+              6
+            ],
+            [
+              0,
+              7
+            ],
+            [
+              3,
+              7
+            ],
+            [
+              6,
+              7
+            ],
+            [
+              0,
+              8
+            ],
+            [
+              3,
+              8
+            ],
+            [
+              6,
+              8
+            ],
+            [
+              0,
+              9
+            ],
+            [
+              1,
+              9
+            ],
+            [
+              2,
+              9
+            ],
+            [
+              3,
+              9
+            ],
+            [
+              4,
+              9
+            ],
+            [
+              5,
+              9
+            ],
+            [
+              6,
+              9
+            ]
+          ],
+          "goals": [
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              4,
+              2
+            ]
+          ],
+          "boxes": [
+            [
+              3,
+              2
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              4,
+              7
+            ]
+          ],
+          "player": [
+            4,
+            5
+          ]
+        }
+      },
+      {
+        "step": 41,
+        "started": true,
+        "level_index": 2,
+        "total_levels": 3,
+        "levels_cleared": 2,
+        "all_cleared": false,
+        "boxes_on_goals": 2,
+        "total_boxes": 3,
+        "level_initial_boxes_on_goals": 0,
+        "total_moves": 40,
+        "level_moves": 19,
+        "board_seed": null,
+        "level_transform": {
+          "rot90": 1,
+          "mirror_x": true
+        },
+        "board_state": {
+          "grid_w": 7,
+          "grid_h": 10,
+          "walls": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              4,
+              0
+            ],
+            [
+              5,
+              0
+            ],
+            [
+              6,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              6,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              6,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              6,
+              3
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              6,
+              4
+            ],
+            [
+              0,
+              5
+            ],
+            [
+              3,
+              5
+            ],
+            [
+              5,
+              5
+            ],
+            [
+              6,
+              5
+            ],
+            [
+              0,
+              6
+            ],
+            [
+              6,
+              6
+            ],
+            [
+              0,
+              7
+            ],
+            [
+              3,
+              7
+            ],
+            [
+              6,
+              7
+            ],
+            [
+              0,
+              8
+            ],
+            [
+              3,
+              8
+            ],
+            [
+              6,
+              8
+            ],
+            [
+              0,
+              9
+            ],
+            [
+              1,
+              9
+            ],
+            [
+              2,
+              9
+            ],
+            [
+              3,
+              9
+            ],
+            [
+              4,
+              9
+            ],
+            [
+              5,
+              9
+            ],
+            [
+              6,
+              9
+            ]
+          ],
+          "goals": [
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              4,
+              2
+            ]
+          ],
+          "boxes": [
+            [
+              3,
+              2
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              4,
+              7
+            ]
+          ],
+          "player": [
+            4,
+            6
+          ]
+        }
+      },
+      {
+        "step": 42,
+        "started": true,
+        "level_index": 2,
+        "total_levels": 3,
+        "levels_cleared": 2,
+        "all_cleared": false,
+        "boxes_on_goals": 2,
+        "total_boxes": 3,
+        "level_initial_boxes_on_goals": 0,
+        "total_moves": 41,
+        "level_moves": 20,
+        "board_seed": null,
+        "level_transform": {
+          "rot90": 1,
+          "mirror_x": true
+        },
+        "board_state": {
+          "grid_w": 7,
+          "grid_h": 10,
+          "walls": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              4,
+              0
+            ],
+            [
+              5,
+              0
+            ],
+            [
+              6,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              6,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              6,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              6,
+              3
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              6,
+              4
+            ],
+            [
+              0,
+              5
+            ],
+            [
+              3,
+              5
+            ],
+            [
+              5,
+              5
+            ],
+            [
+              6,
+              5
+            ],
+            [
+              0,
+              6
+            ],
+            [
+              6,
+              6
+            ],
+            [
+              0,
+              7
+            ],
+            [
+              3,
+              7
+            ],
+            [
+              6,
+              7
+            ],
+            [
+              0,
+              8
+            ],
+            [
+              3,
+              8
+            ],
+            [
+              6,
+              8
+            ],
+            [
+              0,
+              9
+            ],
+            [
+              1,
+              9
+            ],
+            [
+              2,
+              9
+            ],
+            [
+              3,
+              9
+            ],
+            [
+              4,
+              9
+            ],
+            [
+              5,
+              9
+            ],
+            [
+              6,
+              9
+            ]
+          ],
+          "goals": [
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              4,
+              2
+            ]
+          ],
+          "boxes": [
+            [
+              3,
+              2
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              4,
+              7
+            ]
+          ],
+          "player": [
+            5,
+            6
+          ]
+        }
+      },
+      {
+        "step": 43,
+        "started": true,
+        "level_index": 2,
+        "total_levels": 3,
+        "levels_cleared": 2,
+        "all_cleared": false,
+        "boxes_on_goals": 2,
+        "total_boxes": 3,
+        "level_initial_boxes_on_goals": 0,
+        "total_moves": 42,
+        "level_moves": 21,
+        "board_seed": null,
+        "level_transform": {
+          "rot90": 1,
+          "mirror_x": true
+        },
+        "board_state": {
+          "grid_w": 7,
+          "grid_h": 10,
+          "walls": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              4,
+              0
+            ],
+            [
+              5,
+              0
+            ],
+            [
+              6,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              6,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              6,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              6,
+              3
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              6,
+              4
+            ],
+            [
+              0,
+              5
+            ],
+            [
+              3,
+              5
+            ],
+            [
+              5,
+              5
+            ],
+            [
+              6,
+              5
+            ],
+            [
+              0,
+              6
+            ],
+            [
+              6,
+              6
+            ],
+            [
+              0,
+              7
+            ],
+            [
+              3,
+              7
+            ],
+            [
+              6,
+              7
+            ],
+            [
+              0,
+              8
+            ],
+            [
+              3,
+              8
+            ],
+            [
+              6,
+              8
+            ],
+            [
+              0,
+              9
+            ],
+            [
+              1,
+              9
+            ],
+            [
+              2,
+              9
+            ],
+            [
+              3,
+              9
+            ],
+            [
+              4,
+              9
+            ],
+            [
+              5,
+              9
+            ],
+            [
+              6,
+              9
+            ]
+          ],
+          "goals": [
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              4,
+              2
+            ]
+          ],
+          "boxes": [
+            [
+              3,
+              2
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              4,
+              7
+            ]
+          ],
+          "player": [
+            5,
+            7
+          ]
+        }
+      },
+      {
+        "step": 44,
+        "started": true,
+        "level_index": 2,
+        "total_levels": 3,
+        "levels_cleared": 2,
+        "all_cleared": false,
+        "boxes_on_goals": 2,
+        "total_boxes": 3,
+        "level_initial_boxes_on_goals": 0,
+        "total_moves": 43,
+        "level_moves": 22,
+        "board_seed": null,
+        "level_transform": {
+          "rot90": 1,
+          "mirror_x": true
+        },
+        "board_state": {
+          "grid_w": 7,
+          "grid_h": 10,
+          "walls": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              4,
+              0
+            ],
+            [
+              5,
+              0
+            ],
+            [
+              6,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              6,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              6,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              6,
+              3
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              6,
+              4
+            ],
+            [
+              0,
+              5
+            ],
+            [
+              3,
+              5
+            ],
+            [
+              5,
+              5
+            ],
+            [
+              6,
+              5
+            ],
+            [
+              0,
+              6
+            ],
+            [
+              6,
+              6
+            ],
+            [
+              0,
+              7
+            ],
+            [
+              3,
+              7
+            ],
+            [
+              6,
+              7
+            ],
+            [
+              0,
+              8
+            ],
+            [
+              3,
+              8
+            ],
+            [
+              6,
+              8
+            ],
+            [
+              0,
+              9
+            ],
+            [
+              1,
+              9
+            ],
+            [
+              2,
+              9
+            ],
+            [
+              3,
+              9
+            ],
+            [
+              4,
+              9
+            ],
+            [
+              5,
+              9
+            ],
+            [
+              6,
+              9
+            ]
+          ],
+          "goals": [
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              4,
+              2
+            ]
+          ],
+          "boxes": [
+            [
+              3,
+              2
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              4,
+              7
+            ]
+          ],
+          "player": [
+            5,
+            8
+          ]
+        }
+      },
+      {
+        "step": 45,
+        "started": true,
+        "level_index": 2,
+        "total_levels": 3,
+        "levels_cleared": 2,
+        "all_cleared": false,
+        "boxes_on_goals": 2,
+        "total_boxes": 3,
+        "level_initial_boxes_on_goals": 0,
+        "total_moves": 44,
+        "level_moves": 23,
+        "board_seed": null,
+        "level_transform": {
+          "rot90": 1,
+          "mirror_x": true
+        },
+        "board_state": {
+          "grid_w": 7,
+          "grid_h": 10,
+          "walls": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              4,
+              0
+            ],
+            [
+              5,
+              0
+            ],
+            [
+              6,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              6,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              6,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              6,
+              3
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              6,
+              4
+            ],
+            [
+              0,
+              5
+            ],
+            [
+              3,
+              5
+            ],
+            [
+              5,
+              5
+            ],
+            [
+              6,
+              5
+            ],
+            [
+              0,
+              6
+            ],
+            [
+              6,
+              6
+            ],
+            [
+              0,
+              7
+            ],
+            [
+              3,
+              7
+            ],
+            [
+              6,
+              7
+            ],
+            [
+              0,
+              8
+            ],
+            [
+              3,
+              8
+            ],
+            [
+              6,
+              8
+            ],
+            [
+              0,
+              9
+            ],
+            [
+              1,
+              9
+            ],
+            [
+              2,
+              9
+            ],
+            [
+              3,
+              9
+            ],
+            [
+              4,
+              9
+            ],
+            [
+              5,
+              9
+            ],
+            [
+              6,
+              9
+            ]
+          ],
+          "goals": [
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              4,
+              2
+            ]
+          ],
+          "boxes": [
+            [
+              3,
+              2
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              4,
+              7
+            ]
+          ],
+          "player": [
+            4,
+            8
+          ]
+        }
+      },
+      {
+        "step": 46,
+        "started": true,
+        "level_index": 2,
+        "total_levels": 3,
+        "levels_cleared": 2,
+        "all_cleared": false,
+        "boxes_on_goals": 2,
+        "total_boxes": 3,
+        "level_initial_boxes_on_goals": 0,
+        "total_moves": 45,
+        "level_moves": 24,
+        "board_seed": null,
+        "level_transform": {
+          "rot90": 1,
+          "mirror_x": true
+        },
+        "board_state": {
+          "grid_w": 7,
+          "grid_h": 10,
+          "walls": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              4,
+              0
+            ],
+            [
+              5,
+              0
+            ],
+            [
+              6,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              6,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              6,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              6,
+              3
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              6,
+              4
+            ],
+            [
+              0,
+              5
+            ],
+            [
+              3,
+              5
+            ],
+            [
+              5,
+              5
+            ],
+            [
+              6,
+              5
+            ],
+            [
+              0,
+              6
+            ],
+            [
+              6,
+              6
+            ],
+            [
+              0,
+              7
+            ],
+            [
+              3,
+              7
+            ],
+            [
+              6,
+              7
+            ],
+            [
+              0,
+              8
+            ],
+            [
+              3,
+              8
+            ],
+            [
+              6,
+              8
+            ],
+            [
+              0,
+              9
+            ],
+            [
+              1,
+              9
+            ],
+            [
+              2,
+              9
+            ],
+            [
+              3,
+              9
+            ],
+            [
+              4,
+              9
+            ],
+            [
+              5,
+              9
+            ],
+            [
+              6,
+              9
+            ]
+          ],
+          "goals": [
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              4,
+              2
+            ]
+          ],
+          "boxes": [
+            [
+              3,
+              2
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              4,
+              6
+            ]
+          ],
+          "player": [
+            4,
+            7
+          ]
+        }
+      },
+      {
+        "step": 47,
+        "started": true,
+        "level_index": 2,
+        "total_levels": 3,
+        "levels_cleared": 2,
+        "all_cleared": false,
+        "boxes_on_goals": 2,
+        "total_boxes": 3,
+        "level_initial_boxes_on_goals": 0,
+        "total_moves": 46,
+        "level_moves": 25,
+        "board_seed": null,
+        "level_transform": {
+          "rot90": 1,
+          "mirror_x": true
+        },
+        "board_state": {
+          "grid_w": 7,
+          "grid_h": 10,
+          "walls": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              4,
+              0
+            ],
+            [
+              5,
+              0
+            ],
+            [
+              6,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              6,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              6,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              6,
+              3
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              6,
+              4
+            ],
+            [
+              0,
+              5
+            ],
+            [
+              3,
+              5
+            ],
+            [
+              5,
+              5
+            ],
+            [
+              6,
+              5
+            ],
+            [
+              0,
+              6
+            ],
+            [
+              6,
+              6
+            ],
+            [
+              0,
+              7
+            ],
+            [
+              3,
+              7
+            ],
+            [
+              6,
+              7
+            ],
+            [
+              0,
+              8
+            ],
+            [
+              3,
+              8
+            ],
+            [
+              6,
+              8
+            ],
+            [
+              0,
+              9
+            ],
+            [
+              1,
+              9
+            ],
+            [
+              2,
+              9
+            ],
+            [
+              3,
+              9
+            ],
+            [
+              4,
+              9
+            ],
+            [
+              5,
+              9
+            ],
+            [
+              6,
+              9
+            ]
+          ],
+          "goals": [
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              4,
+              2
+            ]
+          ],
+          "boxes": [
+            [
+              3,
+              2
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              4,
+              5
+            ]
+          ],
+          "player": [
+            4,
+            6
+          ]
+        }
+      },
+      {
+        "step": 48,
+        "started": true,
+        "level_index": 2,
+        "total_levels": 3,
+        "levels_cleared": 2,
+        "all_cleared": false,
+        "boxes_on_goals": 2,
+        "total_boxes": 3,
+        "level_initial_boxes_on_goals": 0,
+        "total_moves": 47,
+        "level_moves": 26,
+        "board_seed": null,
+        "level_transform": {
+          "rot90": 1,
+          "mirror_x": true
+        },
+        "board_state": {
+          "grid_w": 7,
+          "grid_h": 10,
+          "walls": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              4,
+              0
+            ],
+            [
+              5,
+              0
+            ],
+            [
+              6,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              6,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              6,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              6,
+              3
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              6,
+              4
+            ],
+            [
+              0,
+              5
+            ],
+            [
+              3,
+              5
+            ],
+            [
+              5,
+              5
+            ],
+            [
+              6,
+              5
+            ],
+            [
+              0,
+              6
+            ],
+            [
+              6,
+              6
+            ],
+            [
+              0,
+              7
+            ],
+            [
+              3,
+              7
+            ],
+            [
+              6,
+              7
+            ],
+            [
+              0,
+              8
+            ],
+            [
+              3,
+              8
+            ],
+            [
+              6,
+              8
+            ],
+            [
+              0,
+              9
+            ],
+            [
+              1,
+              9
+            ],
+            [
+              2,
+              9
+            ],
+            [
+              3,
+              9
+            ],
+            [
+              4,
+              9
+            ],
+            [
+              5,
+              9
+            ],
+            [
+              6,
+              9
+            ]
+          ],
+          "goals": [
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              4,
+              2
+            ]
+          ],
+          "boxes": [
+            [
+              3,
+              2
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              4,
+              4
+            ]
+          ],
+          "player": [
+            4,
+            5
+          ]
+        }
+      },
+      {
+        "step": 49,
+        "started": true,
+        "level_index": 2,
+        "total_levels": 3,
+        "levels_cleared": 2,
+        "all_cleared": false,
+        "boxes_on_goals": 2,
+        "total_boxes": 3,
+        "level_initial_boxes_on_goals": 0,
+        "total_moves": 48,
+        "level_moves": 27,
+        "board_seed": null,
+        "level_transform": {
+          "rot90": 1,
+          "mirror_x": true
+        },
+        "board_state": {
+          "grid_w": 7,
+          "grid_h": 10,
+          "walls": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              4,
+              0
+            ],
+            [
+              5,
+              0
+            ],
+            [
+              6,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              6,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              6,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              6,
+              3
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              6,
+              4
+            ],
+            [
+              0,
+              5
+            ],
+            [
+              3,
+              5
+            ],
+            [
+              5,
+              5
+            ],
+            [
+              6,
+              5
+            ],
+            [
+              0,
+              6
+            ],
+            [
+              6,
+              6
+            ],
+            [
+              0,
+              7
+            ],
+            [
+              3,
+              7
+            ],
+            [
+              6,
+              7
+            ],
+            [
+              0,
+              8
+            ],
+            [
+              3,
+              8
+            ],
+            [
+              6,
+              8
+            ],
+            [
+              0,
+              9
+            ],
+            [
+              1,
+              9
+            ],
+            [
+              2,
+              9
+            ],
+            [
+              3,
+              9
+            ],
+            [
+              4,
+              9
+            ],
+            [
+              5,
+              9
+            ],
+            [
+              6,
+              9
+            ]
+          ],
+          "goals": [
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              4,
+              2
+            ]
+          ],
+          "boxes": [
+            [
+              3,
+              2
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              4,
+              3
+            ]
+          ],
+          "player": [
+            4,
+            4
+          ]
+        }
+      },
+      {
+        "step": 50,
+        "started": true,
+        "level_index": 2,
+        "total_levels": 3,
+        "levels_cleared": 3,
+        "all_cleared": true,
+        "boxes_on_goals": 3,
+        "total_boxes": 3,
+        "level_initial_boxes_on_goals": 0,
+        "total_moves": 49,
+        "level_moves": 28,
+        "board_seed": null,
+        "level_transform": {
+          "rot90": 1,
+          "mirror_x": true
+        },
+        "board_state": {
+          "grid_w": 7,
+          "grid_h": 10,
+          "walls": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              4,
+              0
+            ],
+            [
+              5,
+              0
+            ],
+            [
+              6,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              6,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              6,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              6,
+              3
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              6,
+              4
+            ],
+            [
+              0,
+              5
+            ],
+            [
+              3,
+              5
+            ],
+            [
+              5,
+              5
+            ],
+            [
+              6,
+              5
+            ],
+            [
+              0,
+              6
+            ],
+            [
+              6,
+              6
+            ],
+            [
+              0,
+              7
+            ],
+            [
+              3,
+              7
+            ],
+            [
+              6,
+              7
+            ],
+            [
+              0,
+              8
+            ],
+            [
+              3,
+              8
+            ],
+            [
+              6,
+              8
+            ],
+            [
+              0,
+              9
+            ],
+            [
+              1,
+              9
+            ],
+            [
+              2,
+              9
+            ],
+            [
+              3,
+              9
+            ],
+            [
+              4,
+              9
+            ],
+            [
+              5,
+              9
+            ],
+            [
+              6,
+              9
+            ]
+          ],
+          "goals": [
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              4,
+              2
+            ]
+          ],
+          "boxes": [
+            [
+              3,
+              2
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              4,
+              2
+            ]
+          ],
+          "player": [
+            4,
+            3
+          ]
+        }
+      }
+    ]
+  },
+  "actions": [
+    {
+      "step": 1,
+      "wall_ts": 1797183328.305,
+      "elapsed_ms": 489.2,
+      "virtual_time_ms": 1231.5,
+      "spec": {
+        "type": "key_press",
+        "key": "Enter",
+        "modifiers": [],
+        "hold_ms": 80,
+        "wait_after_ms": 250
+      },
+      "phase": "COMPLETED"
+    },
+    {
+      "step": 2,
+      "wall_ts": 1797183329.154,
+      "elapsed_ms": 221.5,
+      "virtual_time_ms": 1361.5,
+      "spec": {
+        "type": "key_press",
+        "key": "ArrowUp",
+        "modifiers": [],
+        "hold_ms": 40,
+        "wait_after_ms": 90
+      },
+      "phase": "COMPLETED"
+    },
+    {
+      "step": 3,
+      "wall_ts": 1797183329.371,
+      "elapsed_ms": 214.8,
+      "virtual_time_ms": 1491.5,
+      "spec": {
+        "type": "key_press",
+        "key": "ArrowUp",
+        "modifiers": [],
+        "hold_ms": 40,
+        "wait_after_ms": 90
+      },
+      "phase": "COMPLETED"
+    },
+    {
+      "step": 4,
+      "wall_ts": 1797183329.586,
+      "elapsed_ms": 213.4,
+      "virtual_time_ms": 1621.5,
+      "spec": {
+        "type": "key_press",
+        "key": "ArrowDown",
+        "modifiers": [],
+        "hold_ms": 40,
+        "wait_after_ms": 90
+      },
+      "phase": "COMPLETED"
+    },
+    {
+      "step": 5,
+      "wall_ts": 1797183329.803,
+      "elapsed_ms": 215.4,
+      "virtual_time_ms": 1751.5,
+      "spec": {
+        "type": "key_press",
+        "key": "ArrowLeft",
+        "modifiers": [],
+        "hold_ms": 40,
+        "wait_after_ms": 90
+      },
+      "phase": "COMPLETED"
+    },
+    {
+      "step": 6,
+      "wall_ts": 1797183331.221,
+      "elapsed_ms": 231.3,
+      "virtual_time_ms": 1881.5,
+      "spec": {
+        "type": "key_press",
+        "key": "ArrowRight",
+        "modifiers": [],
+        "hold_ms": 40,
+        "wait_after_ms": 90
+      },
+      "phase": "COMPLETED"
+    },
+    {
+      "step": 7,
+      "wall_ts": 1797183331.455,
+      "elapsed_ms": 231.2,
+      "virtual_time_ms": 2011.5,
+      "spec": {
+        "type": "key_press",
+        "key": "ArrowRight",
+        "modifiers": [],
+        "hold_ms": 40,
+        "wait_after_ms": 90
+      },
+      "phase": "COMPLETED"
+    },
+    {
+      "step": 8,
+      "wall_ts": 1797183331.687,
+      "elapsed_ms": 230.4,
+      "virtual_time_ms": 2141.5,
+      "spec": {
+        "type": "key_press",
+        "key": "ArrowUp",
+        "modifiers": [],
+        "hold_ms": 40,
+        "wait_after_ms": 90
+      },
+      "phase": "COMPLETED"
+    },
+    {
+      "step": 9,
+      "wall_ts": 1797183331.904,
+      "elapsed_ms": 215.1,
+      "virtual_time_ms": 2271.5,
+      "spec": {
+        "type": "key_press",
+        "key": "ArrowLeft",
+        "modifiers": [],
+        "hold_ms": 40,
+        "wait_after_ms": 90
+      },
+      "phase": "COMPLETED"
+    },
+    {
+      "step": 10,
+      "wall_ts": 1797183332.12,
+      "elapsed_ms": 214.7,
+      "virtual_time_ms": 2401.5,
+      "spec": {
+        "type": "key_press",
+        "key": "ArrowLeft",
+        "modifiers": [],
+        "hold_ms": 40,
+        "wait_after_ms": 90
+      },
+      "phase": "COMPLETED"
+    },
+    {
+      "step": 11,
+      "wall_ts": 1797183332.37,
+      "elapsed_ms": 248.0,
+      "virtual_time_ms": 2531.5,
+      "spec": {
+        "type": "key_press",
+        "key": "ArrowLeft",
+        "modifiers": [],
+        "hold_ms": 40,
+        "wait_after_ms": 90
+      },
+      "phase": "COMPLETED"
+    },
+    {
+      "step": 12,
+      "wall_ts": 1797183332.587,
+      "elapsed_ms": 214.8,
+      "virtual_time_ms": 2661.5,
+      "spec": {
+        "type": "key_press",
+        "key": "ArrowLeft",
+        "modifiers": [],
+        "hold_ms": 40,
+        "wait_after_ms": 90
+      },
+      "phase": "COMPLETED"
+    },
+    {
+      "step": 13,
+      "wall_ts": 1797183332.804,
+      "elapsed_ms": 214.9,
+      "virtual_time_ms": 2791.5,
+      "spec": {
+        "type": "key_press",
+        "key": "ArrowRight",
+        "modifiers": [],
+        "hold_ms": 40,
+        "wait_after_ms": 90
+      },
+      "phase": "COMPLETED"
+    },
+    {
+      "step": 14,
+      "wall_ts": 1797183333.02,
+      "elapsed_ms": 215.0,
+      "virtual_time_ms": 2921.5,
+      "spec": {
+        "type": "key_press",
+        "key": "ArrowRight",
+        "modifiers": [],
+        "hold_ms": 40,
+        "wait_after_ms": 90
+      },
+      "phase": "COMPLETED"
+    },
+    {
+      "step": 15,
+      "wall_ts": 1797183333.236,
+      "elapsed_ms": 214.3,
+      "virtual_time_ms": 3051.5,
+      "spec": {
+        "type": "key_press",
+        "key": "ArrowDown",
+        "modifiers": [],
+        "hold_ms": 40,
+        "wait_after_ms": 90
+      },
+      "phase": "COMPLETED"
+    },
+    {
+      "step": 16,
+      "wall_ts": 1797183333.454,
+      "elapsed_ms": 215.5,
+      "virtual_time_ms": 3181.5,
+      "spec": {
+        "type": "key_press",
+        "key": "ArrowRight",
+        "modifiers": [],
+        "hold_ms": 40,
+        "wait_after_ms": 90
+      },
+      "phase": "COMPLETED"
+    },
+    {
+      "step": 17,
+      "wall_ts": 1797183333.67,
+      "elapsed_ms": 215.0,
+      "virtual_time_ms": 3311.5,
+      "spec": {
+        "type": "key_press",
+        "key": "ArrowRight",
+        "modifiers": [],
+        "hold_ms": 40,
+        "wait_after_ms": 90
+      },
+      "phase": "COMPLETED"
+    },
+    {
+      "step": 18,
+      "wall_ts": 1797183333.888,
+      "elapsed_ms": 215.7,
+      "virtual_time_ms": 3441.5,
+      "spec": {
+        "type": "key_press",
+        "key": "ArrowDown",
+        "modifiers": [],
+        "hold_ms": 40,
+        "wait_after_ms": 90
+      },
+      "phase": "COMPLETED"
+    },
+    {
+      "step": 19,
+      "wall_ts": 1797183334.104,
+      "elapsed_ms": 214.7,
+      "virtual_time_ms": 3571.5,
+      "spec": {
+        "type": "key_press",
+        "key": "ArrowLeft",
+        "modifiers": [],
+        "hold_ms": 40,
+        "wait_after_ms": 90
+      },
+      "phase": "COMPLETED"
+    },
+    {
+      "step": 20,
+      "wall_ts": 1797183334.321,
+      "elapsed_ms": 214.8,
+      "virtual_time_ms": 3701.5,
+      "spec": {
+        "type": "key_press",
+        "key": "ArrowLeft",
+        "modifiers": [],
+        "hold_ms": 40,
+        "wait_after_ms": 90
+      },
+      "phase": "COMPLETED"
+    },
+    {
+      "step": 21,
+      "wall_ts": 1797183334.537,
+      "elapsed_ms": 214.5,
+      "virtual_time_ms": 3831.5,
+      "spec": {
+        "type": "key_press",
+        "key": "ArrowLeft",
+        "modifiers": [],
+        "hold_ms": 40,
+        "wait_after_ms": 90
+      },
+      "phase": "COMPLETED"
+    },
+    {
+      "step": 22,
+      "wall_ts": 1797183334.753,
+      "elapsed_ms": 214.6,
+      "virtual_time_ms": 3961.5,
+      "spec": {
+        "type": "key_press",
+        "key": "ArrowLeft",
+        "modifiers": [],
+        "hold_ms": 40,
+        "wait_after_ms": 90
+      },
+      "phase": "COMPLETED"
+    },
+    {
+      "step": 23,
+      "wall_ts": 1797183336.17,
+      "elapsed_ms": 219.3,
+      "virtual_time_ms": 4091.5,
+      "spec": {
+        "type": "key_press",
+        "key": "ArrowLeft",
+        "modifiers": [],
+        "hold_ms": 40,
+        "wait_after_ms": 90
+      },
+      "phase": "COMPLETED"
+    },
+    {
+      "step": 24,
+      "wall_ts": 1797183336.386,
+      "elapsed_ms": 213.9,
+      "virtual_time_ms": 4221.5,
+      "spec": {
+        "type": "key_press",
+        "key": "ArrowUp",
+        "modifiers": [],
+        "hold_ms": 40,
+        "wait_after_ms": 90
+      },
+      "phase": "COMPLETED"
+    },
+    {
+      "step": 25,
+      "wall_ts": 1797183336.604,
+      "elapsed_ms": 216.3,
+      "virtual_time_ms": 4351.5,
+      "spec": {
+        "type": "key_press",
+        "key": "ArrowUp",
+        "modifiers": [],
+        "hold_ms": 40,
+        "wait_after_ms": 90
+      },
+      "phase": "COMPLETED"
+    },
+    {
+      "step": 26,
+      "wall_ts": 1797183336.82,
+      "elapsed_ms": 214.5,
+      "virtual_time_ms": 4481.5,
+      "spec": {
+        "type": "key_press",
+        "key": "ArrowUp",
+        "modifiers": [],
+        "hold_ms": 40,
+        "wait_after_ms": 90
+      },
+      "phase": "COMPLETED"
+    },
+    {
+      "step": 27,
+      "wall_ts": 1797183337.036,
+      "elapsed_ms": 214.5,
+      "virtual_time_ms": 4611.5,
+      "spec": {
+        "type": "key_press",
+        "key": "ArrowDown",
+        "modifiers": [],
+        "hold_ms": 40,
+        "wait_after_ms": 90
+      },
+      "phase": "COMPLETED"
+    },
+    {
+      "step": 28,
+      "wall_ts": 1797183337.253,
+      "elapsed_ms": 214.8,
+      "virtual_time_ms": 4741.5,
+      "spec": {
+        "type": "key_press",
+        "key": "ArrowDown",
+        "modifiers": [],
+        "hold_ms": 40,
+        "wait_after_ms": 90
+      },
+      "phase": "COMPLETED"
+    },
+    {
+      "step": 29,
+      "wall_ts": 1797183337.47,
+      "elapsed_ms": 214.8,
+      "virtual_time_ms": 4871.5,
+      "spec": {
+        "type": "key_press",
+        "key": "ArrowDown",
+        "modifiers": [],
+        "hold_ms": 40,
+        "wait_after_ms": 90
+      },
+      "phase": "COMPLETED"
+    },
+    {
+      "step": 30,
+      "wall_ts": 1797183337.686,
+      "elapsed_ms": 215.1,
+      "virtual_time_ms": 5001.5,
+      "spec": {
+        "type": "key_press",
+        "key": "ArrowRight",
+        "modifiers": [],
+        "hold_ms": 40,
+        "wait_after_ms": 90
+      },
+      "phase": "COMPLETED"
+    },
+    {
+      "step": 31,
+      "wall_ts": 1797183337.903,
+      "elapsed_ms": 215.0,
+      "virtual_time_ms": 5131.5,
+      "spec": {
+        "type": "key_press",
+        "key": "ArrowRight",
+        "modifiers": [],
+        "hold_ms": 40,
+        "wait_after_ms": 90
+      },
+      "phase": "COMPLETED"
+    },
+    {
+      "step": 32,
+      "wall_ts": 1797183338.12,
+      "elapsed_ms": 215.3,
+      "virtual_time_ms": 5261.5,
+      "spec": {
+        "type": "key_press",
+        "key": "ArrowUp",
+        "modifiers": [],
+        "hold_ms": 40,
+        "wait_after_ms": 90
+      },
+      "phase": "COMPLETED"
+    },
+    {
+      "step": 33,
+      "wall_ts": 1797183338.336,
+      "elapsed_ms": 213.9,
+      "virtual_time_ms": 5391.5,
+      "spec": {
+        "type": "key_press",
+        "key": "ArrowUp",
+        "modifiers": [],
+        "hold_ms": 40,
+        "wait_after_ms": 90
+      },
+      "phase": "COMPLETED"
+    },
+    {
+      "step": 34,
+      "wall_ts": 1797183338.553,
+      "elapsed_ms": 214.8,
+      "virtual_time_ms": 5521.5,
+      "spec": {
+        "type": "key_press",
+        "key": "ArrowUp",
+        "modifiers": [],
+        "hold_ms": 40,
+        "wait_after_ms": 90
+      },
+      "phase": "COMPLETED"
+    },
+    {
+      "step": 35,
+      "wall_ts": 1797183338.77,
+      "elapsed_ms": 215.6,
+      "virtual_time_ms": 5651.5,
+      "spec": {
+        "type": "key_press",
+        "key": "ArrowRight",
+        "modifiers": [],
+        "hold_ms": 40,
+        "wait_after_ms": 90
+      },
+      "phase": "COMPLETED"
+    },
+    {
+      "step": 36,
+      "wall_ts": 1797183338.986,
+      "elapsed_ms": 214.3,
+      "virtual_time_ms": 5781.5,
+      "spec": {
+        "type": "key_press",
+        "key": "ArrowUp",
+        "modifiers": [],
+        "hold_ms": 40,
+        "wait_after_ms": 90
+      },
+      "phase": "COMPLETED"
+    },
+    {
+      "step": 37,
+      "wall_ts": 1797183339.203,
+      "elapsed_ms": 215.2,
+      "virtual_time_ms": 5911.5,
+      "spec": {
+        "type": "key_press",
+        "key": "ArrowLeft",
+        "modifiers": [],
+        "hold_ms": 40,
+        "wait_after_ms": 90
+      },
+      "phase": "COMPLETED"
+    },
+    {
+      "step": 38,
+      "wall_ts": 1797183339.419,
+      "elapsed_ms": 214.7,
+      "virtual_time_ms": 6041.5,
+      "spec": {
+        "type": "key_press",
+        "key": "ArrowDown",
+        "modifiers": [],
+        "hold_ms": 40,
+        "wait_after_ms": 90
+      },
+      "phase": "COMPLETED"
+    },
+    {
+      "step": 39,
+      "wall_ts": 1797183339.636,
+      "elapsed_ms": 214.6,
+      "virtual_time_ms": 6171.5,
+      "spec": {
+        "type": "key_press",
+        "key": "ArrowDown",
+        "modifiers": [],
+        "hold_ms": 40,
+        "wait_after_ms": 90
+      },
+      "phase": "COMPLETED"
+    },
+    {
+      "step": 40,
+      "wall_ts": 1797183339.852,
+      "elapsed_ms": 215.1,
+      "virtual_time_ms": 6301.5,
+      "spec": {
+        "type": "key_press",
+        "key": "ArrowDown",
+        "modifiers": [],
+        "hold_ms": 40,
+        "wait_after_ms": 90
+      },
+      "phase": "COMPLETED"
+    },
+    {
+      "step": 41,
+      "wall_ts": 1797183340.153,
+      "elapsed_ms": 216.4,
+      "virtual_time_ms": 6431.5,
+      "spec": {
+        "type": "key_press",
+        "key": "ArrowDown",
+        "modifiers": [],
+        "hold_ms": 40,
+        "wait_after_ms": 90
+      },
+      "phase": "COMPLETED"
+    },
+    {
+      "step": 42,
+      "wall_ts": 1797183340.37,
+      "elapsed_ms": 214.9,
+      "virtual_time_ms": 6561.5,
+      "spec": {
+        "type": "key_press",
+        "key": "ArrowRight",
+        "modifiers": [],
+        "hold_ms": 40,
+        "wait_after_ms": 90
+      },
+      "phase": "COMPLETED"
+    },
+    {
+      "step": 43,
+      "wall_ts": 1797183340.587,
+      "elapsed_ms": 215.4,
+      "virtual_time_ms": 6691.5,
+      "spec": {
+        "type": "key_press",
+        "key": "ArrowDown",
+        "modifiers": [],
+        "hold_ms": 40,
+        "wait_after_ms": 90
+      },
+      "phase": "COMPLETED"
+    },
+    {
+      "step": 44,
+      "wall_ts": 1797183340.803,
+      "elapsed_ms": 214.4,
+      "virtual_time_ms": 6821.5,
+      "spec": {
+        "type": "key_press",
+        "key": "ArrowDown",
+        "modifiers": [],
+        "hold_ms": 40,
+        "wait_after_ms": 90
+      },
+      "phase": "COMPLETED"
+    },
+    {
+      "step": 45,
+      "wall_ts": 1797183341.019,
+      "elapsed_ms": 214.5,
+      "virtual_time_ms": 6951.5,
+      "spec": {
+        "type": "key_press",
+        "key": "ArrowLeft",
+        "modifiers": [],
+        "hold_ms": 40,
+        "wait_after_ms": 90
+      },
+      "phase": "COMPLETED"
+    },
+    {
+      "step": 46,
+      "wall_ts": 1797183341.236,
+      "elapsed_ms": 214.7,
+      "virtual_time_ms": 7081.5,
+      "spec": {
+        "type": "key_press",
+        "key": "ArrowUp",
+        "modifiers": [],
+        "hold_ms": 40,
+        "wait_after_ms": 90
+      },
+      "phase": "COMPLETED"
+    },
+    {
+      "step": 47,
+      "wall_ts": 1797183341.453,
+      "elapsed_ms": 215.7,
+      "virtual_time_ms": 7211.5,
+      "spec": {
+        "type": "key_press",
+        "key": "ArrowUp",
+        "modifiers": [],
+        "hold_ms": 40,
+        "wait_after_ms": 90
+      },
+      "phase": "COMPLETED"
+    },
+    {
+      "step": 48,
+      "wall_ts": 1797183341.67,
+      "elapsed_ms": 215.1,
+      "virtual_time_ms": 7341.5,
+      "spec": {
+        "type": "key_press",
+        "key": "ArrowUp",
+        "modifiers": [],
+        "hold_ms": 40,
+        "wait_after_ms": 90
+      },
+      "phase": "COMPLETED"
+    },
+    {
+      "step": 49,
+      "wall_ts": 1797183341.886,
+      "elapsed_ms": 214.0,
+      "virtual_time_ms": 7471.5,
+      "spec": {
+        "type": "key_press",
+        "key": "ArrowUp",
+        "modifiers": [],
+        "hold_ms": 40,
+        "wait_after_ms": 90
+      },
+      "phase": "COMPLETED"
+    },
+    {
+      "step": 50,
+      "wall_ts": 1797183342.104,
+      "elapsed_ms": 215.6,
+      "virtual_time_ms": 7601.5,
+      "spec": {
+        "type": "key_press",
+        "key": "ArrowUp",
+        "modifiers": [],
+        "hold_ms": 40,
+        "wait_after_ms": 90
+      },
+      "phase": "COMPLETED"
+    }
+  ]
+}

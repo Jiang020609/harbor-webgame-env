@@ -1,0 +1,140 @@
+{
+  "schema_version": 1,
+  "id": "b0c1bc75-f38d-41f6-a23c-481e5305dafd",
+  "task_name": "canvas-sokoban",
+  "trial_name": "canvas-sokoban__FsUvV8g",
+  "trial_uri": "file://<jobs>/sokoban-claude-opus-5-5-separate-soko_frozen/canvas-sokoban__FsUvV8g",
+  "task_id": {
+    "path": "canvas-sokoban"
+  },
+  "source": null,
+  "task_checksum": "aca336d76f915781d084b905a5cb57b8001105710ab597745d4a49e4e35ecbe7",
+  "config": {
+    "schema_version": 1,
+    "task": {
+      "path": "canvas-sokoban",
+      "git_url": null,
+      "git_commit_id": null,
+      "name": null,
+      "ref": null,
+      "overwrite": false,
+      "download_dir": null,
+      "source": null
+    },
+    "trial_name": "canvas-sokoban__FsUvV8g",
+    "trials_dir": "<jobs>/sokoban-claude-opus-5-5-separate-soko_frozen",
+    "install_only": false,
+    "timeout_multiplier": 1.0,
+    "agent_timeout_multiplier": null,
+    "verifier_timeout_multiplier": null,
+    "agent_setup_timeout_multiplier": 2.5,
+    "environment_build_timeout_multiplier": null,
+    "agent": {
+      "name": "claude-code",
+      "import_path": null,
+      "model_name": "anthropic/claude-opus-5-5",
+      "base_url": null,
+      "model_api_key_name": null,
+      "model_api_format": null,
+      "skip_model_parsing": false,
+      "n_concurrent": null,
+      "concurrency_group": null,
+      "skills": [],
+      "override_timeout_sec": null,
+      "override_setup_timeout_sec": null,
+      "max_timeout_sec": null,
+      "resume_trajectory": false,
+      "load_trajectory": null,
+      "extra_allowed_hosts": [],
+      "kwargs": {},
+      "env": {
+        "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": "1"
+      },
+      "mcp_servers": []
+    },
+    "user_agent": null,
+    "environment": {
+      "type": "docker",
+      "import_path": null,
+      "force_build": false,
+      "delete": true,
+      "stream": false,
+      "record": false,
+      "cpu_enforcement_policy": "auto",
+      "memory_enforcement_policy": "auto",
+      "override_cpus": null,
+      "override_memory_mb": null,
+      "override_storage_mb": null,
+      "override_gpus": null,
+      "override_tpu": null,
+      "mounts": null,
+      "extra_docker_compose": [],
+      "kwargs": {},
+      "extra_allowed_hosts": []
+    },
+    "verifier": {
+      "override_timeout_sec": null,
+      "max_timeout_sec": null,
+      "disable": false
+    },
+    "override_error_policy": {},
+    "artifacts": [],
+    "extra_instruction_paths": [],
+    "extra_instructions": [],
+    "job_id": "ec635a04-1626-44e3-b82d-e2925038bf0b",
+    "source_trial": null
+  },
+  "agent_info": {
+    "name": "claude-code",
+    "version": "2.1.346",
+    "model_info": {
+      "name": "claude-opus-5-5",
+      "provider": "anthropic"
+    }
+  },
+  "agent_result": {
+    "n_input_tokens": 834136,
+    "n_cache_tokens": 754656,
+    "n_output_tokens": 27559,
+    "cost_usd": 1.0994632000000002,
+    "model_usage": {
+      "claude-opus-5-5": {
+        "n_input_tokens": 834136,
+        "n_cache_tokens": 754656,
+        "n_output_tokens": 27559,
+        "cost_usd": 1.0994632000000002
+      }
+    },
+    "rollout_details": null,
+    "metadata": {
+      "cost_source": "claude_code_estimate"
+    }
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "verifier_environment_mode": "separate",
+  "exception_info": null,
+  "started_at": "2026-12-14T03:59:02.440789Z",
+  "finished_at": "2026-12-14T04:04:49.575591Z",
+  "environment_setup": {
+    "started_at": "2026-12-14T03:59:02.454200Z",
+    "finished_at": "2026-12-14T03:59:10.865475Z"
+  },
+  "agent_setup": {
+    "started_at": "2026-12-14T03:59:10.865534Z",
+    "finished_at": "2026-12-14T03:59:25.857564Z"
+  },
+  "agent_execution": {
+    "started_at": "2026-12-14T03:59:25.857868Z",
+    "finished_at": "2026-12-14T04:04:10.762201Z"
+  },
+  "verifier": {
+    "started_at": "2026-12-14T04:04:35.436038Z",
+    "finished_at": "2026-12-14T04:04:49.575573Z"
+  },
+  "step_results": null,
+  "reward_valid": true
+}

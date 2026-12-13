@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en-us">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <title>Rubik's Cube 3D (Offline Harbor Runtime)</title>
+    <link rel="shortcut icon" href="TemplateData/favicon.ico">
+    <style>
+      html, body {
+        margin: 0;
+        padding: 0;
+        width: 1024px;
+        height: 768px;
+        overflow: hidden;
+        background: #808080;
+        user-select: none;
+        -webkit-user-select: none;
+      }
+      #gameContainer {
+        width: 1024px;
+        height: 768px;
+        position: relative;
+        overflow: hidden;
+      }
+      #gameContainer canvas {
+        width: 1024px !important;
+        height: 768px !important;
+        display: block;
+      }
+    </style>
+    <script>
+      // Offline guard: neutralize external navigation popups and redirect/block external requests.
+      (function () {
+        window.__OFFLINE_GUARD_LOG__ = [];
+        window.__UNITY_PROGRESS__ = 0;
+        window.__UNITY_READY__ = false;
+        window.__UNITY_SAVE_LINES__ = [];
+        window.__UNITY_CONSOLE_LOGS__ = [];
+
+        // Capture Unity Debug.Log("Save: ...") lines emitted via UnityLoader's console.log
+        var origConsoleLog = console.log.bind(console);
+        console.log = function () {
+          if (arguments.length > 0) {
+            var s = String(arguments[0]);
+            if (s.indexOf("Save: ") === 0) {
+              window.__UNITY_SAVE_LINES__.push(s);
+              if (window.__UNITY_SAVE_LINES__.length > 8) {
+                window.__UNITY_SAVE_LINES__.shift();
+              }
+            }
+            if (window.__UNITY_CONSOLE_LOGS__.length < 200) {
+              window.__UNITY_CONSOLE_LOGS__.push(s);
+            }
+          }
+          return origConsoleLog.apply(console, arguments);
+        };
+
+        // 1. Block external popup links (e.g., Privacy Policy / Google Play store via _openWindow).
+        window.open = function (url) {
+          window.__OFFLINE_GUARD_LOG__.push({ type: "window.open.blocked", url: String(url || "") });
+          return null;
+        };
+
+        // 2. Rewrite legacy external audio URLs (dead ucoz.ru links that otherwise stall Controll.randomize)
+        //    and reject all other non-local network requests.
+        var AUDIO_REWRITES = {
+          "http://testrubikbuild.ucoz.ru/fireloud.wav": "/offline-audio/fireloud.wav",
+          "https://testrubikbuild.ucoz.ru/fireloud.wav": "/offline-audio/fireloud.wav",
+          "http://testrubikbuild.ucoz.ru/Well_Done_CCBY3.ogg": "/offline-audio/Well_Done_CCBY3.ogg",
+          "https://testrubikbuild.ucoz.ru/Well_Done_CCBY3.ogg": "/offline-audio/Well_Done_CCBY3.ogg"
+        };
+
+        function resolveOfflineUrl(rawUrl) {
+          var s = String(rawUrl || "");
+          if (Object.prototype.hasOwnProperty.call(AUDIO_REWRITES, s)) {
+            window.__OFFLINE_GUARD_LOG__.push({ type: "xhr.rewritten", from: s, to: AUDIO_REWRITES[s] });
+            return { allowed: true, url: AUDIO_REWRITES[s] };
+          }
+          if (s.startsWith("blob:") || s.startsWith("data:") || s.startsWith("/") || !/^https?:\/\//i.test(s)) {
+            return { allowed: true, url: s };
+          }
+          try {
+            var u = new URL(s, window.location.href);
+            if (u.hostname === "127.0.0.1" || u.hostname === "localhost" || u.hostname === window.location.hostname) {
+              return { allowed: true, url: s };
+            }
+          } catch (e) {}
+          window.__OFFLINE_GUARD_LOG__.push({ type: "network.blocked", url: s });
+          return { allowed: false, url: s };
+        }
+
+        var origOpen = XMLHttpRequest.prototype.open;
+        var origSend = XMLHttpRequest.prototype.send;
+        XMLHttpRequest.prototype.open = function (method, url) {
+          var res = resolveOfflineUrl(url);
+          this.__offlineBlocked = !res.allowed;
+          var args = Array.prototype.slice.call(arguments);
+          args[1] = res.url;
+          return origOpen.apply(this, args);
+        };
+        XMLHttpRequest.prototype.send = function () {
+          if (this.__offlineBlocked) {
+            var self = this;
+            setTimeout(function () {
+              try {
+                if (typeof self.onerror === "function") self.onerror(new ProgressEvent("error"));
+              } catch (e) {}
+            }, 0);
+            return;
+          }
+          return origSend.apply(this, arguments);
+        };
+
+        if (typeof window.fetch === "function") {
+          var origFetch = window.fetch.bind(window);
+          window.fetch = function (input, init) {
+            var url = typeof input === "string" ? input : (input && input.url) || "";
+            var res = resolveOfflineUrl(url);
+            if (!res.allowed) {
+              return Promise.reject(new TypeError("Blocked external request in offline mode: " + url));
+            }
+            return origFetch(res.url, init);
+          };
+        }
+      })();
+    </script>
+    <script src="TemplateData/UnityProgress.js"></script>
+    <script src="Build/UnityLoader.js"></script>
+    <script>
+      var gameInstance = null;
+      window.addEventListener("DOMContentLoaded", function () {
+        gameInstance = UnityLoader.instantiate(
+          "gameContainer",
+          "Build/RubiksWGL_build.json",
+          {
+            onProgress: function (inst, progress) {
+              window.__UNITY_PROGRESS__ = progress;
+              try { UnityProgress(inst, progress); } catch (e) {}
+              if (progress >= 1) {
+                window.__UNITY_READY__ = true;
+              }
+            },
+            Module: {
+              print: function (text) {
+                var s = String(text);
+                if (s.indexOf("Save: ") === 0) {
+                  window.__UNITY_SAVE_LINES__.push(s);
+                  if (window.__UNITY_SAVE_LINES__.length > 8) {
+                    window.__UNITY_SAVE_LINES__.shift();
+                  }
+                }
+                if (window.__UNITY_CONSOLE_LOGS__.length < 200) {
+                  window.__UNITY_CONSOLE_LOGS__.push(s);
+                }
+                console.log(s);
+              },
+              printErr: function (text) {
+                console.warn(String(text));
+              }
+            }
+          }
+        );
+        window.gameInstance = gameInstance;
+      });
+    </script>
+  </head>
+  <body>
+    <div id="gameContainer"></div>
+  </body>
+</html>

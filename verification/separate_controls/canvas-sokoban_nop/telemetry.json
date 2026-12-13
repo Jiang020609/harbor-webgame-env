@@ -1,0 +1,67 @@
+{
+  "config": {
+    "adapter": "sokoban_2d",
+    "viewport": [
+      1024,
+      768
+    ],
+    "clock_mode": "virtual",
+    "scramble_seed": null,
+    "max_actions": 120
+  },
+  "runtime": {
+    "trial_nonce": "19e7e909f0f559357854605e128d2774",
+    "healthy": true,
+    "crash_reason": null,
+    "step_count": 0,
+    "actions_used": 0,
+    "blocked_external_requests": [],
+    "console_errors": [],
+    "annotated_frames": 19,
+    "annotated_video_sha256": "b8e48e2c62a21a4eaff19cdddc0bdaa1285767fb554e7dc6900603d7cbb9bc52",
+    "annotated_video_bytes": 36258
+  },
+  "adapter_telemetry": {
+    "adapter": "sokoban_2d",
+    "latest": {
+      "started": false,
+      "level_index": 0,
+      "total_levels": 3,
+      "levels_cleared": 0,
+      "all_cleared": false,
+      "boxes_on_goals": 0,
+      "total_boxes": 0,
+      "level_initial_boxes_on_goals": 0,
+      "total_moves": 0,
+      "level_moves": 0,
+      "board_seed": null,
+      "level_transform": {
+        "rot90": 1,
+        "mirror_x": false
+      },
+      "board_state": null
+    },
+    "history": [
+      {
+        "step": 0,
+        "started": false,
+        "level_index": 0,
+        "total_levels": 3,
+        "levels_cleared": 0,
+        "all_cleared": false,
+        "boxes_on_goals": 0,
+        "total_boxes": 0,
+        "level_initial_boxes_on_goals": 0,
+        "total_moves": 0,
+        "level_moves": 0,
+        "board_seed": null,
+        "level_transform": {
+          "rot90": 1,
+          "mirror_x": false
+        },
+        "board_state": null
+      }
+    ]
+  },
+  "actions": []
+}

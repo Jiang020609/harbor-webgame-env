@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gui-game-mcp"
+version = "0.1.0"
+description = "General GUI-Centric Game MCP Server and Trusted Runtime for Harbor WebGamePlay Evaluation"
+requires-python = ">=3.10"
+dependencies = [
+    "mcp>=1.9.0,<2.0.0",
+    "playwright==1.50.0",
+    "Pillow>=10.0.0",
+    "starlette>=0.40.0",
+    "uvicorn>=0.30.0",
+]
+
+[project.scripts]
+gui-game-mcp = "gui_game_mcp.main:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["gui_game_mcp*"]
+
+[tool.setuptools.package-data]
+gui_game_mcp = ["*.js"]

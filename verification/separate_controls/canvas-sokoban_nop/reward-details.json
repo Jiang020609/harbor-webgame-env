@@ -1,0 +1,29 @@
+{
+  "ok": true,
+  "healthy": true,
+  "reward": 0.0,
+  "reason": "not_started_or_zero_moves",
+  "trial_nonce": "19e7e909f0f559357854605e128d2774",
+  "metrics": {
+    "total_levels": 3,
+    "levels_cleared": 0,
+    "all_cleared": false,
+    "current_level_index": 0,
+    "boxes_on_goals": 0,
+    "total_boxes": 0,
+    "level_initial_boxes_on_goals": 0,
+    "total_moves": 0,
+    "level_moves": 0,
+    "started": false,
+    "active_level_deadlocked": false,
+    "actions_used": 0,
+    "step_count": 0,
+    "trial_nonce": "19e7e909f0f559357854605e128d2774",
+    "virtual_time_ms": 900.6,
+    "blocked_external_count": 0,
+    "clock_mode": "virtual",
+    "scramble_seed": null
+  },
+  "integrity_sha256": "07a7000afaa33f3aa91d083a60ec385c5ed35a3f6e99e3c25b6961e8e8a9fc92",
+  "hmac_verified": true
+}

@@ -1,0 +1,37 @@
+name: Offline QA & Scoring Invariants
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  offline-qa:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate and verify 0600 per-task tokens
+        run: |
+          python3 scripts/gen_verifier_tokens.py
+          python3 scripts/gen_verifier_tokens.py --check
+
+      - name: Verify MCP bundle sync parity
+        run: |
+          ./scripts/sync_mcp.sh
+          git diff --exit-code
+
+      - name: Run pure-function scoring & security unit tests
+        run: python3 dev-tests/test_scoring_invariants.py
+
+      - name: Run offline pipeline audit (manifests, trust boundaries, dedup, archive QA)
+        run: python3 scripts/audit_pipeline.py
+
+      - name: Validate Docker Compose configurations
+        run: |
+          docker compose -f y8-rubiks-cube-3d/environment/docker-compose.yaml config -q
+          docker compose -f canvas-sokoban/environment/docker-compose.yaml config -q

@@ -1,0 +1,306 @@
+{
+  "schema_sha256": "886bd7ad8d476b2a6e64bcd81982e7f2643e92b2b745cd0541b9f7efb86b87bb",
+  "tool_count": 10,
+  "tools": [
+    {
+      "name": "click",
+      "description": "Click at viewport pixel coordinates (x, y) and return the resulting game frame.\n\n        Args:\n            x: Horizontal pixel coordinate (0..width-1).\n            y: Vertical pixel coordinate (0..height-1).\n            button: Mouse button: \"left\", \"right\", or \"middle\".\n            hold_ms: Press duration in milliseconds (10..3000).\n            clicks: Number of clicks (1..3).\n            wait_after_ms: Settling wait time in milliseconds after release (0..10000).\n        ",
+      "inputSchema": {
+        "properties": {
+          "x": {
+            "title": "X",
+            "type": "integer"
+          },
+          "y": {
+            "title": "Y",
+            "type": "integer"
+          },
+          "button": {
+            "default": "left",
+            "title": "Button",
+            "type": "string"
+          },
+          "hold_ms": {
+            "default": 80,
+            "title": "Hold Ms",
+            "type": "integer"
+          },
+          "clicks": {
+            "default": 1,
+            "title": "Clicks",
+            "type": "integer"
+          },
+          "wait_after_ms": {
+            "default": 400,
+            "title": "Wait After Ms",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "x",
+          "y"
+        ],
+        "title": "clickArguments",
+        "type": "object"
+      }
+    },
+    {
+      "name": "drag",
+      "description": "Press, continuously drag from (start_x, start_y) to (end_x, end_y), and release.\n\n        Useful for 3D slice twists, camera orbit rotation, sliders, and drag-and-drop.\n\n        Args:\n            start_x: Starting X coordinate.\n            start_y: Starting Y coordinate.\n            end_x: Ending X coordinate.\n            end_y: Ending Y coordinate.\n            button: \"left\" or \"right\".\n            duration_ms: Total drag duration in milliseconds (50..3000).\n            steps: Number of intermediate pointer moves along the drag path (2..60).\n            wait_after_ms: Settling wait time after release for animations to complete.\n        ",
+      "inputSchema": {
+        "properties": {
+          "start_x": {
+            "title": "Start X",
+            "type": "integer"
+          },
+          "start_y": {
+            "title": "Start Y",
+            "type": "integer"
+          },
+          "end_x": {
+            "title": "End X",
+            "type": "integer"
+          },
+          "end_y": {
+            "title": "End Y",
+            "type": "integer"
+          },
+          "button": {
+            "default": "left",
+            "title": "Button",
+            "type": "string"
+          },
+          "duration_ms": {
+            "default": 450,
+            "title": "Duration Ms",
+            "type": "integer"
+          },
+          "steps": {
+            "default": 16,
+            "title": "Steps",
+            "type": "integer"
+          },
+          "wait_after_ms": {
+            "default": 650,
+            "title": "Wait After Ms",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "start_x",
+          "start_y",
+          "end_x",
+          "end_y"
+        ],
+        "title": "dragArguments",
+        "type": "object"
+      }
+    },
+    {
+      "name": "execute_actions",
+      "description": "Execute a batch sequence of up to 20 GUI actions in one round-trip.\n\n        Each item must include `\"type\"` in:\n        `\"click\" | \"move\" | \"drag\" | \"scroll\" | \"key_press\" | \"key_down\" | \"key_up\" | \"wait\"`,\n        along with that primitive's parameters. Returns the final settled screenshot.\n        ",
+      "inputSchema": {
+        "properties": {
+          "actions": {
+            "items": {
+              "additionalProperties": true,
+              "type": "object"
+            },
+            "title": "Actions",
+            "type": "array"
+          }
+        },
+        "required": [
+          "actions"
+        ],
+        "title": "execute_actionsArguments",
+        "type": "object"
+      }
+    },
+    {
+      "name": "key_down",
+      "description": "Hold a key down until a matching key_up(key) is issued.",
+      "inputSchema": {
+        "properties": {
+          "key": {
+            "title": "Key",
+            "type": "string"
+          }
+        },
+        "required": [
+          "key"
+        ],
+        "title": "key_downArguments",
+        "type": "object"
+      }
+    },
+    {
+      "name": "key_press",
+      "description": "Press and release a single key or modifier key combination.\n\n        Args:\n            key: Key name (e.g., \"ArrowUp\", \"ArrowLeft\", \"Enter\", \"Space\", \"r\", \"z\", \"Escape\").\n            modifiers: Optional modifier keys held during press (e.g., [\"Control\"], [\"Shift\"]).\n            hold_ms: Hold duration in milliseconds (10..3000).\n            wait_after_ms: Settling wait time after release.\n        ",
+      "inputSchema": {
+        "properties": {
+          "key": {
+            "title": "Key",
+            "type": "string"
+          },
+          "modifiers": {
+            "anyOf": [
+              {
+                "items": {
+                  "type": "string"
+                },
+                "type": "array"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Modifiers"
+          },
+          "hold_ms": {
+            "default": 80,
+            "title": "Hold Ms",
+            "type": "integer"
+          },
+          "wait_after_ms": {
+            "default": 350,
+            "title": "Wait After Ms",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "key"
+        ],
+        "title": "key_pressArguments",
+        "type": "object"
+      }
+    },
+    {
+      "name": "key_up",
+      "description": "Release a previously held key.",
+      "inputSchema": {
+        "properties": {
+          "key": {
+            "title": "Key",
+            "type": "string"
+          },
+          "wait_after_ms": {
+            "default": 200,
+            "title": "Wait After Ms",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "key"
+        ],
+        "title": "key_upArguments",
+        "type": "object"
+      }
+    },
+    {
+      "name": "move",
+      "description": "Move the mouse cursor smoothly to viewport pixel coordinates (x, y).\n\n        Args:\n            x: Target horizontal pixel coordinate.\n            y: Target vertical pixel coordinate.\n            steps: Interpolation steps (1..30).\n            wait_after_ms: Settling wait time in milliseconds.\n        ",
+      "inputSchema": {
+        "properties": {
+          "x": {
+            "title": "X",
+            "type": "integer"
+          },
+          "y": {
+            "title": "Y",
+            "type": "integer"
+          },
+          "steps": {
+            "default": 5,
+            "title": "Steps",
+            "type": "integer"
+          },
+          "wait_after_ms": {
+            "default": 150,
+            "title": "Wait After Ms",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "x",
+          "y"
+        ],
+        "title": "moveArguments",
+        "type": "object"
+      }
+    },
+    {
+      "name": "observe",
+      "description": "Capture and return the current game screen without consuming action budget.\n\n        Args:\n            include_image: Whether to inline the PNG screenshot as an MCP ImageContent block.\n            show_grid: If True, overlays a 128px coordinate ruler grid on the returned screenshot\n                to help aim clicks and drags accurately.\n        ",
+      "inputSchema": {
+        "properties": {
+          "include_image": {
+            "default": true,
+            "title": "Include Image",
+            "type": "boolean"
+          },
+          "show_grid": {
+            "default": false,
+            "title": "Show Grid",
+            "type": "boolean"
+          }
+        },
+        "title": "observeArguments",
+        "type": "object"
+      }
+    },
+    {
+      "name": "scroll",
+      "description": "Scroll the mouse wheel at (x, y) (e.g., to zoom a 3D camera or scroll menus).\n\n        Args:\n            x: Cursor X coordinate.\n            y: Cursor Y coordinate.\n            delta_x: Horizontal scroll delta.\n            delta_y: Vertical scroll delta (negative zooms in / scrolls up, positive zooms out).\n            wait_after_ms: Settling wait time after scrolling.\n        ",
+      "inputSchema": {
+        "properties": {
+          "x": {
+            "title": "X",
+            "type": "integer"
+          },
+          "y": {
+            "title": "Y",
+            "type": "integer"
+          },
+          "delta_x": {
+            "default": 0,
+            "title": "Delta X",
+            "type": "integer"
+          },
+          "delta_y": {
+            "default": 0,
+            "title": "Delta Y",
+            "type": "integer"
+          },
+          "wait_after_ms": {
+            "default": 300,
+            "title": "Wait After Ms",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "x",
+          "y"
+        ],
+        "title": "scrollArguments",
+        "type": "object"
+      }
+    },
+    {
+      "name": "wait",
+      "description": "Advance the game clock by duration_ms (50..10000) and observe the updated screen.",
+      "inputSchema": {
+        "properties": {
+          "duration_ms": {
+            "default": 500,
+            "title": "Duration Ms",
+            "type": "integer"
+          }
+        },
+        "title": "waitArguments",
+        "type": "object"
+      }
+    }
+  ]
+}

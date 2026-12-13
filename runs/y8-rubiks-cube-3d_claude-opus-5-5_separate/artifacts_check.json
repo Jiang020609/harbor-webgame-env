@@ -1,0 +1,27 @@
+{
+  "ok": true,
+  "required": [
+    "telemetry.json",
+    "gameplay_annotated.mp4",
+    "artifacts_manifest.json"
+  ],
+  "archived": [
+    "gameplay_annotated.mp4",
+    "gameplay_raw.webm",
+    "telemetry.json"
+  ],
+  "missing": [],
+  "invalid": {},
+  "file_sha256": {
+    "gameplay_annotated.mp4": "ea81b7996634f31babdc6e66fc6102d24f4420aa34ba7cf559d2391dcbed855c",
+    "gameplay_raw.webm": "40c25b103c0a3c016cbfff778f4ece0938d97b4c245a201443ff8596bb091e36",
+    "telemetry.json": "a52a2d726f3e7c69a3b31d5520ebb9ba10a1decc84bdea22a5ebc63f46aea03e"
+  },
+  "file_bytes": {
+    "gameplay_annotated.mp4": 1855505,
+    "gameplay_raw.webm": 55154157,
+    "telemetry.json": 27807
+  },
+  "manifest_hmac_verified": true,
+  "trial_nonce": "71f2887ebf27fa894306075cba6d56d5"
+}

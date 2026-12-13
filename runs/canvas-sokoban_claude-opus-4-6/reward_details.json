@@ -1,0 +1,24 @@
+{
+  "ok": true,
+  "healthy": true,
+  "reward": 0.7444,
+  "reason": "partial_level_progress",
+  "metrics": {
+    "total_levels": 3,
+    "levels_cleared": 2,
+    "all_cleared": false,
+    "current_level_index": 2,
+    "boxes_on_goals": 1,
+    "total_boxes": 3,
+    "level_initial_boxes_on_goals": 0,
+    "total_moves": 27,
+    "started": true,
+    "actions_used": 28,
+    "step_count": 28,
+    "virtual_time_ms": 20784.5,
+    "blocked_external_count": 0,
+    "clock_mode": "virtual",
+    "scramble_seed": 20260401
+  },
+  "integrity_sha256": "1972f2d80483f68c7695b97827f2bf988dc5819611f5cad5d318af023ef49129"
+}

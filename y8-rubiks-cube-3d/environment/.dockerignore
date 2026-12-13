@@ -1,0 +1,2 @@
+# Keep trusted sidecar source, game assets, and verifier tokens out of main's build context.
+runtime/

@@ -1,0 +1,4 @@
+[verifier] Verified (separate bundle) reward=1.0000 reason=solved_native_win
+[verifier] Archived telemetry.json (81658 bytes)
+[verifier] Archived gameplay_annotated.mp4 (3181498 bytes)
+[verifier] Archived gameplay_raw.mp4 (31849267 bytes)

@@ -1,0 +1,36 @@
+{
+  "entries": {
+    "canvas-sokoban_claude-opus-4-6": {
+      "annotated_mp4_sha256": "473aa3de8e8091f53986a43ff0965d368f352b93f7c862abdeac70297f6a5ef8",
+      "annotated_mp4_bytes": 181651
+    },
+    "canvas-sokoban_claude-opus-4-6_20m": {
+      "annotated_mp4_sha256": "a7e402664d75e20e5ab82f590b2044ae16067f4b27e075e0fc8e7fb71274998d",
+      "annotated_mp4_bytes": 372883
+    },
+    "canvas-sokoban_claude-opus-5-5_20m": {
+      "annotated_mp4_sha256": "4902c1d6665881067e1464f50f6178f221a68d4e2a4cc1064718d76a87853c6a",
+      "annotated_mp4_bytes": 535338
+    },
+    "canvas-sokoban_claude-opus-5-5_separate": {
+      "annotated_mp4_sha256": "5c5ce250382acc6adcfb2bbf5bb92484ae4bbea35ccf6d5f210f6463acf002ba",
+      "annotated_mp4_bytes": 315842
+    },
+    "y8-rubiks-cube-3d_claude-opus-5-5_run1": {
+      "annotated_mp4_sha256": "d578677262f257445727a5568cd7d696463924f77905f2415e4ecd0da0e84b69",
+      "annotated_mp4_bytes": 383959
+    },
+    "y8-rubiks-cube-3d_claude-opus-5-5_run2": {
+      "annotated_mp4_sha256": "1a008d6fe4757f784303dee000fdea4f47f81448779fd6aadafaea2bad69e6b2",
+      "annotated_mp4_bytes": 604147
+    },
+    "y8-rubiks-cube-3d_claude-opus-5-5_run3_40m": {
+      "annotated_mp4_sha256": "ac26efc34282b9a5cfd2c74b5c4dd129131fd23c72beae1aaf65fd73b5ae7283",
+      "annotated_mp4_bytes": 3101805
+    },
+    "y8-rubiks-cube-3d_claude-opus-5-5_separate": {
+      "annotated_mp4_sha256": "ea81b7996634f31babdc6e66fc6102d24f4420aa34ba7cf559d2391dcbed855c",
+      "annotated_mp4_bytes": 1855505
+    }
+  }
+}

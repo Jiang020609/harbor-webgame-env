@@ -1,0 +1,20 @@
+{
+  "entries": {
+    "canvas-sokoban_nop": {
+      "annotated_mp4_sha256": "b8e48e2c62a21a4eaff19cdddc0bdaa1285767fb554e7dc6900603d7cbb9bc52",
+      "annotated_mp4_bytes": 36258
+    },
+    "canvas-sokoban_oracle": {
+      "annotated_mp4_sha256": "0c830a68f8d9e95b8c40b41e94d6c8d739f7a2e2b726b68c922120625d562181",
+      "annotated_mp4_bytes": 206803
+    },
+    "y8-rubiks-cube-3d_nop": {
+      "annotated_mp4_sha256": "6f603ff68549256187bf14d1cef7b1e0621143a476fcf526ca24a5c27779af9e",
+      "annotated_mp4_bytes": 57845
+    },
+    "y8-rubiks-cube-3d_oracle": {
+      "annotated_mp4_sha256": "fa4c85bc64ea4d7a461d3c1ab83ef2ae344b8d004331cd6b97c33fbb173d449f",
+      "annotated_mp4_bytes": 3181498
+    }
+  }
+}

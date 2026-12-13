@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Canvas Sokoban 2D (Offline Harbor Runtime)</title>
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 1024px;
+      height: 768px;
+      overflow: hidden;
+      background: #141923;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      user-select: none;
+    }
+    canvas {
+      display: block;
+      width: 1024px;
+      height: 768px;
+    }
+  </style>
+</head>
+<body>
+  <canvas id="game" width="1024" height="768"></canvas>
+  <script>
+    (function () {
+      "use strict";
+      window.open = function () { return null; };
+
+      const DEFAULT_CANONICAL_SEED = 20260401;
+      const BASE_LEVELS = [
+        {
+          name: "Level 1 - Warehouse Warmup",
+          grid: [
+            "########",
+            "#  .   #",
+            "#  $   #",
+            "# @$ . #",
+            "#      #",
+            "########",
+          ],
+        },
+        {
+          name: "Level 2 - Twin Pillars",
+          grid: [
+            "#########",
+            "#   #   #",
+            "# $   . #",
+            "#  @#   #",
+            "# $   . #",
+            "#   #   #",
+            "#########",
+          ],
+        },
+        {
+          name: "Level 3 - Triple Logistics",
+          grid: [
+            "##########",
+            "#   #    #",
+            "# $  $ . #",
+            "###@## . #",
+            "#   $  . #",
+            "#        #",
+            "##########",
+          ],
+        },
+      ];
+
+      function transformGrid(grid, rot90, mirrorX) {
+        let cur = grid.map((row) => row.split(""));
+        if (mirrorX) {
+          cur = cur.map((row) => row.slice().reverse());
+        }
+        for (let r = 0; r < (rot90 & 3); r++) {
+          const h = cur.length;
+          const w = cur[0].length;
+          const next = [];
+          for (let x = 0; x < w; x++) {
+            const nr = [];
+            for (let y = h - 1; y >= 0; y--) {
+              nr.push(cur[y][x]);
+            }
+            next.push(nr);
+          }
+          cur = next;
+        }
+        return cur.map((row) => row.join(""));
+      }
+
+      const configuredSeed =
+        (window.__GUI_GAME_SHIM_CONFIG__ && window.__GUI_GAME_SHIM_CONFIG__.seed !== undefined)
+          ? window.__GUI_GAME_SHIM_CONFIG__.seed
+          : (window.__VCLOCK__ && window.__VCLOCK__.seed !== undefined ? window.__VCLOCK__.seed : DEFAULT_CANONICAL_SEED);
+
+      const LEVELS = BASE_LEVELS.map((lvl) => {
+        if (configuredSeed === DEFAULT_CANONICAL_SEED) {
+          return { name: lvl.name, grid: lvl.grid, transform: { rot90: 0, mirror_x: false } };
+        }
+        // Non-default or random seed: apply a deterministic non-identity D4 dihedral
+        // symmetry (rot90 in 0..3, mirror_x in {false,true}, excluding identity) using
+        // the seeded PRNG so blind fixed-key replays fail while visual solvability and
+        // optimal BFS move counts remain identical.
+        const d = Math.floor(Math.random() * 7) + 1;
+        const rot90 = d % 4;
+        const mirrorX = d >= 4;
+        return {
+          name: lvl.name,
+          grid: transformGrid(lvl.grid, rot90, mirrorX),
+          transform: { rot90: rot90, mirror_x: mirrorX },
+        };
+      });
+
+      const canvas = document.getElementById("game");
+      const ctx = canvas.getContext("2d");
+
+      let started = false;
+      let levelIndex = 0;
+      let levelsCleared = 0;
+      let allCleared = false;
+      let totalMoves = 0;
+      let levelMoves = 0;
+      let walls = new Set();
+      let goals = new Set();
+      let boxes = [];
+      let player = { x: 0, y: 0 };
+      let gridW = 0;
+      let gridH = 0;
+      let undoStack = [];
+      let levelInitialBoxesOnGoals = 0;
+      let flashTimer = 0;
+
+      function keyOf(x, y) { return x + "," + y; }
+
+      function countBoxesOnGoals() {
+        let c = 0;
+        for (const b of boxes) {
+          if (goals.has(keyOf(b.x, b.y))) c++;
+        }
+        return c;
+      }
+
+      function loadLevel(idx) {
+        const lvl = LEVELS[idx];
+        walls = new Set();
+        goals = new Set();
+        boxes = [];
+        undoStack = [];
+        levelMoves = 0;
+        gridH = lvl.grid.length;
+        gridW = Math.max(...lvl.grid.map((r) => r.length));
+        for (let y = 0; y < lvl.grid.length; y++) {
+          const row = lvl.grid[y];
+          for (let x = 0; x < row.length; x++) {
+            const ch = row[x];
+            if (ch === "#") walls.add(keyOf(x, y));
+            else if (ch === ".") goals.add(keyOf(x, y));
+            else if (ch === "$") boxes.push({ x, y });
+            else if (ch === "*") { goals.add(keyOf(x, y)); boxes.push({ x, y }); }
+            else if (ch === "@") player = { x, y };
+            else if (ch === "+") { goals.add(keyOf(x, y)); player = { x, y }; }
+          }
+        }
+        levelInitialBoxesOnGoals = countBoxesOnGoals();
+        render();
+      }
+
+      function tryMove(dx, dy) {
+        if (!started || allCleared) return;
+        const nx = player.x + dx;
+        const ny = player.y + dy;
+        if (walls.has(keyOf(nx, ny))) return;
+
+        const boxIdx = boxes.findIndex((b) => b.x === nx && b.y === ny);
+        if (boxIdx !== -1) {
+          const bx = nx + dx;
+          const by = ny + dy;
+          if (walls.has(keyOf(bx, by))) return;
+          if (boxes.some((b) => b.x === bx && b.y === by)) return;
+          undoStack.push({
+            player: { ...player },
+            boxes: boxes.map((b) => ({ ...b })),
+          });
+          boxes[boxIdx] = { x: bx, y: by };
+          player = { x: nx, y: ny };
+        } else {
+          undoStack.push({
+            player: { ...player },
+            boxes: boxes.map((b) => ({ ...b })),
+          });
+          player = { x: nx, y: ny };
+        }
+        totalMoves += 1;
+        levelMoves += 1;
+
+        if (countBoxesOnGoals() === goals.size && goals.size > 0) {
+          levelsCleared = Math.max(levelsCleared, levelIndex + 1);
+          flashTimer = 18;
+          if (levelIndex + 1 < LEVELS.length) {
+            levelIndex += 1;
+            loadLevel(levelIndex);
+            return;
+          } else {
+            allCleared = true;
+          }
+        }
+        render();
+      }
+
+      function undo() {
+        if (!started || allCleared || undoStack.length === 0) return;
+        const prev = undoStack.pop();
+        player = prev.player;
+        boxes = prev.boxes;
+        render();
+      }
+
+      window.addEventListener("keydown", function (ev) {
+        const k = ev.key;
+        if (!started) {
+          if (k === "Enter" || k === " " || k === "ArrowUp" || k === "ArrowDown" || k === "ArrowLeft" || k === "ArrowRight") {
+            ev.preventDefault();
+            started = true;
+            loadLevel(0);
+          }
+          return;
+        }
+        if (k === "ArrowUp" || k === "w" || k === "W") { ev.preventDefault(); tryMove(0, -1); }
+        else if (k === "ArrowDown" || k === "s" || k === "S") { ev.preventDefault(); tryMove(0, 1); }
+        else if (k === "ArrowLeft" || k === "a" || k === "A") { ev.preventDefault(); tryMove(-1, 0); }
+        else if (k === "ArrowRight" || k === "d" || k === "D") { ev.preventDefault(); tryMove(1, 0); }
+        else if (k === "r" || k === "R") { ev.preventDefault(); if (!allCleared) loadLevel(levelIndex); }
+        else if (k === "z" || k === "Z") { ev.preventDefault(); undo(); }
+      });
+
+      function render() {
+        ctx.fillStyle = "#141923";
+        ctx.fillRect(0, 0, 1024, 768);
+
+        if (!started) {
+          ctx.fillStyle = "#1f293b";
+          ctx.fillRect(162, 160, 700, 448);
+          ctx.strokeStyle = "#4f8ef7";
+          ctx.lineWidth = 4;
+          ctx.strokeRect(162, 160, 700, 448);
+
+          ctx.fillStyle = "#f8fafc";
+          ctx.font = "bold 52px monospace";
+          ctx.textAlign = "center";
+          ctx.fillText("CANVAS SOKOBAN 2D", 512, 270);
+
+          ctx.fillStyle = "#94a3b8";
+          ctx.font = "22px monospace";
+          ctx.fillText("Push every wooden crate onto a green target pad.", 512, 340);
+          ctx.fillText("Clear all 3 warehouse levels using keyboard controls.", 512, 378);
+
+          ctx.fillStyle = "#facc15";
+          ctx.font = "bold 26px monospace";
+          ctx.fillText("Press [ENTER] or [SPACE] to Start", 512, 465);
+
+          ctx.fillStyle = "#64748b";
+          ctx.font = "18px monospace";
+          ctx.fillText("Arrows / WASD: Move   |   Z: Undo   |   R: Reset Level", 512, 540);
+          return;
+        }
+
+        // Top header bar
+        ctx.fillStyle = "#1e2636";
+        ctx.fillRect(0, 0, 1024, 72);
+        ctx.fillStyle = "#f8fafc";
+        ctx.font = "bold 24px monospace";
+        ctx.textAlign = "left";
+        ctx.fillText(LEVELS[levelIndex].name, 28, 44);
+
+        ctx.textAlign = "right";
+        ctx.fillStyle = "#93c5fd";
+        ctx.font = "20px monospace";
+        ctx.fillText(
+          "Cleared: " + levelsCleared + "/" + LEVELS.length +
+          "   |   Boxes: " + countBoxesOnGoals() + "/" + goals.size +
+          "   |   Moves: " + totalMoves,
+          996,
+          44
+        );
+
+        // Compute centered grid layout
+        const maxBoardW = 900;
+        const maxBoardH = 580;
+        const tile = Math.floor(Math.min(maxBoardW / gridW, maxBoardH / gridH));
+        const ox = Math.floor((1024 - tile * gridW) / 2);
+        const oy = Math.floor(88 + (600 - tile * gridH) / 2);
+
+        for (let y = 0; y < gridH; y++) {
+          for (let x = 0; x < gridW; x++) {
+            const px = ox + x * tile;
+            const py = oy + y * tile;
+            const k = keyOf(x, y);
+
+            if (walls.has(k)) {
+              ctx.fillStyle = "#475569";
+              ctx.fillRect(px + 1, py + 1, tile - 2, tile - 2);
+              ctx.fillStyle = "#64748b";
+              ctx.fillRect(px + 4, py + 4, tile - 8, Math.floor(tile * 0.35));
+              ctx.strokeStyle = "#334155";
+              ctx.lineWidth = 2;
+              ctx.strokeRect(px + 1, py + 1, tile - 2, tile - 2);
+            } else {
+              // Floor tile
+              ctx.fillStyle = (x + y) % 2 === 0 ? "#1e293b" : "#223045";
+              ctx.fillRect(px, py, tile, tile);
+
+              if (goals.has(k)) {
+                ctx.fillStyle = "rgba(34, 197, 94, 0.22)";
+                ctx.fillRect(px + 6, py + 6, tile - 12, tile - 12);
+                ctx.strokeStyle = "#22c55e";
+                ctx.lineWidth = 3;
+                ctx.beginPath();
+                ctx.arc(px + tile / 2, py + tile / 2, tile * 0.22, 0, Math.PI * 2);
+                ctx.stroke();
+              }
+            }
+          }
+        }
+
+        // Draw boxes
+        for (const b of boxes) {
+          const px = ox + b.x * tile;
+          const py = oy + b.y * tile;
+          const onGoal = goals.has(keyOf(b.x, b.y));
+          ctx.fillStyle = onGoal ? "#16a34a" : "#d97706";
+          ctx.fillRect(px + 6, py + 6, tile - 12, tile - 12);
+          ctx.strokeStyle = onGoal ? "#86efac" : "#fde68a";
+          ctx.lineWidth = 4;
+          ctx.strokeRect(px + 8, py + 8, tile - 16, tile - 16);
+          // Cross slats
+          ctx.beginPath();
+          ctx.moveTo(px + 12, py + 12);
+          ctx.lineTo(px + tile - 12, py + tile - 12);
+          ctx.moveTo(px + tile - 12, py + 12);
+          ctx.lineTo(px + 12, py + tile - 12);
+          ctx.stroke();
+        }
+
+        // Draw player
+        {
+          const px = ox + player.x * tile + tile / 2;
+          const py = oy + player.y * tile + tile / 2;
+          ctx.fillStyle = "#38bdf8";
+          ctx.beginPath();
+          ctx.arc(px, py, tile * 0.34, 0, Math.PI * 2);
+          ctx.fill();
+          ctx.strokeStyle = "#e0f2fe";
+          ctx.lineWidth = 3;
+          ctx.stroke();
+          // Eyes
+          ctx.fillStyle = "#0f172a";
+          ctx.beginPath();
+          ctx.arc(px - tile * 0.1, py - tile * 0.05, tile * 0.05, 0, Math.PI * 2);
+          ctx.arc(px + tile * 0.1, py - tile * 0.05, tile * 0.05, 0, Math.PI * 2);
+          ctx.fill();
+        }
+
+        // Bottom footer legend
+        ctx.fillStyle = "#64748b";
+        ctx.font = "17px monospace";
+        ctx.textAlign = "center";
+        ctx.fillText(
+          "Controls: Arrow Keys / WASD to Move  |  Z: Undo  |  R: Restart Level",
+          512,
+          738
+        );
+
+        if (allCleared) {
+          ctx.fillStyle = "rgba(15, 23, 42, 0.84)";
+          ctx.fillRect(212, 240, 600, 260);
+          ctx.strokeStyle = "#22c55e";
+          ctx.lineWidth = 5;
+          ctx.strokeRect(212, 240, 600, 260);
+          ctx.fillStyle = "#4ade80";
+          ctx.font = "bold 46px monospace";
+          ctx.textAlign = "center";
+          ctx.fillText("ALL LEVELS CLEARED!", 512, 345);
+          ctx.fillStyle = "#e2e8f0";
+          ctx.font = "24px monospace";
+          ctx.fillText("Total Moves: " + totalMoves, 512, 415);
+        }
+      }
+
+      // Read-only state inspector (only reachable inside isolated game-runtime container)
+      window.__SOKOBAN_STATE__ = function () {
+        return {
+          started: started,
+          level_index: levelIndex,
+          total_levels: LEVELS.length,
+          levels_cleared: levelsCleared,
+          all_cleared: allCleared,
+          boxes_on_goals: countBoxesOnGoals(),
+          total_boxes: goals.size,
+          level_initial_boxes_on_goals: levelInitialBoxesOnGoals,
+          total_moves: totalMoves,
+          level_moves: levelMoves,
+          board_seed: configuredSeed,
+          level_transform: LEVELS[levelIndex] ? LEVELS[levelIndex].transform : null,
+          board_state: started ? {
+            grid_w: gridW,
+            grid_h: gridH,
+            walls: Array.from(walls).map((k) => k.split(",").map(Number)),
+            goals: Array.from(goals).map((k) => k.split(",").map(Number)),
+            boxes: boxes.map((b) => [b.x, b.y]),
+            player: [player.x, player.y],
+          } : null,
+        };
+      };
+
+      function tick() {
+        if (flashTimer > 0) {
+          flashTimer--;
+          render();
+        }
+        requestAnimationFrame(tick);
+      }
+
+      render();
+      requestAnimationFrame(tick);
+    })();
+  </script>
+</body>
+</html>

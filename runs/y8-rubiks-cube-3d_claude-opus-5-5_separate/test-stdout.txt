@@ -1,0 +1,4 @@
+[verifier] Verified (separate bundle) reward=0.0000 reason=no_net_progress_over_baseline
+[verifier] Archived telemetry.json (27807 bytes)
+[verifier] Archived gameplay_annotated.mp4 (1855505 bytes)
+[verifier] Archived gameplay_raw.webm (55154157 bytes)

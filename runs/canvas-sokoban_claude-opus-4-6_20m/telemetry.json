@@ -1,0 +1,1196 @@
+{
+  "config": {
+    "adapter": "sokoban_2d",
+    "viewport": [
+      1024,
+      768
+    ],
+    "clock_mode": "virtual",
+    "scramble_seed": 20260401,
+    "max_actions": 120
+  },
+  "runtime": {
+    "healthy": true,
+    "crash_reason": null,
+    "step_count": 44,
+    "actions_used": 44,
+    "blocked_external_requests": [],
+    "console_errors": []
+  },
+  "adapter_telemetry": {
+    "adapter": "sokoban_2d",
+    "latest": {
+      "started": true,
+      "level_index": 2,
+      "total_levels": 3,
+      "levels_cleared": 2,
+      "all_cleared": false,
+      "boxes_on_goals": 2,
+      "total_boxes": 3,
+      "level_initial_boxes_on_goals": 0,
+      "total_moves": 41,
+      "level_moves": 18
+    },
+    "history": [
+      {
+        "step": 0,
+        "started": false,
+        "level_index": 0,
+        "total_levels": 3,
+        "levels_cleared": 0,
+        "all_cleared": false,
+        "boxes_on_goals": 0,
+        "total_boxes": 0,
+        "level_initial_boxes_on_goals": 0,
+        "total_moves": 0,
+        "level_moves": 0
+      },
+      {
+        "step": 1,
+        "started": true,
+        "level_index": 0,
+        "total_levels": 3,
+        "levels_cleared": 0,
+        "all_cleared": false,
+        "boxes_on_goals": 0,
+        "total_boxes": 2,
+        "level_initial_boxes_on_goals": 0,
+        "total_moves": 0,
+        "level_moves": 0
+      },
+      {
+        "step": 2,
+        "started": true,
+        "level_index": 0,
+        "total_levels": 3,
+        "levels_cleared": 0,
+        "all_cleared": false,
+        "boxes_on_goals": 0,
+        "total_boxes": 2,
+        "level_initial_boxes_on_goals": 0,
+        "total_moves": 1,
+        "level_moves": 1
+      },
+      {
+        "step": 3,
+        "started": true,
+        "level_index": 0,
+        "total_levels": 3,
+        "levels_cleared": 0,
+        "all_cleared": false,
+        "boxes_on_goals": 1,
+        "total_boxes": 2,
+        "level_initial_boxes_on_goals": 0,
+        "total_moves": 2,
+        "level_moves": 2
+      },
+      {
+        "step": 4,
+        "started": true,
+        "level_index": 0,
+        "total_levels": 3,
+        "levels_cleared": 0,
+        "all_cleared": false,
+        "boxes_on_goals": 1,
+        "total_boxes": 2,
+        "level_initial_boxes_on_goals": 0,
+        "total_moves": 3,
+        "level_moves": 3
+      },
+      {
+        "step": 5,
+        "started": true,
+        "level_index": 1,
+        "total_levels": 3,
+        "levels_cleared": 1,
+        "all_cleared": false,
+        "boxes_on_goals": 0,
+        "total_boxes": 2,
+        "level_initial_boxes_on_goals": 0,
+        "total_moves": 4,
+        "level_moves": 0
+      },
+      {
+        "step": 6,
+        "started": true,
+        "level_index": 1,
+        "total_levels": 3,
+        "levels_cleared": 1,
+        "all_cleared": false,
+        "boxes_on_goals": 0,
+        "total_boxes": 2,
+        "level_initial_boxes_on_goals": 0,
+        "total_moves": 5,
+        "level_moves": 1
+      },
+      {
+        "step": 7,
+        "started": true,
+        "level_index": 1,
+        "total_levels": 3,
+        "levels_cleared": 1,
+        "all_cleared": false,
+        "boxes_on_goals": 0,
+        "total_boxes": 2,
+        "level_initial_boxes_on_goals": 0,
+        "total_moves": 6,
+        "level_moves": 2
+      },
+      {
+        "step": 8,
+        "started": true,
+        "level_index": 1,
+        "total_levels": 3,
+        "levels_cleared": 1,
+        "all_cleared": false,
+        "boxes_on_goals": 0,
+        "total_boxes": 2,
+        "level_initial_boxes_on_goals": 0,
+        "total_moves": 7,
+        "level_moves": 3
+      },
+      {
+        "step": 9,
+        "started": true,
+        "level_index": 1,
+        "total_levels": 3,
+        "levels_cleared": 1,
+        "all_cleared": false,
+        "boxes_on_goals": 0,
+        "total_boxes": 2,
+        "level_initial_boxes_on_goals": 0,
+        "total_moves": 8,
+        "level_moves": 4
+      },
+      {
+        "step": 10,
+        "started": true,
+        "level_index": 1,
+        "total_levels": 3,
+        "levels_cleared": 1,
+        "all_cleared": false,
+        "boxes_on_goals": 0,
+        "total_boxes": 2,
+        "level_initial_boxes_on_goals": 0,
+        "total_moves": 9,
+        "level_moves": 5
+      },
+      {
+        "step": 11,
+        "started": true,
+        "level_index": 1,
+        "total_levels": 3,
+        "levels_cleared": 1,
+        "all_cleared": false,
+        "boxes_on_goals": 0,
+        "total_boxes": 2,
+        "level_initial_boxes_on_goals": 0,
+        "total_moves": 10,
+        "level_moves": 6
+      },
+      {
+        "step": 12,
+        "started": true,
+        "level_index": 1,
+        "total_levels": 3,
+        "levels_cleared": 1,
+        "all_cleared": false,
+        "boxes_on_goals": 1,
+        "total_boxes": 2,
+        "level_initial_boxes_on_goals": 0,
+        "total_moves": 11,
+        "level_moves": 7
+      },
+      {
+        "step": 13,
+        "started": true,
+        "level_index": 1,
+        "total_levels": 3,
+        "levels_cleared": 1,
+        "all_cleared": false,
+        "boxes_on_goals": 1,
+        "total_boxes": 2,
+        "level_initial_boxes_on_goals": 0,
+        "total_moves": 12,
+        "level_moves": 8
+      },
+      {
+        "step": 14,
+        "started": true,
+        "level_index": 1,
+        "total_levels": 3,
+        "levels_cleared": 1,
+        "all_cleared": false,
+        "boxes_on_goals": 1,
+        "total_boxes": 2,
+        "level_initial_boxes_on_goals": 0,
+        "total_moves": 13,
+        "level_moves": 9
+      },
+      {
+        "step": 15,
+        "started": true,
+        "level_index": 1,
+        "total_levels": 3,
+        "levels_cleared": 1,
+        "all_cleared": false,
+        "boxes_on_goals": 1,
+        "total_boxes": 2,
+        "level_initial_boxes_on_goals": 0,
+        "total_moves": 14,
+        "level_moves": 10
+      },
+      {
+        "step": 16,
+        "started": true,
+        "level_index": 1,
+        "total_levels": 3,
+        "levels_cleared": 1,
+        "all_cleared": false,
+        "boxes_on_goals": 1,
+        "total_boxes": 2,
+        "level_initial_boxes_on_goals": 0,
+        "total_moves": 15,
+        "level_moves": 11
+      },
+      {
+        "step": 17,
+        "started": true,
+        "level_index": 1,
+        "total_levels": 3,
+        "levels_cleared": 1,
+        "all_cleared": false,
+        "boxes_on_goals": 1,
+        "total_boxes": 2,
+        "level_initial_boxes_on_goals": 0,
+        "total_moves": 16,
+        "level_moves": 12
+      },
+      {
+        "step": 18,
+        "started": true,
+        "level_index": 1,
+        "total_levels": 3,
+        "levels_cleared": 1,
+        "all_cleared": false,
+        "boxes_on_goals": 1,
+        "total_boxes": 2,
+        "level_initial_boxes_on_goals": 0,
+        "total_moves": 17,
+        "level_moves": 13
+      },
+      {
+        "step": 19,
+        "started": true,
+        "level_index": 1,
+        "total_levels": 3,
+        "levels_cleared": 1,
+        "all_cleared": false,
+        "boxes_on_goals": 1,
+        "total_boxes": 2,
+        "level_initial_boxes_on_goals": 0,
+        "total_moves": 18,
+        "level_moves": 14
+      },
+      {
+        "step": 20,
+        "started": true,
+        "level_index": 1,
+        "total_levels": 3,
+        "levels_cleared": 1,
+        "all_cleared": false,
+        "boxes_on_goals": 1,
+        "total_boxes": 2,
+        "level_initial_boxes_on_goals": 0,
+        "total_moves": 19,
+        "level_moves": 15
+      },
+      {
+        "step": 21,
+        "started": true,
+        "level_index": 1,
+        "total_levels": 3,
+        "levels_cleared": 1,
+        "all_cleared": false,
+        "boxes_on_goals": 1,
+        "total_boxes": 2,
+        "level_initial_boxes_on_goals": 0,
+        "total_moves": 20,
+        "level_moves": 16
+      },
+      {
+        "step": 22,
+        "started": true,
+        "level_index": 1,
+        "total_levels": 3,
+        "levels_cleared": 1,
+        "all_cleared": false,
+        "boxes_on_goals": 1,
+        "total_boxes": 2,
+        "level_initial_boxes_on_goals": 0,
+        "total_moves": 21,
+        "level_moves": 17
+      },
+      {
+        "step": 23,
+        "started": true,
+        "level_index": 1,
+        "total_levels": 3,
+        "levels_cleared": 1,
+        "all_cleared": false,
+        "boxes_on_goals": 1,
+        "total_boxes": 2,
+        "level_initial_boxes_on_goals": 0,
+        "total_moves": 22,
+        "level_moves": 18
+      },
+      {
+        "step": 24,
+        "started": true,
+        "level_index": 2,
+        "total_levels": 3,
+        "levels_cleared": 2,
+        "all_cleared": false,
+        "boxes_on_goals": 0,
+        "total_boxes": 3,
+        "level_initial_boxes_on_goals": 0,
+        "total_moves": 23,
+        "level_moves": 0
+      },
+      {
+        "step": 25,
+        "started": true,
+        "level_index": 2,
+        "total_levels": 3,
+        "levels_cleared": 2,
+        "all_cleared": false,
+        "boxes_on_goals": 0,
+        "total_boxes": 3,
+        "level_initial_boxes_on_goals": 0,
+        "total_moves": 24,
+        "level_moves": 1
+      },
+      {
+        "step": 26,
+        "started": true,
+        "level_index": 2,
+        "total_levels": 3,
+        "levels_cleared": 2,
+        "all_cleared": false,
+        "boxes_on_goals": 0,
+        "total_boxes": 3,
+        "level_initial_boxes_on_goals": 0,
+        "total_moves": 25,
+        "level_moves": 2
+      },
+      {
+        "step": 27,
+        "started": true,
+        "level_index": 2,
+        "total_levels": 3,
+        "levels_cleared": 2,
+        "all_cleared": false,
+        "boxes_on_goals": 0,
+        "total_boxes": 3,
+        "level_initial_boxes_on_goals": 0,
+        "total_moves": 26,
+        "level_moves": 3
+      },
+      {
+        "step": 28,
+        "started": true,
+        "level_index": 2,
+        "total_levels": 3,
+        "levels_cleared": 2,
+        "all_cleared": false,
+        "boxes_on_goals": 1,
+        "total_boxes": 3,
+        "level_initial_boxes_on_goals": 0,
+        "total_moves": 27,
+        "level_moves": 4
+      },
+      {
+        "step": 29,
+        "started": true,
+        "level_index": 2,
+        "total_levels": 3,
+        "levels_cleared": 2,
+        "all_cleared": false,
+        "boxes_on_goals": 1,
+        "total_boxes": 3,
+        "level_initial_boxes_on_goals": 0,
+        "total_moves": 28,
+        "level_moves": 5
+      },
+      {
+        "step": 30,
+        "started": true,
+        "level_index": 2,
+        "total_levels": 3,
+        "levels_cleared": 2,
+        "all_cleared": false,
+        "boxes_on_goals": 1,
+        "total_boxes": 3,
+        "level_initial_boxes_on_goals": 0,
+        "total_moves": 29,
+        "level_moves": 6
+      },
+      {
+        "step": 31,
+        "started": true,
+        "level_index": 2,
+        "total_levels": 3,
+        "levels_cleared": 2,
+        "all_cleared": false,
+        "boxes_on_goals": 1,
+        "total_boxes": 3,
+        "level_initial_boxes_on_goals": 0,
+        "total_moves": 30,
+        "level_moves": 7
+      },
+      {
+        "step": 32,
+        "started": true,
+        "level_index": 2,
+        "total_levels": 3,
+        "levels_cleared": 2,
+        "all_cleared": false,
+        "boxes_on_goals": 1,
+        "total_boxes": 3,
+        "level_initial_boxes_on_goals": 0,
+        "total_moves": 31,
+        "level_moves": 8
+      },
+      {
+        "step": 33,
+        "started": true,
+        "level_index": 2,
+        "total_levels": 3,
+        "levels_cleared": 2,
+        "all_cleared": false,
+        "boxes_on_goals": 1,
+        "total_boxes": 3,
+        "level_initial_boxes_on_goals": 0,
+        "total_moves": 32,
+        "level_moves": 9
+      },
+      {
+        "step": 34,
+        "started": true,
+        "level_index": 2,
+        "total_levels": 3,
+        "levels_cleared": 2,
+        "all_cleared": false,
+        "boxes_on_goals": 1,
+        "total_boxes": 3,
+        "level_initial_boxes_on_goals": 0,
+        "total_moves": 33,
+        "level_moves": 10
+      },
+      {
+        "step": 35,
+        "started": true,
+        "level_index": 2,
+        "total_levels": 3,
+        "levels_cleared": 2,
+        "all_cleared": false,
+        "boxes_on_goals": 1,
+        "total_boxes": 3,
+        "level_initial_boxes_on_goals": 0,
+        "total_moves": 34,
+        "level_moves": 11
+      },
+      {
+        "step": 36,
+        "started": true,
+        "level_index": 2,
+        "total_levels": 3,
+        "levels_cleared": 2,
+        "all_cleared": false,
+        "boxes_on_goals": 2,
+        "total_boxes": 3,
+        "level_initial_boxes_on_goals": 0,
+        "total_moves": 35,
+        "level_moves": 12
+      },
+      {
+        "step": 37,
+        "started": true,
+        "level_index": 2,
+        "total_levels": 3,
+        "levels_cleared": 2,
+        "all_cleared": false,
+        "boxes_on_goals": 2,
+        "total_boxes": 3,
+        "level_initial_boxes_on_goals": 0,
+        "total_moves": 36,
+        "level_moves": 13
+      },
+      {
+        "step": 38,
+        "started": true,
+        "level_index": 2,
+        "total_levels": 3,
+        "levels_cleared": 2,
+        "all_cleared": false,
+        "boxes_on_goals": 2,
+        "total_boxes": 3,
+        "level_initial_boxes_on_goals": 0,
+        "total_moves": 37,
+        "level_moves": 14
+      },
+      {
+        "step": 39,
+        "started": true,
+        "level_index": 2,
+        "total_levels": 3,
+        "levels_cleared": 2,
+        "all_cleared": false,
+        "boxes_on_goals": 2,
+        "total_boxes": 3,
+        "level_initial_boxes_on_goals": 0,
+        "total_moves": 38,
+        "level_moves": 15
+      },
+      {
+        "step": 40,
+        "started": true,
+        "level_index": 2,
+        "total_levels": 3,
+        "levels_cleared": 2,
+        "all_cleared": false,
+        "boxes_on_goals": 2,
+        "total_boxes": 3,
+        "level_initial_boxes_on_goals": 0,
+        "total_moves": 39,
+        "level_moves": 16
+      },
+      {
+        "step": 41,
+        "started": true,
+        "level_index": 2,
+        "total_levels": 3,
+        "levels_cleared": 2,
+        "all_cleared": false,
+        "boxes_on_goals": 2,
+        "total_boxes": 3,
+        "level_initial_boxes_on_goals": 0,
+        "total_moves": 40,
+        "level_moves": 17
+      },
+      {
+        "step": 42,
+        "started": true,
+        "level_index": 2,
+        "total_levels": 3,
+        "levels_cleared": 2,
+        "all_cleared": false,
+        "boxes_on_goals": 2,
+        "total_boxes": 3,
+        "level_initial_boxes_on_goals": 0,
+        "total_moves": 40,
+        "level_moves": 17
+      },
+      {
+        "step": 43,
+        "started": true,
+        "level_index": 2,
+        "total_levels": 3,
+        "levels_cleared": 2,
+        "all_cleared": false,
+        "boxes_on_goals": 2,
+        "total_boxes": 3,
+        "level_initial_boxes_on_goals": 0,
+        "total_moves": 40,
+        "level_moves": 17
+      },
+      {
+        "step": 44,
+        "started": true,
+        "level_index": 2,
+        "total_levels": 3,
+        "levels_cleared": 2,
+        "all_cleared": false,
+        "boxes_on_goals": 2,
+        "total_boxes": 3,
+        "level_initial_boxes_on_goals": 0,
+        "total_moves": 41,
+        "level_moves": 18
+      }
+    ]
+  },
+  "actions": [
+    {
+      "step": 1,
+      "wall_ts": 1796901400.659,
+      "elapsed_ms": 1488.8,
+      "virtual_time_ms": 2446.6,
+      "spec": {
+        "type": "key_press",
+        "key": "Enter",
+        "modifiers": [],
+        "hold_ms": 80,
+        "wait_after_ms": 500
+      }
+    },
+    {
+      "step": 2,
+      "wall_ts": 1796901442.761,
+      "elapsed_ms": 740.1,
+      "virtual_time_ms": 3305.5,
+      "spec": {
+        "type": "key_press",
+        "key": "ArrowRight",
+        "modifiers": [],
+        "hold_ms": 80,
+        "wait_after_ms": 200
+      }
+    },
+    {
+      "step": 3,
+      "wall_ts": 1796901443.511,
+      "elapsed_ms": 747.0,
+      "virtual_time_ms": 4055.9,
+      "spec": {
+        "type": "key_press",
+        "key": "ArrowRight",
+        "modifiers": [],
+        "hold_ms": 80,
+        "wait_after_ms": 200
+      }
+    },
+    {
+      "step": 4,
+      "wall_ts": 1796901444.224,
+      "elapsed_ms": 708.7,
+      "virtual_time_ms": 4768.3,
+      "spec": {
+        "type": "key_press",
+        "key": "ArrowLeft",
+        "modifiers": [],
+        "hold_ms": 80,
+        "wait_after_ms": 200
+      }
+    },
+    {
+      "step": 5,
+      "wall_ts": 1796901445.494,
+      "elapsed_ms": 1266.4,
+      "virtual_time_ms": 6038.3,
+      "spec": {
+        "type": "key_press",
+        "key": "ArrowUp",
+        "modifiers": [],
+        "hold_ms": 80,
+        "wait_after_ms": 400
+      }
+    },
+    {
+      "step": 6,
+      "wall_ts": 1796901515.008,
+      "elapsed_ms": 583.5,
+      "virtual_time_ms": 6740.2,
+      "spec": {
+        "type": "key_press",
+        "key": "ArrowLeft",
+        "modifiers": [],
+        "hold_ms": 80,
+        "wait_after_ms": 150
+      }
+    },
+    {
+      "step": 7,
+      "wall_ts": 1796901515.588,
+      "elapsed_ms": 576.9,
+      "virtual_time_ms": 7320.3,
+      "spec": {
+        "type": "key_press",
+        "key": "ArrowLeft",
+        "modifiers": [],
+        "hold_ms": 80,
+        "wait_after_ms": 150
+      }
+    },
+    {
+      "step": 8,
+      "wall_ts": 1796901516.156,
+      "elapsed_ms": 564.9,
+      "virtual_time_ms": 7888.7,
+      "spec": {
+        "type": "key_press",
+        "key": "ArrowUp",
+        "modifiers": [],
+        "hold_ms": 80,
+        "wait_after_ms": 150
+      }
+    },
+    {
+      "step": 9,
+      "wall_ts": 1796901516.739,
+      "elapsed_ms": 579.7,
+      "virtual_time_ms": 8471.5,
+      "spec": {
+        "type": "key_press",
+        "key": "ArrowRight",
+        "modifiers": [],
+        "hold_ms": 80,
+        "wait_after_ms": 150
+      }
+    },
+    {
+      "step": 10,
+      "wall_ts": 1796901517.323,
+      "elapsed_ms": 580.8,
+      "virtual_time_ms": 9055.3,
+      "spec": {
+        "type": "key_press",
+        "key": "ArrowRight",
+        "modifiers": [],
+        "hold_ms": 80,
+        "wait_after_ms": 150
+      }
+    },
+    {
+      "step": 11,
+      "wall_ts": 1796901517.907,
+      "elapsed_ms": 580.8,
+      "virtual_time_ms": 9639.7,
+      "spec": {
+        "type": "key_press",
+        "key": "ArrowRight",
+        "modifiers": [],
+        "hold_ms": 80,
+        "wait_after_ms": 150
+      }
+    },
+    {
+      "step": 12,
+      "wall_ts": 1796901518.687,
+      "elapsed_ms": 776.2,
+      "virtual_time_ms": 10419.2,
+      "spec": {
+        "type": "key_press",
+        "key": "ArrowRight",
+        "modifiers": [],
+        "hold_ms": 80,
+        "wait_after_ms": 250
+      }
+    },
+    {
+      "step": 13,
+      "wall_ts": 1796901519.274,
+      "elapsed_ms": 583.6,
+      "virtual_time_ms": 11005.9,
+      "spec": {
+        "type": "key_press",
+        "key": "ArrowDown",
+        "modifiers": [],
+        "hold_ms": 80,
+        "wait_after_ms": 150
+      }
+    },
+    {
+      "step": 14,
+      "wall_ts": 1796901519.857,
+      "elapsed_ms": 580.0,
+      "virtual_time_ms": 11589.3,
+      "spec": {
+        "type": "key_press",
+        "key": "ArrowDown",
+        "modifiers": [],
+        "hold_ms": 80,
+        "wait_after_ms": 150
+      }
+    },
+    {
+      "step": 15,
+      "wall_ts": 1796901520.44,
+      "elapsed_ms": 579.6,
+      "virtual_time_ms": 12172.0,
+      "spec": {
+        "type": "key_press",
+        "key": "ArrowLeft",
+        "modifiers": [],
+        "hold_ms": 80,
+        "wait_after_ms": 150
+      }
+    },
+    {
+      "step": 16,
+      "wall_ts": 1796901521.023,
+      "elapsed_ms": 580.3,
+      "virtual_time_ms": 12755.5,
+      "spec": {
+        "type": "key_press",
+        "key": "ArrowLeft",
+        "modifiers": [],
+        "hold_ms": 80,
+        "wait_after_ms": 150
+      }
+    },
+    {
+      "step": 17,
+      "wall_ts": 1796901521.606,
+      "elapsed_ms": 579.5,
+      "virtual_time_ms": 13338.3,
+      "spec": {
+        "type": "key_press",
+        "key": "ArrowDown",
+        "modifiers": [],
+        "hold_ms": 80,
+        "wait_after_ms": 150
+      }
+    },
+    {
+      "step": 18,
+      "wall_ts": 1796901522.189,
+      "elapsed_ms": 579.6,
+      "virtual_time_ms": 13921.2,
+      "spec": {
+        "type": "key_press",
+        "key": "ArrowLeft",
+        "modifiers": [],
+        "hold_ms": 80,
+        "wait_after_ms": 150
+      }
+    },
+    {
+      "step": 19,
+      "wall_ts": 1796901522.773,
+      "elapsed_ms": 580.4,
+      "virtual_time_ms": 14504.9,
+      "spec": {
+        "type": "key_press",
+        "key": "ArrowLeft",
+        "modifiers": [],
+        "hold_ms": 80,
+        "wait_after_ms": 150
+      }
+    },
+    {
+      "step": 20,
+      "wall_ts": 1796901523.355,
+      "elapsed_ms": 579.7,
+      "virtual_time_ms": 15087.5,
+      "spec": {
+        "type": "key_press",
+        "key": "ArrowUp",
+        "modifiers": [],
+        "hold_ms": 80,
+        "wait_after_ms": 150
+      }
+    },
+    {
+      "step": 21,
+      "wall_ts": 1796901523.941,
+      "elapsed_ms": 582.3,
+      "virtual_time_ms": 15673.1,
+      "spec": {
+        "type": "key_press",
+        "key": "ArrowRight",
+        "modifiers": [],
+        "hold_ms": 80,
+        "wait_after_ms": 150
+      }
+    },
+    {
+      "step": 22,
+      "wall_ts": 1796901524.522,
+      "elapsed_ms": 578.2,
+      "virtual_time_ms": 16254.3,
+      "spec": {
+        "type": "key_press",
+        "key": "ArrowRight",
+        "modifiers": [],
+        "hold_ms": 80,
+        "wait_after_ms": 150
+      }
+    },
+    {
+      "step": 23,
+      "wall_ts": 1796901525.106,
+      "elapsed_ms": 580.9,
+      "virtual_time_ms": 16838.2,
+      "spec": {
+        "type": "key_press",
+        "key": "ArrowRight",
+        "modifiers": [],
+        "hold_ms": 80,
+        "wait_after_ms": 150
+      }
+    },
+    {
+      "step": 24,
+      "wall_ts": 1796901526.073,
+      "elapsed_ms": 963.8,
+      "virtual_time_ms": 17805.2,
+      "spec": {
+        "type": "key_press",
+        "key": "ArrowRight",
+        "modifiers": [],
+        "hold_ms": 80,
+        "wait_after_ms": 300
+      }
+    },
+    {
+      "step": 25,
+      "wall_ts": 1796902003.737,
+      "elapsed_ms": 1236.9,
+      "virtual_time_ms": 19161.3,
+      "spec": {
+        "type": "key_press",
+        "key": "ArrowUp",
+        "modifiers": [],
+        "hold_ms": 80,
+        "wait_after_ms": 350
+      }
+    },
+    {
+      "step": 26,
+      "wall_ts": 1796902005.073,
+      "elapsed_ms": 1331.0,
+      "virtual_time_ms": 20497.3,
+      "spec": {
+        "type": "key_press",
+        "key": "ArrowRight",
+        "modifiers": [],
+        "hold_ms": 80,
+        "wait_after_ms": 350
+      }
+    },
+    {
+      "step": 27,
+      "wall_ts": 1796902006.402,
+      "elapsed_ms": 1324.1,
+      "virtual_time_ms": 21826.0,
+      "spec": {
+        "type": "key_press",
+        "key": "ArrowRight",
+        "modifiers": [],
+        "hold_ms": 80,
+        "wait_after_ms": 350
+      }
+    },
+    {
+      "step": 28,
+      "wall_ts": 1796902007.584,
+      "elapsed_ms": 1177.9,
+      "virtual_time_ms": 23008.1,
+      "spec": {
+        "type": "key_press",
+        "key": "ArrowRight",
+        "modifiers": [],
+        "hold_ms": 80,
+        "wait_after_ms": 350
+      }
+    },
+    {
+      "step": 29,
+      "wall_ts": 1796902008.651,
+      "elapsed_ms": 1062.9,
+      "virtual_time_ms": 24074.1,
+      "spec": {
+        "type": "key_press",
+        "key": "ArrowLeft",
+        "modifiers": [],
+        "hold_ms": 80,
+        "wait_after_ms": 350
+      }
+    },
+    {
+      "step": 30,
+      "wall_ts": 1796902009.734,
+      "elapsed_ms": 1079.8,
+      "virtual_time_ms": 25157.3,
+      "spec": {
+        "type": "key_press",
+        "key": "ArrowLeft",
+        "modifiers": [],
+        "hold_ms": 80,
+        "wait_after_ms": 350
+      }
+    },
+    {
+      "step": 31,
+      "wall_ts": 1796902010.818,
+      "elapsed_ms": 1080.5,
+      "virtual_time_ms": 26240.9,
+      "spec": {
+        "type": "key_press",
+        "key": "ArrowLeft",
+        "modifiers": [],
+        "hold_ms": 80,
+        "wait_after_ms": 350
+      }
+    },
+    {
+      "step": 32,
+      "wall_ts": 1796902011.901,
+      "elapsed_ms": 1080.9,
+      "virtual_time_ms": 27324.7,
+      "spec": {
+        "type": "key_press",
+        "key": "ArrowDown",
+        "modifiers": [],
+        "hold_ms": 80,
+        "wait_after_ms": 350
+      }
+    },
+    {
+      "step": 33,
+      "wall_ts": 1796902012.985,
+      "elapsed_ms": 1080.5,
+      "virtual_time_ms": 28408.5,
+      "spec": {
+        "type": "key_press",
+        "key": "ArrowDown",
+        "modifiers": [],
+        "hold_ms": 80,
+        "wait_after_ms": 350
+      }
+    },
+    {
+      "step": 34,
+      "wall_ts": 1796902014.101,
+      "elapsed_ms": 1112.6,
+      "virtual_time_ms": 29524.2,
+      "spec": {
+        "type": "key_press",
+        "key": "ArrowRight",
+        "modifiers": [],
+        "hold_ms": 80,
+        "wait_after_ms": 350
+      }
+    },
+    {
+      "step": 35,
+      "wall_ts": 1796902015.201,
+      "elapsed_ms": 1097.3,
+      "virtual_time_ms": 30625.0,
+      "spec": {
+        "type": "key_press",
+        "key": "ArrowRight",
+        "modifiers": [],
+        "hold_ms": 80,
+        "wait_after_ms": 350
+      }
+    },
+    {
+      "step": 36,
+      "wall_ts": 1796902016.336,
+      "elapsed_ms": 1130.8,
+      "virtual_time_ms": 31759.1,
+      "spec": {
+        "type": "key_press",
+        "key": "ArrowRight",
+        "modifiers": [],
+        "hold_ms": 80,
+        "wait_after_ms": 350
+      }
+    },
+    {
+      "step": 37,
+      "wall_ts": 1796902017.401,
+      "elapsed_ms": 1061.7,
+      "virtual_time_ms": 32824.3,
+      "spec": {
+        "type": "key_press",
+        "key": "ArrowLeft",
+        "modifiers": [],
+        "hold_ms": 80,
+        "wait_after_ms": 350
+      }
+    },
+    {
+      "step": 38,
+      "wall_ts": 1796902018.551,
+      "elapsed_ms": 1146.7,
+      "virtual_time_ms": 33974.4,
+      "spec": {
+        "type": "key_press",
+        "key": "ArrowLeft",
+        "modifiers": [],
+        "hold_ms": 80,
+        "wait_after_ms": 350
+      }
+    },
+    {
+      "step": 39,
+      "wall_ts": 1796902019.618,
+      "elapsed_ms": 1063.4,
+      "virtual_time_ms": 35041.6,
+      "spec": {
+        "type": "key_press",
+        "key": "ArrowLeft",
+        "modifiers": [],
+        "hold_ms": 80,
+        "wait_after_ms": 350
+      }
+    },
+    {
+      "step": 40,
+      "wall_ts": 1796902020.901,
+      "elapsed_ms": 1280.0,
+      "virtual_time_ms": 36325.4,
+      "spec": {
+        "type": "key_press",
+        "key": "ArrowLeft",
+        "modifiers": [],
+        "hold_ms": 80,
+        "wait_after_ms": 350
+      }
+    },
+    {
+      "step": 41,
+      "wall_ts": 1796902022.117,
+      "elapsed_ms": 1210.5,
+      "virtual_time_ms": 37540.2,
+      "spec": {
+        "type": "key_press",
+        "key": "ArrowLeft",
+        "modifiers": [],
+        "hold_ms": 80,
+        "wait_after_ms": 350
+      }
+    },
+    {
+      "step": 42,
+      "wall_ts": 1796902023.217,
+      "elapsed_ms": 1097.0,
+      "virtual_time_ms": 38640.1,
+      "spec": {
+        "type": "key_press",
+        "key": "ArrowUp",
+        "modifiers": [],
+        "hold_ms": 80,
+        "wait_after_ms": 350
+      }
+    },
+    {
+      "step": 43,
+      "wall_ts": 1796902024.333,
+      "elapsed_ms": 1113.3,
+      "virtual_time_ms": 39757.5,
+      "spec": {
+        "type": "key_press",
+        "key": "ArrowUp",
+        "modifiers": [],
+        "hold_ms": 80,
+        "wait_after_ms": 350
+      }
+    },
+    {
+      "step": 44,
+      "wall_ts": 1796902025.479,
+      "elapsed_ms": 1140.8,
+      "virtual_time_ms": 40902.6,
+      "spec": {
+        "type": "key_press",
+        "key": "ArrowRight",
+        "modifiers": [],
+        "hold_ms": 80,
+        "wait_after_ms": 350
+      }
+    }
+  ]
+}

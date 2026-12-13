@@ -1,0 +1,4 @@
+[verifier] Verified (separate bundle) reward=1.0000 reason=all_levels_cleared
+[verifier] Archived telemetry.json (171349 bytes)
+[verifier] Archived gameplay_annotated.mp4 (315842 bytes)
+[verifier] Archived gameplay_raw.mp4 (6463875 bytes)

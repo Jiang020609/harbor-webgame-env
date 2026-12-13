@@ -1,0 +1,4 @@
+[verifier] Verified (separate bundle) reward=0.0000 reason=not_started_or_zero_moves
+[verifier] Archived telemetry.json (1559 bytes)
+[verifier] Archived gameplay_annotated.mp4 (36258 bytes)
+[verifier] Archived gameplay_raw.mp4 (929906 bytes)
